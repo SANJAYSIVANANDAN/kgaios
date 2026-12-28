@@ -1,0 +1,32 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Ammann",
+  "title": "for Ammann.",
+  "url": "https://levelupleads.io/blog/case-studies/ammann/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:50.783121+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_dfc874bf59e7f840",
+  "results_found": [
+    "$30M",
+    "5.26%",
+    "11 qualified meetings",
+    "7.25%",
+    "52.12%",
+    "11 meetings",
+    "209 conversations and 11 meetings",
+    "37 meetings",
+    "100%",
+    "22 meetings",
+    "132%",
+    "183%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

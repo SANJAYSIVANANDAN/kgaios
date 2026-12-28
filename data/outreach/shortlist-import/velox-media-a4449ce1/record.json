@@ -1,0 +1,25 @@
+{
+  "id": "card_a4449ce105f1055c",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Velox Media",
+    "industry_as_published": "Retail & Ecommerce",
+    "headline_and_context_as_published": [
+      "60 meetings booked in 6 months",
+      "72 Average Replies Per Month",
+      "Sara Bayer",
+      "Director of Sales & Operations",
+      "Sara Bayer",
+      "Director of Sales & Operations",
+      "Cold Email"
+    ],
+    "strategy_as_published": "For Velox Media's digital marketing services, we targeted retail brands ready to scale. Our enterprise Azure setup with 2 USA IPs and 100 Outlook accounts reached marketing leaders through six-source verification. Messaging highlighted specific growth metrics and ROI wins. The campaign generated 72 monthly replies and booked 60 meetings in 6 months, outperforming their internal team's results.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

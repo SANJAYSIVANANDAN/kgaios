@@ -1,0 +1,19 @@
+# Launching an Innovative Startup with Integrated Strategies | Inkhouse
+
+At Inkhouse, we’re true partners—trusted enough that many clients return when launching their next venture, like our GetReal team. That trust fuels candid conversations, smart risks, and steady navigation through the unpredictable twists of startup launches.
+
+Our clients know we provide the highest level of service and best recommendations to achieve agreed-upon goals, which in this case were to launch GetReal with authority, deepen thought leadership, and build brand awareness through demand generation with full-funnel support.
+
+We took advantage of multiple content avenues to generate maximum launch buzz around an important funding milestone – a $17.5 million Series A round led by Forgepoint Capital to support product innovation for the authentication and verification of digital content, using it to tell the big picture story about who GetReal is, why what they’re doing is so important, and how they differentiate from anything else on the market.
+
+A company’s website and blog are an incredibly important communication hub and setter of first impressions. Inkhouse led the copywriting for GetReal’s beautiful new website and the blog strategy to showcase executive thought leadership. GetReal’s leadership team prioritizes the most important tenant of an executive visibility program: authenticity. They share perspectives they’re uniquely qualified to offer—insightful, empathetic, and educational. When the message resonates, it strengthens brand authority through executive voices.
+
+To lend credibility to GetReal’s story, Inkhouse coordinated a TechCrunch exclusive with veteran journalist Ingrid Lunden, who captured the significance of the launch moment with her feature piece titled, “Has GetReal cracked the code on AI deepfakes? $18M and an impressive client list say yes.”
+
+Launch day kicked off with a coordinated wave of activity: the TechCrunch story dropped alongside the press release, new GetReal website, partner blog posts, and a flurry of social media engagement that continued well beyond the day.
+
+Social media extended the reach of the launch news, with a strategy to leverage all the influential voices in GetReal’s orbit to further amplify it. This LinkedIn post from lead investor Forgepoint Capital creatively showcased how easily realistic deepfakes can be made—underscoring the urgent need for GetReal’s technology. GetReal’s LinkedIn post outperformed the tech industry average by 16%, drew significantly more engagement than competitors, and reached the right people—nearly two-thirds of viewers held CXO, VP, or senior titles.
+
+To continue the rally, the Inkhouse team hit the ground running with widespread media outreach and landed 45 additional pieces of coverage, with notable mentions in Wall Street Journal VC Pro, Fortune Term Sheet, and The Information.
+
+Telling a cohesive story, through multiple channels, voices and vantage points, has put a stake in the ground that GetReal is on the scene and commands respect. The successful launch acts as a springboard from which to continue to build brand awareness, authority and demand for GetReal using integrated strategies.

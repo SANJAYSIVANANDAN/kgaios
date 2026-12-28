@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Insta360",
+  "title": "Insta360: TikTok Creator Content Generated 184K Views",
+  "url": "https://neoreach.com/case-studies/pingworth-insta360/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-095",
+  "results_found": [
+    "View count 184K",
+    "Reach 107.3K",
+    "Engagement volume 7K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

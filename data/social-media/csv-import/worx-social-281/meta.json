@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Giraffe Social",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Worx",
+  "title": "WORX built tools millions of people rely on. They just weren't talking about them online.",
+  "url": "https://www.giraffesocialmedia.co.uk/work/worx/",
+  "published_at": "2026-07-23",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-281",
+  "results_found": [
+    "Impressions 17,300,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

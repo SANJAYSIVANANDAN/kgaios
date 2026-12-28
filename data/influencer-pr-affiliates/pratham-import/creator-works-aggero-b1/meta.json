@@ -1,0 +1,27 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Creator Works",
+  "grade": "",
+  "type": "influencer (agency)",
+  "client": "Aggero",
+  "title": "Aggero Case Study: 200K+ B2B Impressions | CreatorWorks",
+  "url": "https://www.creator-works.com/our-work/aggero",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "influencer-007",
+  "results_found": [
+    "200K+",
+    "185%",
+    "100%",
+    "12 creators",
+    "$80",
+    "12 Creators"
+  ],
+  "note": "imported; influencer; reach only; agency-reported, not verified"
+}

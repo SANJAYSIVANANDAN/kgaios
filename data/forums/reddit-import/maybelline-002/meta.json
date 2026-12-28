@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Maybelline",
+  "title": "Maybelline",
+  "url": "https://www.glossy.co/beauty/maybelline-dived-deeper-into-reddit-to-promote-its-superstay-powder-foundation/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/maybelline",
+  "published_at": "2023-10-06",
+  "published_from": "imported record",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-002",
+  "results_found": [
+    "aided_awareness_lift: 8.6 points",
+    "purchase_intent_lift: 16.8 points"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

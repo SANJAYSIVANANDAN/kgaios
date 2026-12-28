@@ -1,0 +1,26 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Which? (agency: Brainlabs)",
+  "title": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+  "url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-015",
+  "results_found": [
+    "return on investment: 7.8 GBP per GBP 1 spent",
+    "time on site: 1.6 x",
+    "aided brand awareness lift (Category Takeovers): 5.4 points",
+    "awareness lift ('Mortgage Rates' content): 12.4 points",
+    "ad awareness lift (Free Form Ads): 11.5 points",
+    "click-through rate rank in media mix: 1 rank"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

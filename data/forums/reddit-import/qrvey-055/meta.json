@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Qrvey",
+  "title": "Reddit threads within omnichannel search",
+  "url": "https://www.scalerrs.co/case-studies/qrvey",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/qrvey",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-055",
+  "results_found": [
+    "pipeline from organic: $740K to $1.5M",
+    "inbound demo requests from organic social that came from Reddit: 100%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

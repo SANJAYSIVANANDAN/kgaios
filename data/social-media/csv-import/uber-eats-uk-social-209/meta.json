@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Nonsensical",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "Uber Eats UK",
+  "title": "Uber Eats UK: Launching a hyperlocal creator strategy",
+  "url": "https://nonsensical.agency/our_work/uber-eats-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-09-22",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-209",
+  "results_found": [
+    "Video views 1,745,662",
+    "Site or social clicks 18k"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

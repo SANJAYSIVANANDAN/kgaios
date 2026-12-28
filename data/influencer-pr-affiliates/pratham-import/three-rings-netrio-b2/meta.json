@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Three Rings",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Netrio",
+  "title": "Netrio Case Study | Three Rings",
+  "url": "https://www.threeringsinc.com/case-studies/netrio-case-study",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2025,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-005",
+  "results_found": [
+    "99 qualified opportunities",
+    "279.5%",
+    "132.35%",
+    "269.16%",
+    "226.67%"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed education nonprofit",
+  "title": "Ramadan giving programme",
+  "url": "https://skipthenoisemedia.com/work/education-nonprofit",
+  "listed_source_url": "https://skipthenoisemedia.com/work/education-nonprofit",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-068",
+  "results_found": [
+    "Reddit spend: $17,060",
+    "donations: 202",
+    "amount raised: $161,440",
+    "return: 9.46x"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

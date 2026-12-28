@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "NVIDIA",
+  "title": "NVIDIA: Tech Reviews and Livestreams Launched Shield",
+  "url": "https://neoreach.com/case-studies/nvidia/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-248",
+  "results_found": [
+    "Impressions 48.3M",
+    "Reach 13.4M",
+    "Followers or subscribers 25K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

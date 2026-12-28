@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "The HOTH",
+  "grade": "",
+  "type": "SEO",
+  "client": "Law Firm SEO",
+  "title": "Law Firm SEO: From 500 to 7,000 Monthly Visitors",
+  "url": "https://www.thehoth.com/case-studies/law-firm-seo-growth/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-10-22",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-395",
+  "results_found": [
+    "Traffic 7,000",
+    "Traffic 7,700"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

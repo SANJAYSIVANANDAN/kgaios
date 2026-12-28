@@ -1,0 +1,28 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Cloudian-Nvidia",
+  "title": "Cloudian-Nvidia",
+  "url": "https://levelupleads.io/blog/case-studies/cloudian-nvidia/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:01.144318+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_4093b655ad24570c",
+  "results_found": [
+    "28 meetings",
+    "$4.2 million",
+    "6.15%",
+    "$10M+",
+    "$30M",
+    "150%",
+    "100%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

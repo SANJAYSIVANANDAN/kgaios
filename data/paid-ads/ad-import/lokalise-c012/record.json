@@ -1,0 +1,19 @@
+{
+  "case_id": "c012",
+  "agency": "Hey Digital",
+  "client": "Lokalise",
+  "industry": "B2B SaaS – localisation / translation management",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads",
+    "Microsoft Ads",
+    "YouTube Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/lokalise",
+  "objective_problem": "Struggled to increase trials with paid media despite established Google foundation.",
+  "strategy_execution": "Structured funnel-based campaigns with tailored creatives and high-intent targeting across Google, Bing, Facebook, LinkedIn, Quora and YouTube; moved from automated bidding as it plateaued; fixed tracking triggers.",
+  "tracking_attribution": "Diagnosed broken conversion tracking and fixed triggers in Google Tag Manager.",
+  "results": "Trial signups +250%; Google CPA −50% in 2 months; Google trial registrations +229%; CPA −21% while volume grew faster than budget.",
+  "summary_and_lessons": "Fixing GTM conversion triggers and restructuring into funnel-based campaigns unlocked trial growth across search and social. Lesson: broken tracking silently caps automated bidding."
+}

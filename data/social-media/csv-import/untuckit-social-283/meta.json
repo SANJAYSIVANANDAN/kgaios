@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Paid social",
+  "client": "UNTUCKit",
+  "title": "UNTUCKit",
+  "url": "https://www.adquadrant.com/case-studies/untuckit",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-283",
+  "results_found": [
+    "Return on ad spend 1140%",
+    "Return on ad spend 462%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

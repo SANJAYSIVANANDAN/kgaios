@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Coolr",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Quaker: Share The Warmth",
+  "title": "Quaker: Share The Warmth",
+  "url": "https://wearecoolr.com/works/quaker-share-the-warmth/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-01-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-290",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

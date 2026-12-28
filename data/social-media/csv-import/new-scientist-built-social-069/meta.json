@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "New Scientist Built",
+  "title": "New Scientist Built an Intent Pool to Convert",
+  "url": "https://www.pepperagency.com/case-studies/new-scientist-built-an-intent-pool-to-convert",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-08-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-069",
+  "results_found": [
+    "View count 660K+",
+    "Engagement volume 43K+",
+    "Click-through rate 6x",
+    "Site or social clicks 94%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

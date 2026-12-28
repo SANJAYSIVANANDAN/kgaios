@@ -1,0 +1,25 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Sociallyin",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Mellow",
+  "title": "Mellow (Meta Ads)",
+  "url": "https://sociallyin.com/case-studies/mellow/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c104",
+  "results_found": [
+    "68,721 installs",
+    "$359K",
+    "$5.23",
+    "8,480 installs",
+    "$4.85",
+    "$4.45"
+  ],
+  "note": "imported summary, not the full page; same link also saved in social-media"
+}

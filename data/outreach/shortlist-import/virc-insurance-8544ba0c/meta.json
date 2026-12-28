@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Cleverly",
+  "grade": "",
+  "type": "directory card",
+  "client": "VIRC Insurance",
+  "title": "VIRC Insurance - 49 closed deals in 3 months",
+  "url": "https://www.cleverly.co/case-studies#case=card_8544ba0c7a7f8507",
+  "listed_source_url": "https://www.cleverly.co/case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:26.400670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_8544ba0c7a7f8507",
+  "results_found": [
+    "49 closed deals",
+    "307 meetings",
+    "54%",
+    "49%"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

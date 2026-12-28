@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Influencer",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Powering full-funnel impact",
+  "title": "Powering full-funnel impact",
+  "url": "https://www.influencer.com/case-studies/wonderskin",
+  "published_at": "2026-11-24",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-23",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-460",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

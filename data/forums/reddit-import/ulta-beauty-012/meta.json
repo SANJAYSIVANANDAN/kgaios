@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Ulta Beauty",
+  "title": "Ulta Beauty holiday Dynamic Product Ads",
+  "url": "https://rocketium.ai/academy/all/reddit-ad-specs",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/ulta-dpa",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-012",
+  "results_found": [
+    "roas: 66 percent higher",
+    "roas_peak_thanksgiving: 9 x"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "Zero Link Building",
+  "title": "Zero Link Building Case Study: 44% Increase In Traffic",
+  "url": "https://www.searchlogistics.com/case-studies/zero-link-building-case-study/",
+  "published_at": "2023-10-06",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-151",
+  "results_found": [
+    "Traffic from 5.4k to 7.8k",
+    "Traffic 44% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

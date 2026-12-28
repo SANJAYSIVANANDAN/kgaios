@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Hallmark Care Homes",
+  "title": "Organic Traffic Up 230% and Position One in 15 Counties",
+  "url": "https://absolute.digital/case-studies/hallmark-care-homes-seo/",
+  "published_at": "2026-07-28",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-08-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-413",
+  "results_found": [
+    "Organic traffic 230% increase stated",
+    "Organic traffic 32% increase stated",
+    "Traffic 8,728",
+    "Traffic 9,666",
+    "Traffic 32%"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

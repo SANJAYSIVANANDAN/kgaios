@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Uproar PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Rendever",
+  "title": "Rendever - Uproar by Moburst",
+  "url": "https://uproar.moburst.com/work/rendever/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2016,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-046",
+  "results_found": [
+    "$50M+",
+    "$1M+",
+    "43.3M+"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

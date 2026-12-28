@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Goat Agency",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "The War Within",
+  "title": "The War Within",
+  "url": "https://goatagency.com/work/world-of-warcraft-influencer-campaign/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-08-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-079",
+  "results_found": [
+    "Engagement volume 631,000",
+    "Social response performance 90%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

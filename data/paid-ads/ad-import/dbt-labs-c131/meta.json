@@ -1,0 +1,18 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Directive",
+  "grade": "",
+  "type": "imported summary",
+  "client": "dbt Labs",
+  "title": "dbt Labs (Google Ads, LinkedIn Ads, YouTube Ads, Reddit Ads)",
+  "url": "https://directiveconsulting.com/case-studies/dbt/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c131",
+  "results_found": [],
+  "note": "imported summary, not the full page"
+}

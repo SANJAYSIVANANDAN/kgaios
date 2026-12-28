@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Wise",
+  "title": "CEO AMA around Nasdaq listing",
+  "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "listed_source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-084",
+  "results_found": [
+    "AMA views: 20 million+",
+    "event reminders: 2,500",
+    "comments: 600",
+    "brand favourability lift: 11.8 points"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "Bigcommerce Baby Gear",
+  "title": "eCommerce SEO for a BigCommerce Baby Gear Retailer",
+  "url": "https://www.searchbloom.com/case-studies/ecommerce-seo/bigcommerce-baby-gear-retailer/",
+  "published_at": "2026-10-23",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-23",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-032",
+  "results_found": [
+    "Traffic 521",
+    "Traffic 11,315"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

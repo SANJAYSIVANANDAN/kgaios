@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Cameo",
+  "title": "Helping Cameo Scale Paid Revenue 113% While Improving Efficiency 30%",
+  "url": "https://nogood.io/case-study/cameo/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-448",
+  "results_found": [
+    "Sales or attributable revenue 113%",
+    "Return on ad spend 30%",
+    "Return on ad spend 21%"
+  ],
+  "note": "imported; publisher-reported, not verified; same link also saved in paid-ads"
+}

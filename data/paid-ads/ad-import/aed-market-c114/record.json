@@ -1,0 +1,16 @@
+{
+  "case_id": "c114",
+  "agency": "JumpFly",
+  "client": "AED Market",
+  "industry": "E-commerce – AEDs & defibrillators",
+  "channels": [
+    "Google Ads",
+    "Microsoft Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/aed-market/",
+  "objective_problem": "Increase ROAS in a competitive market with limited budget.",
+  "strategy_execution": "Filled feed gaps (brand, MPN, UPC); added brand/MPN to product titles (Bing best practice); daily Merchant Center feed import; rebuilt Shopping from one 'All Products' group to brand-level ad groups; layered remarketing and in-market audiences for long purchase cycles.",
+  "tracking_attribution": "ROAS tracked across Google and Microsoft.",
+  "results": "ROAS 585%; budget increased 73% YoY; Shopping 63% of spend and revenue.",
+  "summary_and_lessons": "Feed data quality plus brand-level Shopping structure improved bidding control. Lesson: product identifiers and titles drive Shopping relevance."
+}

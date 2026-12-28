@@ -1,0 +1,25 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Grow",
+  "title": "How CIENCE Generated Over 60% Of Sales For a Marketing Agency",
+  "url": "https://www.cience.com/case-studies/grow/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:34:22.780457+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_211c84e222f0a0f9",
+  "results_found": [
+    "150%",
+    "367%",
+    "71%",
+    "62%",
+    "148%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

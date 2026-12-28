@@ -1,0 +1,20 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "HawkSEM",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Peninsula General Insurance",
+  "title": "Peninsula General Insurance (Google Ads)",
+  "url": "https://hawksem.com/results/peninsula-insurance-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c202",
+  "results_found": [
+    "−66%"
+  ],
+  "note": "imported summary, not the full page"
+}

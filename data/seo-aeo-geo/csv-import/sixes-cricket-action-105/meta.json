@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "StudioHawk",
+  "grade": "",
+  "type": "SEO",
+  "client": "Sixes Cricket",
+  "title": "Hitting for six in tough conditions for Sixes Cricket",
+  "url": "https://studiohawk.co.uk/case-studies/sixes-cricket",
+  "published_at": "2026-11-24",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-12-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-105",
+  "results_found": [
+    "Organic revenue +25% increase stated",
+    "Traffic 57% increase stated",
+    "Traffic 60% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

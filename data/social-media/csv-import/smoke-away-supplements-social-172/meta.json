@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "Voy Media",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Smoke Away – Supplements",
+  "title": "Smoke Away – Supplements",
+  "url": "https://voymedia.com/case-studies/smoke-away/",
+  "published_at": "2021-05-11",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2021-05-11",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-172",
+  "results_found": [
+    "Conversion rate from 1% to 2%",
+    "Conversion rate 56%",
+    "Sales or attributable revenue $750k"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

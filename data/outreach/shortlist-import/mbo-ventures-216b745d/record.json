@@ -1,0 +1,25 @@
+{
+  "id": "card_216b745d7d912674",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "MBO Ventures",
+    "industry_as_published": "Financial Services",
+    "headline_and_context_as_published": [
+      "20 meetings booked in 4 months",
+      "27% Reply Rate",
+      "Darren G.",
+      "Managing Partner",
+      "Darren G.",
+      "Managing Partner",
+      "Cold Email"
+    ],
+    "strategy_as_published": "Established enterprise-level email infrastructure with multi-IP setup and DMARC enforcement, maintaining 93% deliverability. Targeting combined financial data with growth indicators to identify companies seeking investment opportunities. Messaging focused on investment metrics and market opportunities, using personalized tokens and industry-specific content. ROI-focused subject lines achieved 52% higher engagement, while deal-specific examples increased response rates by 46%.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

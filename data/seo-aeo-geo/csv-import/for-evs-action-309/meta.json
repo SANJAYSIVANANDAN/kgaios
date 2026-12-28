@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Aira",
+  "grade": "",
+  "type": "SEO",
+  "client": "For Evs",
+  "title": "How we grew keyword visibility by 779% YoY and landed 174 pieces of coverage for a new UK EV subscription brand",
+  "url": "https://aira.net/case-studies/seo-pr-for-evs/",
+  "published_at": "2026-07-20",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-07-24",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-309",
+  "results_found": [
+    "Backlinks or placements 76",
+    "Traffic 3,800+"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (robots.txt returned HTTP 403)"
+}

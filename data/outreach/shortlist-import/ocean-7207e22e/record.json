@@ -1,0 +1,25 @@
+{
+  "id": "card_7207e22ea7cc401d",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Ocean",
+    "industry_as_published": "Saas",
+    "headline_and_context_as_published": [
+      "20 meetings booked in 1 month",
+      "37% Reply Rate",
+      "Dave Schneider",
+      "VP of Marketing",
+      "Dave Schneider",
+      "VP of Marketing",
+      "Cold Email"
+    ],
+    "strategy_as_published": "For Ocean's B2B lead generation platform, we targeted agencies seeking to enhance their prospecting. Our enterprise Azure setup with 2 USA IPs and 100 Outlook accounts reached agency leaders through multi-provider verification. Messaging emphasized platform effectiveness with concrete metrics. This approach generated a 37% reply rate and secured 20 qualified meetings in just one month, with account executives competing for the leads.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

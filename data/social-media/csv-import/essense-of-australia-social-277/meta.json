@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Essense of Australia",
+  "title": "Essense of Australia",
+  "url": "https://www.theshelf.com/case-study/essense-of-australia/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-277",
+  "results_found": [
+    "CPM or CPE $1.05",
+    "Engagement volume 3.41%",
+    "Impressions 148.8M",
+    "Impressions 510K+",
+    "Engagement volume 240K+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

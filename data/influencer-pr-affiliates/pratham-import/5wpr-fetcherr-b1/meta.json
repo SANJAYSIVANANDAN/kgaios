@@ -1,0 +1,27 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "5WPR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Fetcherr",
+  "title": "Fetcherr PR Case Study: AI Communications | 5WPR",
+  "url": "https://www.5wpr.com/practice/fetcherr-airline-ai-pr-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2025,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-020",
+  "results_found": [
+    "263 earned placements",
+    "4.2 billion",
+    "$12.5 million",
+    "$90 million",
+    "635,000 impressions",
+    "6,000 engagements"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

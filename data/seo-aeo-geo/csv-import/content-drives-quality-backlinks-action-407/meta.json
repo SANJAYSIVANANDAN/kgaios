@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "seoplus+",
+  "grade": "",
+  "type": "SEO",
+  "client": "Content Drives Quality Backlinks",
+  "title": "Case Study Content Drives Quality Backlinks",
+  "url": "https://seoplus.com/case-studies/content-drives-quality-backlinks/",
+  "published_at": "2025-07-10",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-07-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-407",
+  "results_found": [
+    "Backlinks or placements 6",
+    "Search impressions or clicks 12,000+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

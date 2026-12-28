@@ -1,0 +1,36 @@
+{
+  "id": "page_c808a8cb83e38c34",
+  "record_type": "individual_page_candidate",
+  "record": {
+    "url": "https://belkins.io/case-studies/lead-generation-for-computing-education-platform",
+    "source": "Belkins",
+    "title": "Lead generation for computing education platform",
+    "topics": "case_study|leads",
+    "sitemap": "https://belkins.io/sitemap.xml",
+    "lastmod": "",
+    "fetched_utc": "2026-12-16T07:47:33.407676+00:00",
+    "chars": 3901,
+    "sha256": "998b9996d9ce8740dc157f105c8364090dae7e24c1129fe1d587122435b02fe9",
+    "text_file": "texts\\c808a8cb83e38c347f8de957.txt",
+    "reuse_status": "not_reviewed",
+    "review_status": "human_review_required",
+    "text": "Results first\nFor Codio, we booked 80 appointments with universities and schools, outperforming its KPI every month. Alongside outbound, a nurturing campaign for inbound leads added 12 more appointments.\n80 appointments\nin 7 months\n145% average KPI\n, with targets exceeded every month\n12 appointments\nfrom nurturing inbound website leads over 6 months\n6,000 leads\nresearched\n21% reply rate\n, with open rates peaking at 76%\n200% growth in new members\nin the first 6 weeks\nThe market was small and specific: computer science departments at universities and schools, many of which already knew Codio. Results came from adapting to that audience, with shorter emails, a focus on finding the right contact rather than the most senior one, and re-engaging institutions that already had the product.\n“Belkins reps booked 80 meetings for 7 months of work, which was very satisfying for us. They’re incredibly flexible and creative and are highly talented researchers.”\n— Joshua Ball, VP of Marketing, Codio\nThe challenge: A niche market + a small team\nCodio’s in-house team was small, and it couldn’t keep both outbound and inbound running consistently. The company needed a partner to run outreach and manage the workflows using its own proven approaches. The market made this harder: Codio sells to a narrow group of education buyers, and it needed a partner that could understand that market quickly and adapt to it.\nOur approach and playbook\nThe campaign ran on cold email, with additional support for Codio’s inbound lead flow.\nRe-engaging universities that already had Codio\nMany of the world’s top 200 universities already used Codio but weren’t using it as actively as expected. The team ran targeted campaigns to re-engage these accounts and renew demand for the product.\nTesting tone and message length\nThe first assumption was that universities would respond best to long, formal emails. Testing showed the opposite: short, direct messages got more traction and delivered more value for this audience.\nReaching the right contact, not the most senior one\nThe team built the outreach on Belkins’ referral approach: emails that asked whether the prospect was the right contact or mentioned a colleague who might be. Targeting the most senior people at each institution didn’t produce results; the referral approach engaged more people and found the decision-makers within each department.\nTurning inbound leads into appointments\nCodio also wanted more value from leads coming through its website. The team integrated HubSpot CRM, helped manage incoming leads, and filtered out irrelevant ones. A nurturing campaign for these inbound leads produced 12 appointments over 6 months.\nObstacles along the way: A narrow audience that ignored senior-level outreach\nWith such a small target market, every campaign had to fit Codio’s processes, workflows, and needs closely. The team immersed itself in how Codio worked to build campaigns that resonated. The biggest correction came early: outreach to the most senior prospects didn’t work, so the team shifted to the referral approach to engage more people in each institution.\nLessons: What this campaign shows about selling to universities\nDon’t assume academia wants formal.\nShort, direct emails outperformed long, formal ones.\nFind the right contact before the senior one.\nAsking about the right person reached decision-makers that top-down outreach missed.\nRe-engage existing accounts.\nUniversities already using Codio were a ready audience for renewed demand.\nConnect outbound and inbound.\nHandling website leads alongside outreach added appointments a lean team would otherwise have missed.\nThis approach fits edtech and other companies selling into a narrow, well-defined education market with a small internal team. A company with a broad market and a full sales development team would need less of the inbound support and more volume-focused testing.",
+    "document_type": "individual_case_candidate",
+    "publisher_type": "outbound_agency",
+    "publisher_claims_independently_verified": false,
+    "reuse_rights": "not_reviewed",
+    "cleaning_notes": [],
+    "automated_evidence_excerpts": {
+      "email": "and it needed a partner that could understand that market quickly and adapt to it. Our approach and playbook The campaign ran on cold email, with additional support for Codio’s inbound lead flow. Re-engaging universities that already had Codio Many of the world’s top 200 universities already used Codio but weren’t usi",
+      "challenge": "for us. They’re incredibly flexible and creative and are highly talented researchers.” — Joshua Ball, VP of Marketing, Codio The challenge: A niche market + a small team Codio’s in-house team was small, and it couldn’t keep both outbound and inbound running consistently. The company needed a partner to run outreach a",
+      "approach": "odio, we booked 80 appointments with universities and schools, outperforming its KPI every month. Alongside outbound, a nurturing campaign for inbound leads added 12 more appointments. 80 appointments in 7 months 145% average KPI , with targets exceeded every month 12 appointments from nurturing inbound website leads",
+      "outcome": "Results first For Codio, we booked 80 appointments with universities and schools, outperforming its KPI every month. Alongside outbound, a nurturing campaign for inbound leads added 12 mo",
+      "metric": "Results first For Codio, we booked 80 appointments with universities and schools, outperforming its KPI every month. Alongside outbound, a nurturing campaign for inbound leads added 12 more appointments. 80 appointments in 7 month"
+    },
+    "candidate_channels": [
+      "email"
+    ],
+    "quality_flags": [],
+    "evidence_notice": "Automated excerpts are context only; verify that they describe this case and that metrics are outcomes. Publisher claims are not independently verified."
+  }
+}

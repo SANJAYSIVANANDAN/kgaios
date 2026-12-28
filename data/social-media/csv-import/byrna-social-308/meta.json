@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Byrna",
+  "title": "Byrna: Personal Safety Stories Across 26 Placements",
+  "url": "https://neoreach.com/case-studies/byrna/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-308",
+  "results_found": [
+    "Impressions 331K",
+    "Engagement volume 22K",
+    "Video views 184K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

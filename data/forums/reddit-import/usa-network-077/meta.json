@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "USA Network",
+  "title": "The Fall of Sam Axe AMA",
+  "url": "https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything",
+  "listed_source_url": "https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-077",
+  "results_found": [
+    "comments in 24 hours: 4,500+",
+    "submission score: 2,835",
+    "site hits: nearly 50K"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

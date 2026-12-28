@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Boston University",
+  "title": "Memory manipulation research AMA",
+  "url": "https://shortyawards.com/12th/making-memory-manipulation-memorable-reimagining-research-promotion",
+  "listed_source_url": "https://shortyawards.com/12th/making-memory-manipulation-memorable-reimagining-research-promotion",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-149",
+  "results_found": [
+    "AMA comments: almost 800",
+    "upvotes: over 3,500"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

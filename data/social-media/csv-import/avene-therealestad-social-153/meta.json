@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "We Are Social",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Avene Therealestad",
+  "title": "AVÃNE – #THEREALESTAD Beauty AvÃ¨ne France",
+  "url": "https://wearesocial.com/uk/case-study/avene-therealestad/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-03-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-153",
+  "results_found": [
+    "Impressions 45 million",
+    "Reach 1.4M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

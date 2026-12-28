@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Paid social",
+  "client": "iFinance Canada",
+  "title": "iFinance Canada",
+  "url": "https://thegoodmarketer.co.uk/case-study/ifinance-canada/",
+  "published_at": "2024-12-18",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-213",
+  "results_found": [
+    "CPA or CPC 33%",
+    "Click-through rate 65%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

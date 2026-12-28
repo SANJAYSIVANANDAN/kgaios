@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Influencer",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Coca Cola Magic",
+  "title": "Real magic at meal time",
+  "url": "https://www.influencer.com/case-studies/coca-cola-magic-at-meal-time",
+  "published_at": "2025-11-25",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-25",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-137",
+  "results_found": [
+    "Impressions 34.5 million"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

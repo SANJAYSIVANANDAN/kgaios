@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for industrial IoT solutions manufacturer",
+  "url": "https://belkins.io/case-studies/lead-generation-for-industrial-iot-solutions-manufacturer",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:47:43.346350+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_1f80d7fca4efd003",
+  "results_found": [
+    "15 appointments",
+    "101 appointments",
+    "29 appointments",
+    "12 OEM deals",
+    "1.5%",
+    "60%",
+    "81%",
+    "17%",
+    "12 of those deals"
+  ],
+  "note": "imported full page text; unreviewed"
+}

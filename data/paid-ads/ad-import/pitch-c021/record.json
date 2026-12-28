@@ -1,0 +1,16 @@
+{
+  "case_id": "c021",
+  "agency": "Hey Digital",
+  "client": "Pitch",
+  "industry": "B2B SaaS – presentation software",
+  "channels": [
+    "Google Ads",
+    "Meta Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/pitch",
+  "objective_problem": "Improve Facebook performance and expand into Google Ads despite past poor search results.",
+  "strategy_execution": "Reviewed past performance to avoid repeating mistakes; one experiment at a time on Facebook; gradually launched two simple Google Ads campaigns before expanding.",
+  "tracking_attribution": "Signups and CPA tracked per platform.",
+  "results": "Signups +56% overall; Facebook spend −20% with CPA −22%; Google drove 47% of monthly signups.",
+  "summary_and_lessons": "Sequential, single-variable experimentation and a cautious search launch rebuilt trust in paid. Lesson: introduce changes one at a time so wins are attributable."
+}

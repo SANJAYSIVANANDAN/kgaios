@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Snickers",
+  "title": "Snickers: A TikTok Creator Partnership With 1.4M Views",
+  "url": "https://neoreach.com/case-studies/snickers/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-183",
+  "results_found": [
+    "View count 1.4M",
+    "Engagement volume 5.2K",
+    "Reach 192.5K",
+    "View count 382.6K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

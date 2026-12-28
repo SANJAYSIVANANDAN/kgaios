@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for a cloud-based design and engineering solution",
+  "url": "https://belkins.io/case-studies/lead-generation-for-a-cloud-based-engineering-platform",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:13:05.780142+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_0abba09bcecbd463",
+  "results_found": [
+    "30%",
+    "$2,000"
+  ],
+  "note": "imported full page text; unreviewed"
+}

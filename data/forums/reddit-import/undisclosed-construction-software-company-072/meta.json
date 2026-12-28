@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed construction software company",
+  "title": "Reddit visibility through daily helpful replies",
+  "url": "https://outreachbloom.com/case-studies/b2b-software-reddit-marketing",
+  "listed_source_url": "https://outreachbloom.com/case-studies/b2b-software-reddit-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-072",
+  "results_found": [
+    "share of ranking threads mentioning client: 35.3%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "5WPR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Huntress",
+  "title": "Huntress Cybersecurity PR Case Study: 104 Placements | 5WPR",
+  "url": "https://www.5wpr.com/practice/Huntress.cfm",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-016",
+  "results_found": [
+    "104 Placements",
+    "104 placements",
+    "14 billion",
+    "90%",
+    "129 placements"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

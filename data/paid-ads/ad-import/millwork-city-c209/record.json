@@ -1,0 +1,15 @@
+{
+  "case_id": "c209",
+  "agency": "JumpFly",
+  "client": "Millwork City",
+  "industry": "E-commerce – home improvement millwork",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/millwork-city/",
+  "objective_problem": "Long purchase cycles where customers spend more after more research.",
+  "strategy_execution": "Improved attribution to value upper-funnel activity; automated bidding acting on richer signals; Similar Audiences to find new customers; remarketing across display, search and YouTube.",
+  "tracking_attribution": "Improved (non-last-click) attribution.",
+  "results": "AdWords AOV more than doubled with same order count; audiences now ~20% of spend.",
+  "summary_and_lessons": "Crediting research-stage clicks let automation invest earlier in the journey, raising AOV. Lesson: long cycles need attribution beyond last click."
+}

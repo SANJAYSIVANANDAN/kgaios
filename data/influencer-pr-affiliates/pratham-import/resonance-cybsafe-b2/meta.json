@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Resonance",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "CybSafe",
+  "title": "CybSafe BEHAVE campaign: 16 deals influenced | Resonance PR",
+  "url": "https://www.resonancecrowd.com/case-studies/behave-campaign-cybsafe",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2024,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-006",
+  "results_found": [
+    "156 pieces",
+    "16 deals",
+    "296 report downloads"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

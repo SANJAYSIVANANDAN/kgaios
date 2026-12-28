@@ -1,0 +1,22 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Uproar PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "VizyPay",
+  "title": "VizyPay - Uproar by Moburst",
+  "url": "https://uproar.moburst.com/work/vizypay/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2026,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-042",
+  "results_found": [
+    "$30M+"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

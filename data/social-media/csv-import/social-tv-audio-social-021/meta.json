@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Tinuiti",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Social Tv Audio",
+  "title": "Refreshing the Pipeline with an Omni-Channel Strategy",
+  "url": "https://tinuiti.com/work/social-tv-audio-case-study-liquid-iv/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-06-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-021",
+  "results_found": [
+    "Return on ad spend 17x increase stated",
+    "CPA or CPC 94% decrease stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

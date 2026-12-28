@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Blued",
+  "title": "Blued",
+  "url": "https://www.theshelf.com/case-study/blued/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-160",
+  "results_found": [
+    "Reach 1,273,202",
+    "Impressions 747,728",
+    "Engagement rate 13.90%",
+    "Engagement rate 22.22%",
+    "Site or social clicks 18,788"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

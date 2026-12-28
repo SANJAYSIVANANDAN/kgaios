@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Thrive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Qualis",
+  "title": "Qualis | Residential Home Services Company SEO Case Study",
+  "url": "https://thriveagency.com/case-study/qualis/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-10-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-084",
+  "results_found": [
+    "Organic leads or conversions 68% increase stated",
+    "Search rankings or keywords 10"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

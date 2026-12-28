@@ -1,0 +1,19 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Events.com",
+  "title": "Events.com Case Study",
+  "url": "https://www.cience.com/case-studies/events-com/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:34:01.726016+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_5ccf6149062ab797",
+  "results_found": [],
+  "note": "imported full page text; unreviewed; no result number"
+}

@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "MuteSix",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Sebastian Cruz Couture",
+  "title": "Sebastian Cruz Couture - Mutesix",
+  "url": "https://mutesix.com/blog/case-study/sebastian-cruz/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2022-09-20",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-413",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

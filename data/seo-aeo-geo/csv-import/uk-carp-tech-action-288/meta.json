@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Uk Carp Tech",
+  "title": "Organic Traffic Value Up 246% in a Year",
+  "url": "https://absolute.digital/case-studies/uk-carp-tech-seo/",
+  "published_at": "2026-09-17",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-09-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-288",
+  "results_found": [
+    "Estimated traffic value 246% increase stated",
+    "Organic traffic +246% increase stated",
+    "Organic traffic 62% increase stated",
+    "Traffic from 1,176 to 1,546"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

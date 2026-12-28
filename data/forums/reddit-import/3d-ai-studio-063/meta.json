@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "3D AI Studio",
+  "title": "90-day Reddit creative testing",
+  "url": "https://skipthenoisemedia.com/work/3d-ai-studio",
+  "listed_source_url": "https://skipthenoisemedia.com/work/3d-ai-studio",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-063",
+  "results_found": [
+    "cost per acquisition: €30.52 by month 4",
+    "month-over-month CPA drop: 45%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "Socialchain",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Broadening Readership Of",
+  "title": "Broadening the Readership of The Times and Sunday Times",
+  "url": "https://www.socialchain.com/our-work/broadening-the-readership-of-the-times-and-sunday-times/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-090",
+  "results_found": [
+    "View count 1.2m",
+    "Engagement volume 34.9k",
+    "Site or social clicks 1,481",
+    "View count 6.5 million"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

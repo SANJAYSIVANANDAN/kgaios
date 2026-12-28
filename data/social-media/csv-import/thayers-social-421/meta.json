@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Campfire",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Thayers",
+  "title": "Thayers: How we got the UK talking about Poreplay.",
+  "url": "https://www.campfire.co.uk/case-studies/thayers-toner-uk-launch-poreplay",
+  "published_at": "2026-10-16",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-421",
+  "results_found": [
+    "Video views 32.4M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

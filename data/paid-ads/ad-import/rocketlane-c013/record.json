@@ -1,0 +1,17 @@
+{
+  "case_id": "c013",
+  "agency": "GrowthSpree",
+  "client": "Rocketlane",
+  "industry": "B2B SaaS – customer onboarding platform",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://www.growthspreeofficial.com/case-studies/rocketlane",
+  "objective_problem": "Too few demos booked, leaky two-step form-to-demo funnel, LinkedIn/Facebook not gaining traction.",
+  "strategy_execution": "Built marketing infrastructure first, then BOFU campaigns on Google, LinkedIn and Facebook; remarketing to lower cost per demo; funnel optimisation of form + scheduling steps.",
+  "tracking_attribution": "GA/GTM event and heatmap tracking, ad pixels, HubSpot, Salesforce and Outreach integrated before optimisation.",
+  "results": "Cost per demo −36% (to $540 via remarketing); inbound sales +15% MoM; 900+ new prospects.",
+  "summary_and_lessons": "Measurement infrastructure came before media; then BOFU and remarketing cut demo cost. Lesson: you cannot optimise a funnel you cannot see end to end."
+}

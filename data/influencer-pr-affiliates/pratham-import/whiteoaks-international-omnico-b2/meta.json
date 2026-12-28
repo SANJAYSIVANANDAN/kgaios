@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Whiteoaks International",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Omnico",
+  "title": "Supporting lead generation through compelling content - Whiteoaks PR",
+  "url": "https://whiteoaks.co.uk/work/omnico-integrated-marketing/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-001",
+  "results_found": [
+    "£12million",
+    "£6million",
+    "200 pieces",
+    "50 active sales"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

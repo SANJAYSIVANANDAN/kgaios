@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Gamic Media",
+  "title": "How Gamic Media Hit 52% Positive Reply Rate Using Smartlead",
+  "url": "https://www.smartlead.ai/case-study/gamic-media",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T11:00:42.542882+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_fe1522f8f0f5f0aa",
+  "results_found": [
+    "50%",
+    "52%",
+    "300 positive replies",
+    "57 warm leads",
+    "16%",
+    "12%",
+    "17K",
+    "300+ positive replies",
+    "10 positive replies"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency; no result number"
+}

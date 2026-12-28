@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "Clothing Accessories Public",
+  "title": "Public Safety Equipment and Apparel Retailer",
+  "url": "https://www.searchbloom.com/case-studies/ecommerce-seo/clothing-accessories-public-safety-professionals/",
+  "published_at": "2020-03-09",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-123",
+  "results_found": [
+    "Search rankings or keywords 92% increase stated",
+    "Search rankings or keywords 128% increase stated",
+    "Organic traffic 29% increase stated",
+    "Organic revenue 8.5% increase stated",
+    "Revenue or sales 8.5%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Resx",
+  "title": "Helping ResX Increase Organic Social Impressions 227% YoY",
+  "url": "https://nogood.io/case-study/resx/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-04-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-058",
+  "results_found": [
+    "Impressions 227%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

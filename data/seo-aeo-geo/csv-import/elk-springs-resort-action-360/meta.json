@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Elk Springs Resort",
+  "title": "Siege Media achieved 10X+ organic traffic growth for a vacation rental company",
+  "url": "https://www.siegemedia.com/work/elk-springs-resort-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-02-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-360",
+  "results_found": [
+    "Organic traffic 10X+",
+    "Organic traffic 1,487.5%",
+    "Organic traffic 1,500% increase stated",
+    "Estimated traffic value 1,300% increase stated",
+    "Estimated traffic value 102% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "SellEnvo",
+  "title": "SellEnvo",
+  "url": "https://levelupleads.io/blog/case-studies/sellenvo/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:48.746275+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_717ead905fc2315b",
+  "results_found": [
+    "100%",
+    "3x",
+    "7 meetings",
+    "7 Meetings",
+    "9.3%",
+    "$10M+",
+    "$30M",
+    "150%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

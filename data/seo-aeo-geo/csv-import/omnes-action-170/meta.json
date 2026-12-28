@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "StudioHawk",
+  "grade": "",
+  "type": "SEO",
+  "client": "Omnes",
+  "title": "Delivering a 1,036% SEO ROI for OMNES",
+  "url": "https://studiohawk.co.uk/case-studies/omnes/",
+  "published_at": "2026-11-24",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-12-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-170",
+  "results_found": [
+    "Organic revenue 104% increase stated",
+    "Search rankings or keywords 52% increase stated",
+    "Search rankings or keywords 49% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

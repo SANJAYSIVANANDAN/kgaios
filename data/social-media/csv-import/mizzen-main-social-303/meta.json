@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Wpromote",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Mizzen+Main",
+  "title": "Mizzen+Main",
+  "url": "https://www.wpromote.com/case-studies/mizzen-main/",
+  "published_at": "2020-05-08",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-06-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-303",
+  "results_found": [
+    "Orders or conversions 2.3X increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

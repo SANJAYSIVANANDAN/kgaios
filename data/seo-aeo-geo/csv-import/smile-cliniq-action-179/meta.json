@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Smile Cliniq",
+  "title": "New Bookings Up 206% and Organic Traffic Up 418%",
+  "url": "https://absolute.digital/case-studies/smile-cliniq-seo/",
+  "published_at": "2026-08-06",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-179",
+  "results_found": [
+    "Organic traffic 418% increase stated",
+    "Leads or conversions 206% increase stated",
+    "Traffic 8",
+    "Organic traffic 104% increase stated",
+    "Traffic 17,106"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

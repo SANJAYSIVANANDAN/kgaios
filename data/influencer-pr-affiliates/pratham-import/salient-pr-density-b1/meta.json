@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Salient PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Density",
+  "title": "Density Case Study | Workplace Intelligence PR | Salient PR",
+  "url": "https://www.salientpr.com/cases/density",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2020,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-037",
+  "results_found": [
+    "135 Pieces",
+    "6.1M",
+    "12.1K",
+    "$51M",
+    "1.25 billion"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

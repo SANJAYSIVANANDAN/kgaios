@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Original Penguin Fragrance",
+  "title": "Original penguin blue label fragrance campaign | influencer-driven success",
+  "url": "https://www.theshelf.com/case-study/perry-ellis-penguin-cologne/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-11-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-126",
+  "results_found": [
+    "Click-through rate 2.2%",
+    "Impressions 8.7 million",
+    "Engagement rate 2.81%",
+    "Engagement rate 7.98%",
+    "Engagement rate 6.8%+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

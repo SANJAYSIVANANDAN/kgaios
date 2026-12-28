@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Career Accelerator",
+  "title": "Career Accelerator",
+  "url": "https://thegoodmarketer.co.uk/case-study/career-accelerator/",
+  "published_at": "2022-07-14",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-075",
+  "results_found": [
+    "Leads or sign-ups 127",
+    "Impressions 287K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

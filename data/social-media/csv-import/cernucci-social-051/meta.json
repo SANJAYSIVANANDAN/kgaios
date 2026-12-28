@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Voy Media",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Cernucci",
+  "title": "Cernucci – Fashion – Snapchat Ads",
+  "url": "https://voymedia.com/case-studies/cernucci/",
+  "published_at": "2021-05-07",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2021-05-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-051",
+  "results_found": [
+    "Return on ad spend 8.58",
+    "CPM or CPE $0.84",
+    "CPA or CPC $11.19",
+    "Site or social clicks 584,574",
+    "Orders or conversions 8,598"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

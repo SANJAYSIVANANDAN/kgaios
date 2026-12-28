@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "First Saturday Lime",
+  "title": "First Saturday Lime: $1.3M in TikTok Shop sales in a single month",
+  "url": "https://www.adquadrant.com/case-studies/first-saturday-lime-tiktok-shop",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-295",
+  "results_found": [
+    "Sales or attributable revenue $1.3M",
+    "Return on ad spend 7.10"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

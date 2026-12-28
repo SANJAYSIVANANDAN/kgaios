@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Kia",
+  "title": "Kia Tasman (Australia)",
+  "url": "https://www.mediaweek.com.au/how-kia-cracked-reddit-inside-the-tasman-campaign-that-delivered-standout-results/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/kia",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-028",
+  "results_found": [
+    "time_spent: 480 percent higher",
+    "ad_awareness_lift: 8 points",
+    "aided_awareness_lift_auction: 6 points",
+    "ad_awareness_lift_takeover: 5.6 points"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

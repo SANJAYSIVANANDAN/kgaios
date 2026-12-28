@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "AdLift",
+  "grade": "",
+  "type": "SEO",
+  "client": "HDFC Bank",
+  "title": "HDFC Bank Case Study",
+  "url": "https://www.adlift.com/case-study/hdfc-seo-content-marketing/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-07-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-285",
+  "results_found": [
+    "Organic traffic 65%",
+    "Search rankings or keywords 118%",
+    "Search rankings or keywords 121%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

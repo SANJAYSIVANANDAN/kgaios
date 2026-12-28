@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "ChatterBlast",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Fifa World Cup",
+  "title": "FIFA World Cup 26™ Philadelphia",
+  "url": "https://chatterblast.com/case-study/fifa-world-cup-26-philadelphia/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-10-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-388",
+  "results_found": [
+    "Impressions 2.2M+",
+    "Engagement volume 78K+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

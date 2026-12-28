@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "first_person_or_marketing_blog",
+  "client": "Song of Iron",
+  "title": "Announcement and anniversary Reddit posts",
+  "url": "https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/",
+  "listed_source_url": "https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-153",
+  "results_found": [
+    "upvotes: 135,000",
+    "wishlists within 7 days: 13,000",
+    "anniversary post wishlists: 8,500"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

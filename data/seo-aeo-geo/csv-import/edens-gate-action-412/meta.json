@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Edens Gate",
+  "title": "Position 21 to Page One on an 11,000-Search Term",
+  "url": "https://absolute.digital/case-studies/edens-gate-seo/",
+  "published_at": "2026-07-28",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-08-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-412",
+  "results_found": [
+    "Leads or conversions 306%",
+    "Search rankings or keywords from 270 to 1,199,",
+    "Search rankings or keywords 93",
+    "Organic traffic from 1,313 to 9,171,"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

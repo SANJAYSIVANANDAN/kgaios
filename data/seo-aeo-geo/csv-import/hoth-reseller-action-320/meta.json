@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "The HOTH",
+  "grade": "",
+  "type": "SEO",
+  "client": "Hoth Reseller",
+  "title": "Ad Agency Sees 2x Net Income YOY with HOTH Reseller Service",
+  "url": "https://www.thehoth.com/case-studies/hoth-reseller-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-10-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-320",
+  "results_found": [
+    "Revenue or sales 135% increase stated",
+    "Leads or conversions 2x increase stated",
+    "Organic traffic 98.92% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

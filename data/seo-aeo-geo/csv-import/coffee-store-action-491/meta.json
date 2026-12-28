@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "Coffee Store",
+  "title": "Seller of small-batch artisan coffee crafted by master roasters",
+  "url": "https://www.searchbloom.com/case-studies/ecommerce-seo/coffee-store/",
+  "published_at": "2024-06-11",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-04-23",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-491",
+  "results_found": [
+    "Revenue or sales 8% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

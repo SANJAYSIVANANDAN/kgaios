@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Lasercap Company",
+  "title": "WordPress Web Development & Digital Marketing Case Study - LaserCap",
+  "url": "https://coalitiontechnologies.com/portfolio/lasercap-company",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-05-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-080",
+  "results_found": [
+    "Return on investment or ad spend 1,106%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

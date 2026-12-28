@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Tinuiti",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Ims Elf",
+  "title": "Strategic Cross-Channel Audience Targeting Boosts Beauty Brand’s Impressions 63% YoY",
+  "url": "https://tinuiti.com/work/ims-case-study-elf/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-06-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-061",
+  "results_found": [
+    "Impressions 63%",
+    "Orders or conversions +38% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

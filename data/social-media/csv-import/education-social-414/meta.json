@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "Voy Media",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Education",
+  "title": "Education – A Fine Parent",
+  "url": "https://voymedia.com/case-studies/a-fine-parent/",
+  "published_at": "2022-12-18",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2022-12-18",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-414",
+  "results_found": [
+    "Sales or attributable revenue $52k",
+    "Return on ad spend 2.51",
+    "Paid media cost $20k"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

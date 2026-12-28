@@ -1,0 +1,25 @@
+{
+  "id": "card_f12ec99191f5b026",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "3rd Degree Screening",
+    "industry_as_published": "Staffing & Recruiting",
+    "headline_and_context_as_published": [
+      "3 new clients in 1 month",
+      "24% Reply Rate",
+      "Jimmy W.",
+      "CEO",
+      "Jimmy W.",
+      "CEO",
+      "Cold Email"
+    ],
+    "strategy_as_published": "For 3rd Degree Screening's background check services, we crafted a targeted outreach to scaling companies' HR leaders. Our enterprise infrastructure, powered by 2 USA IPs and 100 Outlook inboxes on Azure, maintained 98% deliverability. To find the right decision-makers, we combined six-provider waterfall verification with data on companies posting 10+ monthly jobs. Our messages resonated by addressing specific compliance risks and showcasing 24-hour turnaround times with relevant client examples. The strategy delivered impressive results: 24% response rate, 15+ qualified leads, and three new enterprise clients within 30 days.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

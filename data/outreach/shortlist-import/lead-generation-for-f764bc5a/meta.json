@@ -1,0 +1,26 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for a Mini PC Manufacturer",
+  "url": "https://belkins.io/case-studies/lead-generation-for-nucs-manufacturer",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:47:49.517378+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_f764bc5a69398fd6",
+  "results_found": [
+    "109 qualified appointments",
+    "10,510 leads",
+    "48%",
+    "80%",
+    "11%",
+    "24%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

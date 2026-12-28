@@ -1,0 +1,28 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Thrive Agency",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Undisclosed information disposal & records management network",
+  "title": "Undisclosed information disposal & records management network (Google Ads, Microsoft Ads)",
+  "url": "https://thriveagency.com/case-study/information-disposal-and-records-management-network/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c023",
+  "results_found": [
+    "$21.1K",
+    "$33.7K",
+    "$30.9K",
+    "$45.5K",
+    "$12",
+    "$7",
+    "4.8%",
+    "8.0%",
+    "1,297 leads"
+  ],
+  "note": "imported summary, not the full page"
+}

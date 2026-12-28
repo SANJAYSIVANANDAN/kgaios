@@ -1,0 +1,21 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "ROI Revolution",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Frette",
+  "title": "Frette (Google Ads)",
+  "url": "https://roirevolution.com/learn/case-studies/frette/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c221",
+  "results_found": [
+    "+137%",
+    "+200%"
+  ],
+  "note": "imported summary, not the full page"
+}

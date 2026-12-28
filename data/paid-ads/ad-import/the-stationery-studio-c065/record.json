@@ -1,0 +1,15 @@
+{
+  "case_id": "c065",
+  "agency": "JumpFly",
+  "client": "The Stationery Studio",
+  "industry": "E-commerce – personalised stationery & party supplies",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/ppc-case-study-the-stationery-studio-jumpfly-inc/",
+  "objective_problem": "Manual weekly PMax budget changes under-invested in high-demand windows.",
+  "strategy_execution": "Built automated budget management with Google Ads rules: daily evaluation; increase budget if ROAS above target and budget-limited; decrease if 14-day performance below threshold; hard caps and 10% increments to avoid disrupting PMax learning; Search managed traditionally alongside.",
+  "tracking_attribution": "Daily ROAS evaluation via automated rules.",
+  "results": "Revenue +49% YoY by scaling into high-performing windows; tROAS deliberately lowered 23% to pursue top-line growth.",
+  "summary_and_lessons": "Rule-based daily budget pacing let PMax capture seasonal demand without manual lag. Lesson: small-increment automated budget rules preserve algorithm stability."
+}

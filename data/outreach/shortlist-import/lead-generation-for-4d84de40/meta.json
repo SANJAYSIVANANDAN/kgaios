@@ -1,0 +1,32 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for on-demand software development company",
+  "url": "https://belkins.io/case-studies/lead-generation-for-on-demand-software-development-company",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:47:31.009752+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_4d84de40c29e05a3",
+  "results_found": [
+    "$200M+",
+    "5 closed deals",
+    "48 appointments",
+    "5 deals",
+    "10%",
+    "10 appointments",
+    "$900K",
+    "20 appointments",
+    "40%",
+    "7%",
+    "$200M",
+    "200 million"
+  ],
+  "note": "imported full page text; unreviewed"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "E-Commerce CRO",
+  "title": "E-Commerce CRO Case Study:",
+  "url": "https://www.searchbloom.com/case-studies/cro/hecs/",
+  "published_at": "2024-04-22",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2024-04-22",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-497",
+  "results_found": [
+    "Revenue or sales 34.5%",
+    "Leads or conversions 30% increase stated",
+    "Traffic 27,000",
+    "Revenue or sales $30,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

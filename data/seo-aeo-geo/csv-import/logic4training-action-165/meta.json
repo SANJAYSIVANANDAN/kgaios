@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Koozai",
+  "grade": "",
+  "type": "SEO",
+  "client": "Logic4Training",
+  "title": "Taking SEO to the next level for the leading training provider in the building trades",
+  "url": "https://www.koozai.com/work/case-studies/logic4training/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-06-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-165",
+  "results_found": [
+    "Organic traffic 85% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

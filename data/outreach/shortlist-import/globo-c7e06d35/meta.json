@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "GLOBO",
+  "title": "GLOBO Case Study",
+  "url": "https://www.cience.com/case-studies/globo/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:34:20.350227+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_c7e06d35d6fd8b7d",
+  "results_found": [
+    "2 to 3 qualified leads",
+    "50 leads"
+  ],
+  "note": "imported full page text; unreviewed"
+}

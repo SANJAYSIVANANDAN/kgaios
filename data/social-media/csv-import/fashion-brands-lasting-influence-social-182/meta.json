@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Amra & Elma",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Fashion brands. Lasting influence.",
+  "title": "Fashion brands. Lasting influence.",
+  "url": "https://www.amraandelma.com/our-work/fashion/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-182",
+  "results_found": [
+    "Followers or subscribers 4.7M+",
+    "Engagement volume 200K",
+    "Reach 10M",
+    "Engagement volume 2B",
+    "Reach 10M+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

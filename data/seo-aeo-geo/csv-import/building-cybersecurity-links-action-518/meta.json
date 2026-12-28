@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Reboot Online",
+  "grade": "",
+  "type": "SEO",
+  "client": "Building Cybersecurity Links",
+  "title": "BUILDING REGIONAL AND INDUSTRY LINKS AT SCALE WITHIN THE CYBERSECURITY INDUSTRY",
+  "url": "https://www.rebootonline.com/case-studies/building-cybersecurity-links-at-scale-kiteworks/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-518",
+  "results_found": [
+    "Organic traffic 3%",
+    "Backlinks or placements 27%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "page_f04e6f3260a8e5ad",
+  "record_type": "individual_page_candidate",
+  "record": {
+    "url": "https://belkins.io/case-studies/150-meetings-and-14-deals-for-a-solar-energy-company",
+    "source": "Belkins",
+    "title": "Lead generation for a solar energy company",
+    "topics": "case_study",
+    "sitemap": "https://belkins.io/sitemap.xml",
+    "lastmod": "",
+    "fetched_utc": "2026-12-16T08:12:41.086769+00:00",
+    "chars": 4469,
+    "sha256": "3f2c54251010bbea88b9f705c48665f5ee747967efc3f3c21731d91abeb7cd2c",
+    "text_file": "texts\\f04e6f3260a8e5ad4a8596b7.txt",
+    "reuse_status": "not_reviewed",
+    "review_status": "human_review_required",
+    "text": "Impact of our partnership: 150 appointments and a new market in the US\nOver 13 months, Alectric Renewables booked 150 appointments with company leaders in Ontario and the US. Four of those conversations became closed deals, and 10 more were in negotiation when this case was published.\n150 appointments\nin 13 months\n4 closed deals\nand\n10 deals\nat various negotiation stages\n10,000 leads\ngenerated, with a\n55% open rate\nand a\n10% reply rate\nAn appointment with one of Canada’s largest grocery retailers\n, a company the client had named as a dream account\nA new market:\na forwarded email showed that the client’s offer was competitive in the US, and the campaign expanded there\nThese results depended on two things the client brought to the campaign: roof-suitability calculations its own team ran for each prospect, and an offer that proved price-competitive in many US markets. A company that can’t estimate a prospect’s savings before the first message would need a different opening.\nChallenges: Growing in a competitive commercial market\nAlectric Renewables wanted to expand its presence in Ontario’s commercial sector, where competition among solar installers was intense. To grow, it needed a reliable channel that could reach company leadership quickly and surface new business opportunities as the company scaled.\nPartnership objectives\nThe client’s goal was to build a dependable outbound channel to commercial building owners in Ontario and find new opportunities beyond its existing reach.\nStrategy and implementation\nThe campaign ran on cold email. It started with a standard Belkins campaign for Ontario manufacturers, then moved to building-level personalization once early feedback showed what prospects needed to see.\nTargeting buildings, not just companies\nThe team targeted companies operating large commercial buildings, such as warehouses with one or two floors, since those roofs suit solar installation. Outreach went to VPs, Presidents, CEOs, and Managing Directors, so savings conversations started at the level where capital decisions are made.\nThe first campaign focused on Ontario manufacturers classified as Class B electricity consumers. These companies typically run large factories and warehouses, which makes them strong candidates for solar savings.\nRebuilding the campaign around each prospect’s roof\nFeedback from the first campaign showed that the standard approach got only moderate results. Belkins and the client’s team reworked it together. Using the lead database, the client measured each prospect’s roof on Google Maps and assessed whether it was suitable for solar panels. That allowed the campaign to:\nPrioritize the prospects whose buildings fit best\nShow each prospect their potential energy output and savings\nReference the prospect’s own business address in the email\nThis personalized campaign became the core of the outreach for the rest of the engagement.\nExpanding into the US\nOntario was the original target market. Then an Ontario prospect forwarded one of the emails to its parent corporation in the US, which showed strong interest. Looking into it, the client found its offer was competitive in many US markets, and the campaign expanded across the border.\nChallenges Belkins encountered\nThe campaign had a slow start. The initial research methods didn’t produce enough qualified leads. The fix came from combining Belkins’ research with the client’s industry knowledge: once the client’s team began assessing roofs, the research shifted from finding companies in the right sector to finding buildings that could actually host a solar installation.\n“You are doing amazing. Keep up the great work.”\n— Alan Morrissey, CEO, Alectric Renewables\nLessons learned\nQualify by the asset, not just the company profile.\nFor commercial solar, the roof decides whether a deal is possible. Checking roof size before outreach removed prospects who could never buy.\nLead with the prospect’s own numbers.\nEmails that showed a specific building’s potential output and savings did better than the general manufacturing campaign.\nTreat a forwarded email as a market signal.\nOne forward to a US parent company opened a second market.\nFit.\nThis approach works when the offer can be quantified from data available before first contact, such as roof size, location, or energy class, and the client’s team can produce those estimates. Without that input, the campaign falls back to the standard approach that underperformed at the start.",
+    "document_type": "individual_case_candidate",
+    "publisher_type": "outbound_agency",
+    "publisher_claims_independently_verified": false,
+    "reuse_rights": "not_reviewed",
+    "cleaning_notes": [],
+    "automated_evidence_excerpts": {
+      "email": "building owners in Ontario and find new opportunities beyond its existing reach. Strategy and implementation The campaign ran on cold email. It started with a standard Belkins campaign for Ontario manufacturers, then moved to building-level personalization once early feedback showed what prospects needed to see. Targe",
+      "approach": "nt had named as a dream account A new market: a forwarded email showed that the client’s offer was competitive in the US, and the campaign expanded there These results depended on two things the client brought to the campaign: roof-suitability calculations its own team ran for each prospect, and an offer that proved",
+      "outcome": "Impact of our partnership: 150 appointments and a new market in the US Over 13 months, Alectric Renewables booked 150 appointments with company leaders in Ontario and the US. Four of those conversations became closed deals,",
+      "metric": "Impact of our partnership: 150 appointments and a new market in the US Over 13 months, Alectric Renewables booked 150 appointments with company leaders in Ontario and the US. Four of those conversations became closed deals,"
+    },
+    "candidate_channels": [
+      "email"
+    ],
+    "quality_flags": [],
+    "evidence_notice": "Automated excerpts are context only; verify that they describe this case and that metrics are outcomes. Publisher claims are not independently verified."
+  }
+}

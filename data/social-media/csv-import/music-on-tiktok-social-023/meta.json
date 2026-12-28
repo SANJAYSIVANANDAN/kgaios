@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Socialchain",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Music On Tiktok",
+  "title": "Connecting with communities for Music on TikTok",
+  "url": "https://www.socialchain.com/our-work/case-study-music-on-tiktok/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-023",
+  "results_found": [
+    "Followers or subscribers 468k",
+    "Engagement volume +4.5m increase stated",
+    "Video views +232m increase stated",
+    "Reach +210m increase stated",
+    "Engagement volume +242% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

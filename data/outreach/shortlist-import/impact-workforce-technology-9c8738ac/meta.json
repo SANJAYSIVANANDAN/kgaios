@@ -1,0 +1,25 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Impact Workforce Technology",
+  "title": "Impact Workforce Technology Case Study",
+  "url": "https://www.cience.com/case-studies/impact-workforce-technology/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:34:38.350564+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_9c8738ac34216f81",
+  "results_found": [
+    "2,000 targeted leads",
+    "10%",
+    "2,000 leads",
+    "50 leads",
+    "200 replies"
+  ],
+  "note": "imported full page text; unreviewed"
+}

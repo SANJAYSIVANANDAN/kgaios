@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "Vape Ejuice Seller",
+  "title": "Vape Ejuice Seller",
+  "url": "https://www.searchbloom.com/case-studies/ecommerce-seo/vape-ejuice-seller/",
+  "published_at": "2020-03-13",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-214",
+  "results_found": [
+    "Revenue or sales 68% increase stated",
+    "Return on investment or ad spend 52x"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

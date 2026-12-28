@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Netflix",
+  "title": "Netflix: Creators Turned Cobra Kai Into a TikTok Challenge",
+  "url": "https://neoreach.com/case-studies/netflix/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-272",
+  "results_found": [
+    "View count 2.8M+",
+    "View count 4.6B"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

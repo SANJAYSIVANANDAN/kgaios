@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Fifth",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Youtube Pride",
+  "title": "Reinstated YouTube as the home of Pride",
+  "url": "https://thefifthagency.com/case-study/youtube-pride/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-01-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-419",
+  "results_found": [
+    "View count 90%",
+    "Video views 8 million",
+    "Impressions 9 million"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

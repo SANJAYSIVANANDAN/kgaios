@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Thrive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Precision Measurement Solutions",
+  "title": "Precision Measurement Solutions | Multi-Channel Marketing",
+  "url": "https://thriveagency.com/case-study/precision-measurement-solutions-provider/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-06",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-197",
+  "results_found": [
+    "Organic traffic 112% increase stated",
+    "Traffic 41,872",
+    "Organic traffic 18,944",
+    "Organic leads or conversions 429"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

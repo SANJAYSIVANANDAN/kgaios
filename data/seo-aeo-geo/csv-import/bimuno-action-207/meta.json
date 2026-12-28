@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Builtvisible",
+  "grade": "",
+  "type": "SEO",
+  "client": "Bimuno",
+  "title": "Holistic brand building drives 329% increase in organic revenue",
+  "url": "https://builtvisible.com/case-studies/bimuno/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-07-22",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-207",
+  "results_found": [
+    "Organic revenue 329% increase stated",
+    "Organic revenue 329.28% increase stated",
+    "Organic traffic 574.88% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

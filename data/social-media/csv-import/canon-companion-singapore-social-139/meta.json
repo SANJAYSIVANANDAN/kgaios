@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "AnyMind Group",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "Canon Companion Singapore",
+  "title": "Case Study: Canon Powershot V10 Campaign with AnyMind Group",
+  "url": "https://anymindgroup.com/case-study/canon-companion-singapore/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-11-11",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-139",
+  "results_found": [
+    "Reach 54.39%",
+    "Engagement volume 8007",
+    "Orders or conversions 74"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

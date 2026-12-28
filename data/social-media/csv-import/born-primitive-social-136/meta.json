@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Common Thread Collective",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Born Primitive",
+  "title": "Born Primitive: 882% Growth in Two Years, Increased Profitability & Crushing COVID-19",
+  "url": "https://commonthreadco.com/blogs/coachs-corner/born-primitive-case-study",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2023-06-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-136",
+  "results_found": [
+    "Return on ad spend 16.31",
+    "Sales or attributable revenue 882.11%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

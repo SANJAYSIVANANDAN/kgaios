@@ -1,0 +1,36 @@
+{
+  "id": "page_ac5e3f55d346bdcf",
+  "record_type": "individual_page_candidate",
+  "record": {
+    "url": "https://belkins.io/case-studies/9000-leads-and-43-appointments-for-a-video-agency",
+    "source": "Belkins",
+    "title": "Lead generation for a video production agency",
+    "topics": "case_study",
+    "sitemap": "https://belkins.io/sitemap.xml",
+    "lastmod": "",
+    "fetched_utc": "2026-12-16T08:12:36.002157+00:00",
+    "chars": 4294,
+    "sha256": "a2b032211bacf2cc46b7da387cbbb25bbc9ebe78c30f9c4c4e54713f7bb51e8d",
+    "text_file": "texts\\ac5e3f55d346bdcf39b69fc0.txt",
+    "reuse_status": "not_reviewed",
+    "review_status": "human_review_required",
+    "text": "The context: New business limited to referrals\nAfter 25 years in business, the video agency still relied only on referrals from existing clients to win new ones. That limited growth to the reach of its current network. To expand its potential client base, the agency needed a second acquisition channel.\nPartnership objectives\nThe client wanted a client acquisition channel beyond referrals. Higher education came first, and other segments were tested as the campaign went on.\nStrategy and implementation\nThe campaign ran on cold email in four steps: defining the ideal customer profile (ICP), launching department-specific campaigns, re-engaging prospects who didn’t reply, and testing new segments.\nDefining the ICP\nThe team targeted colleges and universities with 4,000 to 25,000 students.\nWithin each institution, it focused on four departments: Admissions, Marketing, Athletics, and Advancement. Target titles were VPs, AVPs, Directors, and Athletic Directors.\nThe client’s work for digital scoreboards and social media matched what athletics and admissions teams buy. Outreach started in Pennsylvania and then expanded across the US.\nDepartment-specific campaigns\nEach department got its own email templates, built around its concerns and vocabulary. On top of that title-based segmentation, the team used two approaches:\nLocal outreach in Pennsylvania.\nProspects in the client’s home state received messages built around the local connection and the option to meet in person.\nReferral asks in every template.\nEach email asked the prospect to point the team to the right colleague in their department or network. In higher education, decision-making authority varies from one department and institution to the next, so a referral often reached the decision-maker faster than another cold email.\nThe initial campaigns across the four categories reached a 68% open rate and reply rates between 12% and 25%.\nRe-engaging prospects who didn’t reply\nProspects who didn’t respond moved into follow-up campaigns. These kept a 62.25% open rate and brought a 7.5% reply rate.\nExpanding into e-learning\nThe team then targeted the same universities with campaigns aimed at different titles, and reached out to e-learning platforms with tailored video content offers.\nTesting new offers and markets\nTo find more opportunities, the team tested three directions:\nCorporate product demonstrations: pitching the client’s experience in product video directly to corporate companies\nProfessional training and coaching: testing several industries with offers for training and coaching content\nIn-person meetings in Pittsburgh: moving corporate outreach toward face-to-face meetings in the client’s home city\nChallenges Belkins encountered\nSlow responses.\nTight higher education budgets led to slow replies and occasional negative feedback. Follow-up campaigns kept those conversations open.\nShifting decision-makers.\nEven with department segmentation, results varied across departments and institutions. The team kept testing titles and used referral asks to find the person who actually made the decision.\nBureaucracy.\nLong negotiations and approval layers are standard in higher education, so the team adapted its outreach to how institutions buy.\nA 9–12-month sales cycle.\nFew decisions could close within the engagement, so the team followed up continuously and kept opportunities moving through the pipeline.\nLessons learned\nSegment by department, not just by institution.\nAdmissions, Marketing, Athletics, and Advancement responded differently, and reply rates ranged from 12% to 25% across the four categories.\nAsk for referrals inside cold outreach.\nWhen buying authority is spread across departments, asking for the right colleague shortens the path to the decision-maker.\nPlan the follow-up before the first wave ends.\nProspects who ignored the first campaign still replied at 7.5% to the follow-ups.\nStart where you have a local advantage.\nPennsylvania outreach used the client’s home-state connection before the campaign expanded nationwide.\nFit.\nHigher education outreach suits companies that can wait 9–12 months for a decision and keep nurturing after the first appointment. A company that needs closed revenue within a quarter or two should start with a segment with a shorter buying process.",
+    "document_type": "individual_case_candidate",
+    "publisher_type": "outbound_agency",
+    "publisher_claims_independently_verified": false,
+    "reuse_rights": "not_reviewed",
+    "cleaning_notes": [],
+    "automated_evidence_excerpts": {
+      "email": "her education came first, and other segments were tested as the campaign went on. Strategy and implementation The campaign ran on cold email in four steps: defining the ideal customer profile (ICP), launching department-specific campaigns, re-engaging prospects who didn’t reply, and testing new segments. Defining the I",
+      "approach": "e client wanted a client acquisition channel beyond referrals. Higher education came first, and other segments were tested as the campaign went on. Strategy and implementation The campaign ran on cold email in four steps: defining the ideal customer profile (ICP), launching department-specific campaigns, re-engaging",
+      "outcome": "egative feedback. Follow-up campaigns kept those conversations open. Shifting decision-makers. Even with department segmentation, results varied across departments and institutions. The team kept testing titles and used referral asks to find the person who actually made the decision. Bureaucracy. Long negotiations a"
+    },
+    "candidate_channels": [
+      "email"
+    ],
+    "quality_flags": [
+      "no_numeric_outcome_detected"
+    ],
+    "evidence_notice": "Automated excerpts are context only; verify that they describe this case and that metrics are outcomes. Publisher claims are not independently verified."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "Cleverly",
+  "grade": "",
+  "type": "directory card",
+  "client": "Cadilus, Inc.",
+  "title": "Cadilus, Inc. - $126,000 revenue generated in 11 months",
+  "url": "https://www.cleverly.co/case-studies#case=card_209fa9cb85f9af5a",
+  "listed_source_url": "https://www.cleverly.co/case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:26.400670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_209fa9cb85f9af5a",
+  "results_found": [
+    "$126,000",
+    "40%"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

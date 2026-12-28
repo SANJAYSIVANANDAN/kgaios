@@ -1,0 +1,17 @@
+{
+  "case_id": "c014",
+  "agency": "GrowthSpree",
+  "client": "BetterPlace",
+  "industry": "B2B SaaS – frontline workforce management",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://www.growthspreeofficial.com/case-studies/betterplace-case-study-optimizing-lead-generation-with-paid-ads",
+  "objective_problem": "Volatile CPL, weak MQL→SQL conversion; three channels needing distinct roles while scaling.",
+  "strategy_execution": "Each channel a specialist: Google high-intent and competitor keywords for BOFU/SQL quality; LinkedIn ICP targeting with testimonial-video creative for MQL scale; Meta interest targeting for low-cost volume.",
+  "tracking_attribution": "GA and GTM events, heatmap tracking and pixel integration across all three platforms for clean attribution.",
+  "results": "MQLs +273% Jan→Mar (11 → 41/month); $500K pipeline in one quarter; Meta CPL as low as $14.65.",
+  "summary_and_lessons": "Specialised channel roles plus rebuilt cross-platform tracking let optimisation follow pipeline quality. Lesson: testimonial video lifted LinkedIn performance for B2B."
+}

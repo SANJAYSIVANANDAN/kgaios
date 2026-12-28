@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Noosa Yoghurt",
+  "title": "Noosa Yoghurt",
+  "url": "https://www.searchenginejournal.com/why-every-marketer-should-be-on-reddit/262239/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/noosa-yoghurt",
+  "published_at": "2024-06-01",
+  "published_from": "imported record",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-001",
+  "results_found": [
+    "brand_recall_lift: 49 percent",
+    "brand_favorability_lift: 30 percent",
+    "purchase_intent_lift: 39 percent"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium; figures conflict"
+}

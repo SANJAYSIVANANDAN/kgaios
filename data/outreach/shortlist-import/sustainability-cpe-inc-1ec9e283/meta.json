@@ -1,0 +1,25 @@
+{
+  "pipeline": "outreach",
+  "agency": "Cleverly",
+  "grade": "",
+  "type": "directory card",
+  "client": "Sustainability CPE Inc",
+  "title": "Sustainability CPE Inc - 48 meetings booked in 10 months",
+  "url": "https://www.cleverly.co/case-studies#case=card_1ec9e2834622d340",
+  "listed_source_url": "https://www.cleverly.co/case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:26.400670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_1ec9e2834622d340",
+  "results_found": [
+    "48 meetings",
+    "106 Average Replies",
+    "56%",
+    "49%",
+    "106 monthly replies"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

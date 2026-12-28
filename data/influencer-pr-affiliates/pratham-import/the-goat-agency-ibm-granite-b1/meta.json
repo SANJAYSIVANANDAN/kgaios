@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "The Goat Agency",
+  "grade": "",
+  "type": "influencer (agency)",
+  "client": "IBM Granite",
+  "title": "IBM Influencer Marketing Campaign | The Goat Agency",
+  "url": "https://goatagency.com/work/ibm-granite-influencer-campaign/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "influencer-022",
+  "results_found": [
+    "43 million",
+    "9 million",
+    "8,600 organic link clicks",
+    "59,000 paid link clicks"
+  ],
+  "note": "imported; influencer; reach only; agency-reported, not verified"
+}

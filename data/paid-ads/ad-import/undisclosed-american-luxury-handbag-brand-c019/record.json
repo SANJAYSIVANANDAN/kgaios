@@ -1,0 +1,15 @@
+{
+  "case_id": "c019",
+  "agency": "ROI Revolution",
+  "client": "Undisclosed American luxury handbag brand",
+  "industry": "Fashion – luxury accessories",
+  "channels": [
+    "Programmatic/CTV"
+  ],
+  "url": "https://roirevolution.com/learn/case-studies/luxury-handbag-and-accessory-brand-case-study/",
+  "objective_problem": "Test whether CTV could acquire new customers at an efficient ROAS (6:1 goal) in 3 months.",
+  "strategy_execution": "Three-month CTV test mixing retargeting and in-market prospecting across numerous streaming networks via one media buy; balanced acquisition and retention.",
+  "tracking_attribution": "Revenue measured in the brand's own GA4; incrementality reporting on prospecting campaigns.",
+  "results": "Cleared 6:1 ROAS goal; 3+:1 new-customer ROAS; $147K incremental revenue; 76.5–89% of revenue from prospecting.",
+  "summary_and_lessons": "A tightly scoped CTV test with GA4 and incrementality reporting proved CTV as a profitable acquisition channel. Lesson: judge CTV on incrementality, not platform-reported view-throughs."
+}

@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Hallam",
+  "grade": "",
+  "type": "SEO",
+  "client": "Infodesk Pt 2",
+  "title": "Infodesk pt.2 — Hallam",
+  "url": "https://hallam.agency/case-studies/infodesk-pt-2/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-08-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-452",
+  "results_found": [
+    "Traffic 550,000"
+  ],
+  "note": "imported; publisher-reported, not verified; same link also saved in paid-ads"
+}

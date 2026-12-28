@@ -1,0 +1,27 @@
+{
+  "pipeline": "outreach",
+  "agency": "ConnectLead",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Jaarvis 22 Enterprise",
+  "title": "in one quarter.",
+  "url": "https://www.connectleadagency.com/case-studies/jaarvis-22-enterprise-meetings/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:35.598412+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_4e4f1645484c43c9",
+  "results_found": [
+    "22 enterprise meetings",
+    "84%",
+    "22 Enterprise Meetings",
+    "22 confirmed enterprise meetings",
+    "$1.4M",
+    "3.2x",
+    "4.1x"
+  ],
+  "note": "imported full page text; unreviewed"
+}

@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Builtvisible",
+  "grade": "",
+  "type": "SEO",
+  "client": "Met Office Content",
+  "title": "Focused long tail content strategy results in 655% increase in traffic",
+  "url": "https://builtvisible.com/case-studies/met-office-content-strategy/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-354",
+  "results_found": [
+    "Traffic 17% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "c007",
+  "agency": "GrowthSpree",
+  "client": "SignEasy",
+  "industry": "B2B SaaS – eSignature / contract workflow",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://www.growthspreeofficial.com/case-studies/signeasy-google-ads-case-study",
+  "objective_problem": "Competitors bidding on brand terms; self-serve signups with junk/personal-email leads not converting to pipeline; scale across 7+ markets.",
+  "strategy_execution": "Brand defence plus competitor conquesting (switched off rivals where cost per sales-ready lead was too high); rolled back automated bidding when quality fell; work-email + OTP validation to make Meta leads usable; tier-based targeting; kept LinkedIn for enterprise influence.",
+  "tracking_attribution": "Bidding and budget tied to sales-accepted leads and pipeline in the CRM; attribution beyond last click.",
+  "results": "Qualified pipeline ≈2.6× ad investment; lead quality +43%; Google ~87% of budget and ~99% of paid-attributed closed revenue.",
+  "summary_and_lessons": "Lead-quality gates (work email + OTP) and CRM-based optimisation made cheap channels usable and showed where automation hurt. Lesson: validate leads at the form before feeding them to algorithms."
+}

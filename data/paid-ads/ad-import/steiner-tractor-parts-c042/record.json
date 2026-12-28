@@ -1,0 +1,15 @@
+{
+  "case_id": "c042",
+  "agency": "ROI Revolution",
+  "client": "Steiner Tractor Parts",
+  "industry": "E-commerce – antique tractor parts",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://roirevolution.com/learn/case-studies/steiner-tractor-ppc/",
+  "objective_problem": "Grow revenue without increasing monthly ad budget after moving to Performance Max.",
+  "strategy_execution": "Optimised Google Shopping product feeds feeding PMax; custom labels to prioritise high-margin, high-CTR parts and deprioritise low performers so PMax spend shifted to profitable SKUs.",
+  "tracking_attribution": "Conversion rate, CTR and ROAS tracked YoY in Google Ads.",
+  "results": "Higher conversion rate, CTR and ROAS YoY with no extra ad spend.",
+  "summary_and_lessons": "Feed-level custom labels steer PMax budget toward margin. Lesson: in PMax, the product feed is the main lever for control."
+}

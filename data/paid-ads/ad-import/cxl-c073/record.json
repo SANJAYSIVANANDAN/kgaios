@@ -1,0 +1,15 @@
+{
+  "case_id": "c073",
+  "agency": "Hey Digital",
+  "client": "CXL",
+  "industry": "EdTech – online marketing training",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/cxl",
+  "objective_problem": "Google Ads results stagnating with rising costs under previous agency.",
+  "strategy_execution": "Deep analysis of historical data before changes; account structure and health improvements; re-optimised toward revenue-relevant conversion actions rather than soft conversions; geo expansion based on past purchase locations.",
+  "tracking_attribution": "Google Analytics purchase location data used to find expansion opportunities.",
+  "results": "Purchases +131%; cost per purchase −54%.",
+  "summary_and_lessons": "Re-pointing optimisation to revenue-relevant conversions and expanding to proven purchase geographies revived a stagnant account. Lesson: audit which conversion actions bidding actually optimises toward."
+}

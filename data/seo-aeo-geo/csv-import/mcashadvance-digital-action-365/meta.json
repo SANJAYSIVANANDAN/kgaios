@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Mcashadvance Digital",
+  "title": "Rank One in the US for Merchant Cash Advance",
+  "url": "https://absolute.digital/case-studies/mcashadvance-digital-pr/",
+  "published_at": "2026-08-26",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-08-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-365",
+  "results_found": [
+    "Backlinks or placements +821% increase stated",
+    "Backlinks or placements 97",
+    "Backlinks or placements from 97 to 893"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

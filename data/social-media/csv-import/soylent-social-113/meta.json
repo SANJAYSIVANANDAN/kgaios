@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "inBeat",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Soylent",
+  "title": "Soylent",
+  "url": "https://inbeat.agency/case-studies/soylent",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-10-06",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-113",
+  "results_found": [
+    "Impressions 5M+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

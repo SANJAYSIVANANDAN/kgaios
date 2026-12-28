@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Dell Technologies",
+  "title": "Dell I.T. Squad",
+  "url": "https://shortyawards.com/15th/zales-the-one-where-she-proposed",
+  "listed_source_url": "https://shortyawards.com/15th/zales-the-one-where-she-proposed",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-045",
+  "results_found": [
+    "impressions: 72 million",
+    "follower growth: 1000%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

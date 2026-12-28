@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Thrive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Restoration 1",
+  "title": "Restoration 1 | Franchise Digital Marketing Case Study",
+  "url": "https://thriveagency.com/case-study/restoration-1/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-017",
+  "results_found": [
+    "Leads or conversions 89,422",
+    "Leads or conversions 12,884",
+    "Leads or conversions 497",
+    "Traffic +28,992 increase stated",
+    "Traffic +88,500 increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

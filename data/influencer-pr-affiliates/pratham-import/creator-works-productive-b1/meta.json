@@ -1,0 +1,29 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Creator Works",
+  "grade": "",
+  "type": "influencer (agency)",
+  "client": "Productive",
+  "title": "Productive Case Study: $197K Creator Pipeline | CreatorWorks",
+  "url": "https://www.creator-works.com/our-work/productive",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2026,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "influencer-001",
+  "results_found": [
+    "$197K",
+    "58 Booked demos",
+    "485K+",
+    "15 creators",
+    "52%",
+    "$170K",
+    "26%",
+    "30K+"
+  ],
+  "note": "imported; influencer; business result; agency-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Asurion",
+  "title": "Reputation and r/Asurion moderation rebuild",
+  "url": "https://www.onely.com/blog/best-organic-reddit-marketing-agency/",
+  "listed_source_url": "https://www.onely.com/blog/best-organic-reddit-marketing-agency/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-129",
+  "results_found": [
+    "subreddit growth: +40%",
+    "positive sentiment: +94%",
+    "views on one post: 50,000",
+    "upvote ratio: 91.4%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

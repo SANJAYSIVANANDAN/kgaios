@@ -1,0 +1,16 @@
+{
+  "case_id": "c020",
+  "agency": "Hey Digital",
+  "client": "cord",
+  "industry": "HR tech – developer job marketplace",
+  "channels": [
+    "Google Ads",
+    "Meta Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/cord",
+  "objective_problem": "Grow engineer signups quickly while keeping acquisition cost under control.",
+  "strategy_execution": "Funnel-based paid social and search; high-intent keyword selection from historical search query analysis instead of broad targeting; tailored creatives; continuous experiments.",
+  "tracking_attribution": "Sign-up CPA tracked by channel.",
+  "results": "Google acquisition cost −28%; sign-up CPA −8%; Facebook spend scaled +43%; paid signups +69%.",
+  "summary_and_lessons": "Mining historical search queries for high-intent terms and running structured creative tests grew signups at lower cost. Lesson: start search from proven query data, not broad match."
+}

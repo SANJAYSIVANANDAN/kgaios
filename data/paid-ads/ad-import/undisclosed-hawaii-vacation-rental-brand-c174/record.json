@@ -1,0 +1,15 @@
+{
+  "case_id": "c174",
+  "agency": "Thrive Agency",
+  "client": "Undisclosed Hawaii vacation rental brand",
+  "industry": "Hospitality – vacation rentals",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://thriveagency.com/case-study/hospitality-and-vacation-rental-brand/",
+  "objective_problem": "More bookings across four resort areas needing tailored messaging.",
+  "strategy_execution": "Separate Performance Max campaign per resort location (Halii Kai, Mauna Lani, Kolea, Ainamalu) with location-specific creative and messaging.",
+  "tracking_attribution": "GTM tracking of purchase and phone call events.",
+  "results": "Clicks +84%; interactions +40%; phone calls +50%; ROAS +24%; CTR 3.08%.",
+  "summary_and_lessons": "Location-segmented PMax let each property speak to its own searchers. Lesson: split PMax by location when offers differ by place."
+}

@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Crackle PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Power Digital",
+  "title": "Power Digital PR Case Study | 142 Pieces of Coverage in One Quarter — Crackle PR",
+  "url": "https://www.cracklepr.com/case-studies/power-digital",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-007",
+  "results_found": [
+    "28.7M",
+    "142 pieces",
+    "18+ articles",
+    "5 dedicated thought leadership placements"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

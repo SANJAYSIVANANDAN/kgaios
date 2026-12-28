@@ -1,0 +1,25 @@
+{
+  "id": "card_e4ce76506709c472",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Codepro Studios",
+    "industry_as_published": "Software Development",
+    "headline_and_context_as_published": [
+      "24 deals closed in 10 months",
+      "58  Average Replies Per Month",
+      "Jacob L.",
+      "Founder",
+      "Jacob L.",
+      "Founder",
+      "LinkedIn Lead Generation"
+    ],
+    "strategy_as_published": "Targeted companies within sectors they'd previously succeeded in, using boolean combinations of industry keywords (\"logistics\" OR \"healthcare\" OR \"fintech\") AND (\"mobile app\" OR \"digital transformation\") plus company size filters (50-500 employees). Messaging centered on rapid development capabilities and cost effectiveness, with initial connection highlighting \"60-day launch guarantee\" and \"40% cost savings versus competitors\". Second touch shared portfolio examples featuring 15+ successful app launches, while third touch offered free technical architecture review. Industry-specific success stories achieved 58% higher acceptance rates, while speed-to-market messaging increased engagement by 53%, closing 24 deals with 58% monthly reply rate.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

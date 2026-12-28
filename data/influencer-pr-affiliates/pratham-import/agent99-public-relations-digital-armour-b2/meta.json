@@ -1,0 +1,22 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Agent99 Public Relations",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Digital Armour",
+  "title": "Case Study: Digital Armour PR Results | Agent99",
+  "url": "https://agent99pr.com/case-study/digital-armour/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-025",
+  "results_found": [
+    "97%"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

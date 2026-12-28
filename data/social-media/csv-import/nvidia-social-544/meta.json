@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "NVIDIA",
+  "title": "NVIDIA: STEM Projects Put GeForce RTX Laptops to Work",
+  "url": "https://neoreach.com/case-studies/nvidia-2/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-544",
+  "results_found": [
+    "Impressions 3.3M",
+    "Engagement volume 46.7K",
+    "Site or social clicks 5.7K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

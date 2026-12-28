@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Evolution Media Group",
+  "title": "Connecting a Unique Streaming Advertising Company with Ideal Clients",
+  "url": "https://www.cience.com/case-studies/evolution-media-group/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:34:04.203497+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_2d53c2650e54d81a",
+  "results_found": [
+    "30%",
+    "40%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

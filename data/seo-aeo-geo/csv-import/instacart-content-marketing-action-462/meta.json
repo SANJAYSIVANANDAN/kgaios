@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Instacart Content Marketing",
+  "title": "How Siege Media helped Instacart grow blog traffic value by $73K and boost AI visibility",
+  "url": "https://www.siegemedia.com/work/instacart-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-12-18",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-462",
+  "results_found": [
+    "Estimated traffic value $73K",
+    "Estimated traffic value 4,789%",
+    "AI citations 5.5K",
+    "Estimated traffic value $35K",
+    "Search rankings or keywords 10.3K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Bospar",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "1010data",
+  "title": "Big Data Pioneer Builds Market Authority, Gets Acquired for $500 Million",
+  "url": "https://www.bospar.com/case-study/big-data-pioneer-builds-market-authority-gets-acquired-for-500-million/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-012",
+  "results_found": [
+    "$500 Million",
+    "$500 million"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

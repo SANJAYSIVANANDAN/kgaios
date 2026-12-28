@@ -1,0 +1,22 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "LYFE Marketing",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Crunch Fitness (Pennsylvania franchise)",
+  "title": "Crunch Fitness (Pennsylvania franchise) (Google Ads)",
+  "url": "https://www.lyfemarketing.com/portfolio-posts/crunch-ppc-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c112",
+  "results_found": [
+    "210 leads",
+    "19%",
+    "$4.33"
+  ],
+  "note": "imported summary, not the full page"
+}

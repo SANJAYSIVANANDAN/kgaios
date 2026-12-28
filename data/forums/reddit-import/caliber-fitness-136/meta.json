@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Caliber Fitness",
+  "title": "Plain-text ad that seeded r/caliber community",
+  "url": "https://influencermarketinghub.com/reddit-campaigns/",
+  "listed_source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-136",
+  "results_found": [
+    "upvotes: 15K+",
+    "comments: 5K+",
+    "subreddit members: 16K"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

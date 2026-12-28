@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "PRGoeroes",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "SIFR",
+  "title": "SIFR - PRGoeroes",
+  "url": "https://prgoeroes.com/sifr/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "no",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-048",
+  "results_found": [
+    "66 mentions",
+    "187 million",
+    "€4.6 million"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

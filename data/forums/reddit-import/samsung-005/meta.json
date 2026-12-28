@@ -1,0 +1,26 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Samsung",
+  "title": "Samsung Switchers Anonymous",
+  "url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-005",
+  "results_found": [
+    "brand_favorability_lift_phase_1: 14.7 points",
+    "purchase_intent_lift_phase_1: 11.6 points",
+    "brand_favorability_lift_follow_up: 10.1 points",
+    "purchase_intent_lift_follow_up: 10.2 points",
+    "purchase_intent_lift_apple_users: 9 points",
+    "view_through_rate: 1.44 x"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

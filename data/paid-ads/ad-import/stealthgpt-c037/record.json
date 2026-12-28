@@ -1,0 +1,16 @@
+{
+  "case_id": "c037",
+  "agency": "Hey Digital",
+  "client": "StealthGPT",
+  "industry": "Consumer SaaS – AI writing tool",
+  "channels": [
+    "Google Ads",
+    "Meta Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/stealthgpt",
+  "objective_problem": "Unable to scale profitably at positive ROAS; disorganised conversion tracking.",
+  "strategy_execution": "Cleaned conversion actions; built keyword-matched landing pages (e.g. 'AI essay writer' → dedicated page); new Google Search campaigns with focused keyword groups and tailored ad copy; paid social creative.",
+  "tracking_attribution": "Removed irrelevant conversion actions so bidding optimised to real subscriptions.",
+  "results": "Paid subscriptions +287% (Sep–Aug 2024 vs Oct–Dec 2024); lower CAC; improved ROAS.",
+  "summary_and_lessons": "Clean conversion data plus keyword-to-landing-page matching scaled subscriptions. Lesson: message match between query and landing page drives conversion rate."
+}

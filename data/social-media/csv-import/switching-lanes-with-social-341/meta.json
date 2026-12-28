@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Fifth",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Switching Lanes With",
+  "title": "Switching lanes with YouTube’s Yoodle in Van Life",
+  "url": "https://thefifthagency.com/case-study/switching-lanes-with-youtubes-yoodle-in-van-life/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-02-18",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-341",
+  "results_found": [
+    "Video views 12,510,938",
+    "Engagement volume 178,557",
+    "Social response performance 94%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

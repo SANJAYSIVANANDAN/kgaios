@@ -1,0 +1,28 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for energy management company",
+  "url": "https://belkins.io/case-studies/lead-generation-for-energy-management-system",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:49:25.240294+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_5c1760bf7b4c6fa3",
+  "results_found": [
+    "50 appointments",
+    "5 calls",
+    "400 existing leads",
+    "60%",
+    "20%",
+    "15 appointments",
+    "400 leads",
+    "400 old leads"
+  ],
+  "note": "imported full page text; unreviewed"
+}

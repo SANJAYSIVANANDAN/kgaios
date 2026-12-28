@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Delante",
+  "grade": "",
+  "type": "SEO",
+  "client": "Post Migration Recovery",
+  "title": "How we rebuilt visibility and traffic after a website migration for a client in the aesthetic medicine industry?",
+  "url": "https://delante.co/clients/post-migration-recovery-for-medical-industry-client/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-07-31",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-353",
+  "results_found": [
+    "Traffic +47% increase stated",
+    "Traffic +40% increase stated",
+    "Leads or conversions +38% increase stated",
+    "Search impressions or clicks from 123.3k to 182k"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "c131",
+  "agency": "Directive",
+  "client": "dbt Labs",
+  "industry": "B2B software – data transformation (developer tools)",
+  "channels": [
+    "Google Ads",
+    "LinkedIn Ads",
+    "YouTube Ads",
+    "Reddit Ads"
+  ],
+  "url": "https://directiveconsulting.com/case-studies/dbt/",
+  "objective_problem": "First paid media programme: drive signups to the Coalesce conference with no historical data for goal setting.",
+  "strategy_execution": "Set benchmarks by combining agency client benchmarks, industry standards and organic conversion rates; expanded beyond search into Google video and display plus LinkedIn and Reddit to maximise reach; optimised to event sign-ups as the conversion goal.",
+  "tracking_attribution": "Event sign-up conversion; goals derived from blended benchmarks.",
+  "results": "Exceeded growth/performance forecasts by nearly 2×.",
+  "summary_and_lessons": "Without history, blending internal benchmarks, industry data and organic conversion rates gave defensible targets. Lesson: use proxies to set goals for a first paid launch."
+}

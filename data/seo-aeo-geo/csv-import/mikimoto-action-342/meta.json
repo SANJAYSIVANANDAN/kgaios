@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Intero Digital",
+  "grade": "",
+  "type": "SEO",
+  "client": "Mikimoto",
+  "title": "How Mikimoto Earned a 6,850+ Increase in New First-page Rankings",
+  "url": "https://www.interodigital.com/case-studies/mikimoto/",
+  "published_at": "2026-04-29",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-09-30",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-342",
+  "results_found": [
+    "Revenue or sales 107.18% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

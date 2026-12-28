@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Evergreen Direct",
+  "title": "Evergreen Direct",
+  "url": "https://thegoodmarketer.co.uk/case-study/evergreen-direct/",
+  "published_at": "2020-06-07",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-06-23",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-037",
+  "results_found": [
+    "Return on ad spend 8.93",
+    "Return on ad spend 8.89",
+    "Return on ad spend 20.10",
+    "Sales or attributable revenue 71.9% increase stated",
+    "Sales or attributable revenue 393.27% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

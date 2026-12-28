@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "trianglepr",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "CDL",
+  "title": "Talking Tech",
+  "url": "https://www.trianglepr.co.uk/what-we-do/case-studies/talking-tech",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-027",
+  "results_found": [
+    "30 press articles",
+    "85%",
+    "12.5%",
+    "65%"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

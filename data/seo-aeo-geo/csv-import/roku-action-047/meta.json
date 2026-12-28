@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Roku",
+  "title": "Roku Inc., The Roku Channel, Roku Originals, Roku Support, and Roku Community",
+  "url": "https://coalitiontechnologies.com/portfolio/roku",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-047",
+  "results_found": [
+    "Traffic 27.15% increase stated",
+    "Traffic 21.06% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

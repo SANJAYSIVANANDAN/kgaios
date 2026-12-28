@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Willow London",
+  "title": "Willow London",
+  "url": "https://thegoodmarketer.co.uk/case-study/willow-london/",
+  "published_at": "2025-09-02",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-423",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

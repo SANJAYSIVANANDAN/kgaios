@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Seer Interactive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Griswold Home Care",
+  "title": "Fresh Take on Content Prompts 200x Traffic Increase",
+  "url": "https://www.seerinteractive.com/work/case-studies/griswold-content-strategy",
+  "published_at": "2017-03-01",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-04-06",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-026",
+  "results_found": [
+    "Organic traffic 96% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

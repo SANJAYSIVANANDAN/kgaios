@@ -1,0 +1,25 @@
+{
+  "id": "card_42d3f39f9443b340",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "INTUIFY",
+    "industry_as_published": "Consulting",
+    "headline_and_context_as_published": [
+      "15 meetings booked in 3 months",
+      "64 Average Replies Per Month",
+      "Kevin K.",
+      "CEO and Co-Founder",
+      "Kevin K.",
+      "CEO and Co-Founder",
+      "Cold Email"
+    ],
+    "strategy_as_published": "Implemented sophisticated email infrastructure with dedicated IPs and advanced authentication, maintaining 94% inbox placement. Targeting utilized market research data enrichment to identify CPG brands seeking consumer insights. Messaging strategy highlighted research methodology and specific success metrics, maintaining 50% open rates. Case studies featuring major brands drove 57% higher engagement, while industry-specific insights increased response rates by 48%.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

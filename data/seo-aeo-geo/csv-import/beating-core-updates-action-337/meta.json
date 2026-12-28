@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "Beating Core Updates",
+  "title": "How This Site Beat The May 2022 Core Update",
+  "url": "https://www.searchlogistics.com/case-studies/beating-core-updates/",
+  "published_at": "2022-08-16",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-337",
+  "results_found": [
+    "Traffic 111%",
+    "Leads or conversions 34%",
+    "Revenue or sales 51%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "c049",
+  "agency": "Hey Digital",
+  "client": "Hotjar",
+  "industry": "B2B SaaS – product experience analytics",
+  "channels": [
+    "Google Ads",
+    "YouTube Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/hotjar",
+  "objective_problem": "Test YouTube as a top-of-funnel channel to reach a known ICP.",
+  "strategy_execution": "Hypothesis-driven YouTube sprints: tested keyword-based targeting with three keyword sets, analysed shortfalls in targeting and creative, iterated audiences and creatives, A/B tested against benchmark prospecting.",
+  "tracking_attribution": "Cost per account creation and install conversion rate measured via A/B test vs benchmark.",
+  "results": "Cost per account creation −94%; conversion rate to installs +104%; CPC −69%; CTR +1,257%.",
+  "summary_and_lessons": "Iterative YouTube experiments turned a weak first sprint into a highly efficient acquisition channel. Lesson: treat new channels as test sprints with clear benchmarks."
+}

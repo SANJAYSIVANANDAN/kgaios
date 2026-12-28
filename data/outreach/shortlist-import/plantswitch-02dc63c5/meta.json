@@ -1,0 +1,23 @@
+{
+  "pipeline": "outreach",
+  "agency": "Cleverly",
+  "grade": "",
+  "type": "directory card",
+  "client": "PlantSwitch",
+  "title": "PlantSwitch - 330 meetings booked in 12 months",
+  "url": "https://www.cleverly.co/case-studies#case=card_02dc63c5aa4ec1eb",
+  "listed_source_url": "https://www.cleverly.co/case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:26.400670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_02dc63c5aa4ec1eb",
+  "results_found": [
+    "330 meetings",
+    "42 Average Replies",
+    "42 monthly replies"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

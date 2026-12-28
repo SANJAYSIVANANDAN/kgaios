@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Intelitune",
+  "grade": "",
+  "type": "SEO",
+  "client": "Real Estate Ai",
+  "title": "How an Australian real estate buyer’s agency tripled its Google clicks and grew Copilot citations sixfold in six months",
+  "url": "https://intelitune.com/case-studies/real-estate-ai-seo/",
+  "published_at": "2026-11-10",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-118",
+  "results_found": [
+    "Search impressions or clicks from 591 to 1.82K",
+    "Organic traffic from 748 to 2,308,",
+    "Traffic from 519 to 1,387",
+    "Traffic 4x increase stated",
+    "Traffic from 42 to 169"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

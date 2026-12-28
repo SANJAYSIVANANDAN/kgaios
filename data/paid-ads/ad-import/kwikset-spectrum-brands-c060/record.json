@@ -1,0 +1,17 @@
+{
+  "case_id": "c060",
+  "agency": "Sociallyin",
+  "client": "Kwikset (Spectrum Brands)",
+  "industry": "Consumer hardware – door locks & smart locks",
+  "channels": [
+    "Meta Ads",
+    "TikTok Ads",
+    "Pinterest Ads"
+  ],
+  "url": "https://sociallyin.com/case-studies/kwikset/",
+  "objective_problem": "Brand never sees its own sales (site hands shoppers to Home Depot, Lowe's, Amazon); needed paid social measured on retail conversion intent.",
+  "strategy_execution": "Scored the whole programme on 'Buy Now' retailer hand-off clicks; budgeted SKU by SKU across two divisions and five platforms; in Aug 2025 cut conversion campaigns on two of three paid platforms where they weren't paying back and concentrated spend; layered influencer content.",
+  "tracking_attribution": "Buy Now click (retailer hand-off) as the proxy conversion because no pixel can fire on retailer order pages.",
+  "results": "323,213 Buy Now clicks on $675,541 media over 17 months; Buy Now clicks rose sharply after consolidation by Dec 2025.",
+  "summary_and_lessons": "When the sale happens at a retailer, the agency picked the last observable action (Buy Now click) as the KPI and pruned platforms against it. Lesson: define a measurable proxy conversion for retail-distributed brands and budget by SKU."
+}

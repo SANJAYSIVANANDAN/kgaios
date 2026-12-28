@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Crackle PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "NYSHEX",
+  "title": "NYSHEX PR Case Study | 109% Increase in Goal Completions — Crackle PR",
+  "url": "https://www.cracklepr.com/case-studies/nyshex",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-005",
+  "results_found": [
+    "109%",
+    "101%",
+    "36%",
+    "100+ pieces",
+    "20%"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

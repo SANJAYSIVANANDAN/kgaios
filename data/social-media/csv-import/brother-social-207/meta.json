@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Giraffe Social",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Brother",
+  "title": "Brother's Meta ads had become too tangled to scale. Before paid social could grow, the whole account needed a reset.",
+  "url": "https://www.giraffesocialmedia.co.uk/work/brother/",
+  "published_at": "2026-08-17",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-207",
+  "results_found": [
+    "Reach 6,497,000+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

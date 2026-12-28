@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed gifting brand",
+  "title": "Between-peaks Reddit ads",
+  "url": "https://skipthenoisemedia.com/work/dtc-gifting-reddit-ads",
+  "listed_source_url": "https://skipthenoisemedia.com/work/dtc-gifting-reddit-ads",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-066",
+  "results_found": [
+    "return on ad spend: 2.36x on US segment",
+    "monthly spend: $1.5K to $7.5K"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

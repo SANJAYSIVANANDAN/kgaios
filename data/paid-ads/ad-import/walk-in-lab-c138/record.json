@@ -1,0 +1,15 @@
+{
+  "case_id": "c138",
+  "agency": "JumpFly",
+  "client": "Walk-In Lab",
+  "industry": "Healthcare e-commerce – DTC lab testing",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/walk-in-labs/",
+  "objective_problem": "High competition on key terms; agency wanted to shift time from granular optimisation to strategy.",
+  "strategy_execution": "Shifted budget to automated campaigns (Dynamic Search Ads, Smart Bidding); layered RLSA audience lists on Search; started with rules-based attribution then switched to data-driven attribution.",
+  "tracking_attribution": "Rules-based then data-driven attribution model.",
+  "results": "Conversion rate +200% and ROI +149% for RLSA audiences vs first-time visitors.",
+  "summary_and_lessons": "Automation freed time for strategy, and RLSA showed returning visitors were far more valuable. Lesson: bid higher on remarketing lists in search."
+}

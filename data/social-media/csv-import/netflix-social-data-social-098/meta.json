@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "1000heads",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Netflix Social Data",
+  "title": "Netflix Social Data & Insights",
+  "url": "https://1000heads.com/work/netflix-social-data-and-insights/",
+  "published_at": "2021-11-15",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-01-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-098",
+  "results_found": [
+    "Followers or subscribers 3M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

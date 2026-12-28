@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "Zesty Paws",
+  "title": "Zesty Paws : 595% Increase in TikTok Shop GMV with 63% Lift in Paid Media ROI",
+  "url": "https://www.adquadrant.com/case-studies/zesty-paws",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-367",
+  "results_found": [
+    "Sales or attributable revenue $105K+",
+    "Gross merchandise value 595%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

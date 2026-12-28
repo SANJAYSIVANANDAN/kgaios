@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for compensation market pricing software",
+  "url": "https://belkins.io/case-studies/lead-generation-for-compensation-market-pricing-software",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:49:40.123743+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_83456a468cc27768",
+  "results_found": [
+    "29 appointments",
+    "10 appointments",
+    "27 appointments",
+    "56 appointments"
+  ],
+  "note": "imported full page text; unreviewed"
+}

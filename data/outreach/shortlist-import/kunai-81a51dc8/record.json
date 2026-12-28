@@ -1,0 +1,25 @@
+{
+  "id": "card_81a51dc803940dcc",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Kunai",
+    "industry_as_published": "Software Development",
+    "headline_and_context_as_published": [
+      "$3.25 million in pipeline sourced",
+      "157 Average Replies Per Month",
+      "Sebastian Bernal",
+      "Account Executive",
+      "Sebastian Bernal",
+      "Account Executive",
+      "LinkedIn Lead Generation"
+    ],
+    "strategy_as_published": "Implemented Account-Based Marketing approach assigning one Fortune 100 banking target per rep, using advanced Sales Navigator filters to identify key technology decision-makers. Boolean search combined banking technology terms with digital transformation indicators. Messaging strategy maintained a conversational, non-salesy tone while leveraging social proof from similar implementations. Initial connection request highlighted relevant case studies, followed by industry-specific insights. Third touch focused on implementation methodology and ROI metrics. A/B testing revealed that name-dropping relevant clients increased acceptance rates by 57%, while technical terminology in follow-ups drove 45% higher engagement, achieving 157 average monthly replies.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

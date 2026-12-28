@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Rescue Restoration",
+  "title": "WordPress Web Design, Development, SEO, & PPC Case Study for Rescue Restoration",
+  "url": "https://coalitiontechnologies.com/portfolio/rescue-restoration",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-06-30",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-049",
+  "results_found": [
+    "Organic leads or conversions 250%",
+    "Search impressions or clicks 155.1% increase stated",
+    "Organic traffic 31.2% increase stated",
+    "Organic traffic 250% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

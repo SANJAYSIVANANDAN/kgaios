@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "daydream",
+  "grade": "",
+  "type": "SEO",
+  "client": "A mobile app incubator, whose flagship is VPN Super Unlimited Proxy.",
+  "title": "How Super Unlimited went from zero to 187k monthly visits with daydream",
+  "url": "https://www.withdaydream.com/case-studies/superunlimited",
+  "published_at": "2025-03-01",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-03-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-155",
+  "results_found": [
+    "Traffic 187k",
+    "Traffic 187,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

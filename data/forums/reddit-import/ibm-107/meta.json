@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "IBM",
+  "title": "Senior AI expert AMA",
+  "url": "https://upvotepartners.com/en/blog/reddit-ama",
+  "listed_source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-107",
+  "results_found": [
+    "upvote rate versus norm: 2x higher"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

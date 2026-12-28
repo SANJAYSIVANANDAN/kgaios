@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Bospar",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Livid (video hosting)",
+  "title": "The New York Times Covered an Acquisition. A Video Hosting Startup Got the Quote.",
+  "url": "https://www.bospar.com/case-study/the-new-york-times-covered-an-acquisition-a-video-hosting-startup-got-the-quote/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-015",
+  "results_found": [
+    "$1 billion",
+    "$10 million"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

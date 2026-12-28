@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Hallam",
+  "grade": "",
+  "type": "SEO",
+  "client": "Safer Food Group",
+  "title": "Safer Food Group",
+  "url": "https://hallam.agency/case-studies/safer-food-group/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-24",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-015",
+  "results_found": [
+    "Organic revenue 60.2% increase stated",
+    "Return on investment or ad spend 34% increase stated",
+    "Revenue or sales 96% increase stated",
+    "Revenue or sales 34% increase stated",
+    "Leads or conversions 82% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

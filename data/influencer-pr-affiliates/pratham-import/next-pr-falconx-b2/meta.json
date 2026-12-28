@@ -1,0 +1,30 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Next PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "FalconX",
+  "title": "FalconX",
+  "url": "https://www.nextpr.com/case-study/falconx",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-018",
+  "results_found": [
+    "$150 million",
+    "$8 billion",
+    "85 pieces",
+    "5K",
+    "72 new business leads",
+    "9%",
+    "2%",
+    "12%",
+    "2K"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "INK Communications",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Yonder",
+  "title": "Yonder: COVID-19 Media Pitching | INK Co. Case Study",
+  "url": "https://ink-co.com/case-study/media-relations-covid-19/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2020,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-003",
+  "results_found": [
+    "10X",
+    "94%"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Armatic",
+  "title": "How CIENCE Generated Over 60% Of Sales For A Fintech Company",
+  "url": "https://www.cience.com/case-studies/armatic/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:32:24.085277+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_d4d600cc8da72839",
+  "results_found": [
+    "60%",
+    "40%"
+  ],
+  "note": "imported full page text; unreviewed; no result number"
+}

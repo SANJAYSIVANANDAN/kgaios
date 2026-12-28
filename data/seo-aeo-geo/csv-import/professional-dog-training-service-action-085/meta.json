@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Thrive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Professional Dog Training Service",
+  "title": "Professional Dog Training Service | Local SEO Case Study",
+  "url": "https://thriveagency.com/case-study/unleash-fido/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-085",
+  "results_found": [
+    "Search rankings or keywords 47% increase stated",
+    "Traffic 104% increase stated",
+    "Organic traffic +31% increase stated",
+    "Organic traffic from 3,839 to 5,976",
+    "Traffic +81% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

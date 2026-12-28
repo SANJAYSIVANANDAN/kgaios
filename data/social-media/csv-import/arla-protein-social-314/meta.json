@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Arla Protein",
+  "title": "Arla Protein: everyday fuel for everyone",
+  "url": "https://www.pepperagency.com/case-studies/arla-protein-everyday-fuel-for-everyone",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-12-02",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-314",
+  "results_found": [
+    "Engagement rate 13.5%",
+    "Click-through rate 3.1%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

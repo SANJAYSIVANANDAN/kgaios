@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Intelitune",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Culinary Education Ai",
+  "title": "How a UK cooking school tracked £278.6K in organic search revenue and £3,422 from ChatGPT in 12 months",
+  "url": "https://intelitune.com/case-studies/culinary-education-ai-seo/",
+  "published_at": "2026-11-10",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-028",
+  "results_found": [
+    "Organic revenue £278.6K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

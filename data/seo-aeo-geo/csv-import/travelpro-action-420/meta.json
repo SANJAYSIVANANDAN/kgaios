@@ -1,0 +1,18 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Wpromote",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Travelpro",
+  "title": "Travelpro",
+  "url": "https://www.wpromote.com/case-studies/travelpro/",
+  "published_at": "2026-02-01",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-06-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-420",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

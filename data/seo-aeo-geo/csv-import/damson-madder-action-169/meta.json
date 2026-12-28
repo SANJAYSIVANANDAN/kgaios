@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "StudioHawk",
+  "grade": "",
+  "type": "SEO",
+  "client": "Damson Madder",
+  "title": "Dressed for Success 💃",
+  "url": "https://studiohawk.co.uk/case-studies/damson-madder/",
+  "published_at": "2024-12-11",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-03-26",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-169",
+  "results_found": [
+    "Search rankings or keywords 414% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

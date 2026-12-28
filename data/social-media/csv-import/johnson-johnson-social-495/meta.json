@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Spark Social",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Johnson & Johnson",
+  "title": "Johnson & Johnson",
+  "url": "https://www.sparksocialagency.com/work/johnson-and-johnson",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2023-01-06",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-495",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

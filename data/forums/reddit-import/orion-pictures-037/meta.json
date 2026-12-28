@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Orion Pictures",
+  "title": "Child's Play Chucky Reddit bot",
+  "url": "https://shortyawards.com/12th/childs-play",
+  "listed_source_url": "https://shortyawards.com/12th/childs-play",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-037",
+  "results_found": [
+    "comments: 43,000+",
+    "total campaign impressions: 18 million+",
+    "Reddit awards: 10"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

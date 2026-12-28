@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed enterprise AI platform (42DM)",
+  "title": "Reddit cost-per-lead optimisation",
+  "url": "https://42dm.net/reddit-ads-cost-for-b2b/",
+  "listed_source_url": "https://42dm.net/reddit-ads-cost-for-b2b/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-125",
+  "results_found": [
+    "Reddit cost per lead reduction: 69%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

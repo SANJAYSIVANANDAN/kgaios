@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Salient PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Campaign Monitor",
+  "title": "Campaign Monitor Case Study | Unknown to Forbes | Salient PR",
+  "url": "https://www.salientpr.com/cases/campaign-monitor",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2016,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-038",
+  "results_found": [
+    "33.9M",
+    "$250M",
+    "$250 million",
+    "10%",
+    "100,000+ paying customers"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "c032",
+  "agency": "Hey Digital",
+  "client": "Stream (GetStream.io)",
+  "industry": "B2B SaaS – chat & activity feed APIs",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "Microsoft Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/stream",
+  "objective_problem": "Strong organic content but unable to grow signups via paid media; build scalable account for new and returning customers.",
+  "strategy_execution": "Funnel-based campaigns with tailored creatives and high-intent targeting across Google, Bing, Facebook and Twitter; focused on the Chat & Messaging product; promoted a free downloadable UI kit as an extra conversion offer.",
+  "tracking_attribution": "Sign-ups and cost per trial tracked by platform.",
+  "results": "Sign-ups +243.5%; Google sign-ups +198.8%; Bing +139.5%; cost per trial −21.9%.",
+  "summary_and_lessons": "Focusing paid spend on the most implementable product and adding a lower-friction offer (free UI kit) scaled developer signups. Lesson: a secondary low-commitment offer can feed a developer funnel."
+}

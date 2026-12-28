@@ -1,0 +1,38 @@
+{
+  "id": "page_bab43b9b1fb311b2",
+  "record_type": "individual_page_candidate",
+  "record": {
+    "url": "https://belkins.io/case-studies/lead-generation-for-it-outstaffing-company",
+    "source": "Belkins",
+    "title": "Lead generation for IT outstaffing company",
+    "topics": "case_study|leads",
+    "sitemap": "https://belkins.io/sitemap.xml",
+    "lastmod": "",
+    "fetched_utc": "2026-12-16T07:50:05.090487+00:00",
+    "chars": 4191,
+    "sha256": "e39d4316e50e021685a862599c37e8d87fd19dc1c284186d9c80b5bf15e51727",
+    "text_file": "texts\\bab43b9b1fb311b270649ab4.txt",
+    "reuse_status": "not_reviewed",
+    "review_status": "human_review_required",
+    "text": "Results first: 75+ appointments across all three sides of the marketplace\nNaym came to Belkins right after launching its platform. In 5 months, the campaign booked more than 75 appointments with the three groups a new marketplace needs: partners to supply talent, candidates to fill roles, and clients to hire them. It met its KPI on average across the engagement.\n75+ appointments\nin 5 months\n50+\nwith partners (development agencies and vendors)\n20+\nwith outstaffing candidates\n5\nwith clients\n100% average KPI\n10,000 leads\nresearched per month\n50%+ average open rate\nand\n5–7% average response rate\nA marketplace at launch needs supply before it can sell to demand, which is why most appointments went to partners and candidates. The campaign also had to test several markets and audiences at once, with no prior data on which would respond.\n“Belkins did exactly what we hired them for and helped us quickly iterate on various approaches and solutions for our team.”\n— Igor Pyatnitskiy, Vice President, Naym\nClient’s painpoint: A new platform with no market data and three audiences to reach\nWhen the partnership started, Naym had just launched. It didn’t yet know which markets or segments would respond, and it needed its first clients and partners to get the business moving.\nThe scope made the job harder. Naym needed to reach three different groups: vendors and agencies as partners, developers for outsourcing, and companies as clients. Each had different decision-makers and needed a different message.\nWhat Naym asked for\nNaym wanted a partner to help it define its target audience, generate qualified leads, test different markets, and bring in its first clients and partners. It also wanted an outreach process its own team could take over and run in the future.\nOur playbook: Testing markets, messages, and meeting formats\nThe campaign ran on cold email. Because there was no data to start from, the team tested approaches across target groups and industries, then built on what worked.\nFinding prospects through industry conferences\nThe team searched LinkedIn hashtags to find field-specific conferences and identify which prospects planned to attend. Outreach then referenced those events, which gave each email a personal reason to reply.\nLocalizing outreach by market\nResearch split prospects by market and location so emails could reflect local context. For prospects in Dutch cities, for example, the team wrote emails with introductions in Dutch and addressed pain points specific to the Dutch market.\nBuilding the ICP and value proposition\nThe team collected as much information as possible about the companies Naym was targeting and used it to refine the ideal customer profile (ICP). It then wrote value propositions tailored to each group’s needs.\nOffering in-person meetings\nWith the value propositions in place, the team wrote personalized templates around each prospect’s pain points. Offering an in-person meeting performed best of all the approaches tested.\nBuilding a process Naym’s team could run itself\nNaym wanted more than outsourced outreach. It wanted a workflow its in-house team could repeat. Alongside lead generation and appointment setting, Belkins mentored Naym’s team through the full cold outreach process. The training covered how to follow up, which tailored messages resonate with prospects, and which metrics to track to evaluate campaign performance.\nWhat this launch shows about outbound for outstuffing\nBuild supply before demand.\nA new outstaffing marketplace needs partners and talent before clients can be served, and the appointment mix reflected that.\nUse events as a reason to reach out.\nConference attendance gave prospects a specific, timely context for the message.\nLocalize for each market.\nNative-language introductions and local pain points made outreach in the Netherlands feel relevant.\nLeave the client with a process.\nTraining Naym’s team meant the approach could continue after the engagement.\nThis approach fits early-stage platforms that need to test markets and reach several audiences at once. A company with a single, well-defined buyer would need less testing and could focus its appointments on clients from the start.",
+    "document_type": "individual_case_candidate",
+    "publisher_type": "outbound_agency",
+    "publisher_claims_independently_verified": false,
+    "reuse_rights": "not_reviewed",
+    "cleaning_notes": [],
+    "automated_evidence_excerpts": {
+      "email": "own team could take over and run in the future. Our playbook: Testing markets, messages, and meeting formats The campaign ran on cold email. Because there was no data to start from, the team tested approaches across target groups and industries, then built on what worked. Finding prospects through industry conferences",
+      "linkedin": "across target groups and industries, then built on what worked. Finding prospects through industry conferences The team searched LinkedIn hashtags to find field-specific conferences and identify which prospects planned to attend. Outreach then referenced those events, which gave each email a personal reason to reply",
+      "lead_sourcing": "s team could run itself Naym wanted more than outsourced outreach. It wanted a workflow its in-house team could repeat. Alongside lead generation and appointment setting, Belkins mentored Naym’s team through the full cold outreach process. The training covered how to follow up, which tailored messages resonate with prospect",
+      "approach": "appointments across all three sides of the marketplace Naym came to Belkins right after launching its platform. In 5 months, the campaign booked more than 75 appointments with the three groups a new marketplace needs: partners to supply talent, candidates to fill roles, and clients to hire them. It met its KPI on av",
+      "outcome": "Results first: 75+ appointments across all three sides of the marketplace Naym came to Belkins right after launching its platform. In 5 months, the campaign booked more than 75 appointmen",
+      "metric": "hree sides of the marketplace Naym came to Belkins right after launching its platform. In 5 months, the campaign booked more than 75 appointments with the three groups a new marketplace needs: partners to supply talent, candidates to fill roles, and clients to hire them. It met its KPI on average across the engagement. 75+"
+    },
+    "candidate_channels": [
+      "email",
+      "linkedin"
+    ],
+    "quality_flags": [],
+    "evidence_notice": "Automated excerpts are context only; verify that they describe this case and that metrics are outcomes. Publisher claims are not independently verified."
+  }
+}

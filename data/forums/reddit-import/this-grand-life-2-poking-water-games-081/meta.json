@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_mention",
+  "client": "This Grand Life 2 (Poking Water Games)",
+  "title": "Solo-developer paid ads for wishlists",
+  "url": "https://www.immutable.com/guides/steam-ads",
+  "listed_source_url": "https://www.immutable.com/guides/steam-ads",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-081",
+  "results_found": [
+    "spend: $4,365",
+    "wishlists: about 4,000"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

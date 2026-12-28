@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed client (Obility)",
+  "title": "B2B free-sample and video Reddit test",
+  "url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+  "listed_source_url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-119",
+  "results_found": [
+    "free sample form submissions: 55",
+    "link CTR: 0.55%",
+    "click to conversion rate: 4%",
+    "cost per conversion: $7"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

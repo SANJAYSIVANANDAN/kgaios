@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Campfire",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Nioxin",
+  "title": "Nioxin: Real conversations about hair loss, with real people.",
+  "url": "https://www.campfire.co.uk/case-studies/nioxin-hair-loss-influencer-gifting",
+  "published_at": "2026-10-16",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-105",
+  "results_found": [
+    "View count 1.9M",
+    "Reach 6.3M",
+    "View count 2M",
+    "Impressions 4.7M",
+    "Reach 2.1M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

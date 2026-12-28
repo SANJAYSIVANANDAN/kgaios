@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Morden Hall",
+  "title": "Morden Hall",
+  "url": "https://thegoodmarketer.co.uk/case-study/morden-hall/",
+  "published_at": "2022-09-20",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-06-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-109",
+  "results_found": [
+    "CPA or CPC £5.29",
+    "CPA or CPC £7.15",
+    "Leads or sign-ups 15",
+    "Reach 28,400",
+    "Site or social clicks 362"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

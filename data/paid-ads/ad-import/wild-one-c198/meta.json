@@ -1,0 +1,22 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Metric Theory (Media.Monks)",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Wild One",
+  "title": "Wild One (Google Ads, Meta Ads, Pinterest Ads)",
+  "url": "https://metrictheory.com/clients/case-studies/wild-one/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c198",
+  "results_found": [
+    "+130%",
+    "+170%",
+    "+20%"
+  ],
+  "note": "imported summary, not the full page"
+}

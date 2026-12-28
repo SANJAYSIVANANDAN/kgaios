@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Arrowsmith Shoes",
+  "title": "SEO for Fashion - Arrowsmith Shoes",
+  "url": "https://coalitiontechnologies.com/portfolio/arrowsmith-shoes",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-08-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-159",
+  "results_found": [
+    "Revenue or sales 42% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

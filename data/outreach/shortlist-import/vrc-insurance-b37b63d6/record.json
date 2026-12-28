@@ -1,0 +1,25 @@
+{
+  "id": "card_b37b63d6c0025f1a",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "VRC Insurance",
+    "industry_as_published": "Insurance",
+    "headline_and_context_as_published": [
+      "56 meetings per month",
+      "18 dealers closed in 3 months",
+      "Jake Wilcox",
+      "Founder",
+      "Jake Wilcox",
+      "Founder",
+      "Cold Calling"
+    ],
+    "strategy_as_published": "We custom scraped a list of very hard to find dealerships that sell used cars under \"buy-here-pay-here\" payment terms, and enriched them with phone numbers. We tested a script that keyed in on Jake's irrestistible offer and differentation from any insurance product these dealers have tried before. The strategy worked trememendously and has brought in 90% of Jake's customers as he expans from Florida to the rest of the USA from the meetings produced by just one cold caller.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

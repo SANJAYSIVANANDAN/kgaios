@@ -1,0 +1,15 @@
+{
+  "case_id": "c117",
+  "agency": "Thrive Agency",
+  "client": "Undisclosed outdoor lifestyle goods seller",
+  "industry": "E-commerce – coolers & grills",
+  "channels": [
+    "Meta Ads"
+  ],
+  "url": "https://thriveagency.com/case-study/outdoor-lifestyle-goods-seller/",
+  "objective_problem": "Previous agency delivered negative ROAS; many abandoned checkouts on mobile.",
+  "strategy_execution": "Audited mobile checkout friction; tested audiences and creative; built audience sizes; seasonal/activity creative refreshes; budget reweighted to stronger segments.",
+  "tracking_attribution": "Meta purchase value and ROAS.",
+  "results": "Purchase ROAS +154%; purchase value +322%; adds-to-cart value +$204K.",
+  "summary_and_lessons": "Fixing checkout UX was as important as the ads. Lesson: audit post-click conversion barriers before blaming the media."
+}

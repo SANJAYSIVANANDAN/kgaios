@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Goat Agency",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Hyper Oat",
+  "title": "Hyper Oat",
+  "url": "https://goatagency.com/work/minor-figures-hyper-oat-campaign/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-01-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-219",
+  "results_found": [
+    "Earned media value £14,000",
+    "Impressions 17M",
+    "Engagement volume 6M",
+    "Site or social clicks 170K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Crackle PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Cologix",
+  "title": "Cologix PR Case Study | 300+ Pieces of Coverage — Crackle PR",
+  "url": "https://www.cracklepr.com/case-studies/cologix",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-003",
+  "results_found": [
+    "540M+",
+    "4M",
+    "300+ pieces"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

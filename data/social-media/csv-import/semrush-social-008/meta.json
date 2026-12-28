@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "Nonsensical",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Semrush",
+  "title": "Semrush: Making B2B on TikTok work through characters",
+  "url": "https://nonsensical.agency/our_work/semrush/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-10-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-008",
+  "results_found": [
+    "View count 1 million",
+    "Followers or subscribers 64,000+",
+    "Video views 25 million+",
+    "Engagement volume 1 million+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

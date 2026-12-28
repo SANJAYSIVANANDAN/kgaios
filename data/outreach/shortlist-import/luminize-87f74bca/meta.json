@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Luminize",
+  "title": "Luminize",
+  "url": "https://levelupleads.io/blog/case-studies/luminize/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:24.363617+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_87f74bca216248e0",
+  "results_found": [
+    "20 meetings",
+    "12 meetings",
+    "2,000 leads",
+    "7.58%",
+    "$10M+",
+    "$30M",
+    "150%",
+    "100%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

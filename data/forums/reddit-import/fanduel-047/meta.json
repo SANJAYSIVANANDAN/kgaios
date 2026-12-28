@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "FanDuel",
+  "title": "Community Play of the Day",
+  "url": "https://shortyawards.com/18th/fanduel-community-play-of-the-day-reddit",
+  "listed_source_url": "https://shortyawards.com/18th/fanduel-community-play-of-the-day-reddit",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-047",
+  "results_found": [
+    "reward per winning contributor: $25 in bonus bets"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Alexander Chen (1000 Pound Club)",
+  "title": "Lifting-community launch posts",
+  "url": "https://www.mediafa.st/reddit-marketing-case-studies",
+  "listed_source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-094",
+  "results_found": [
+    "registered users: 55",
+    "visitors: almost 200"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

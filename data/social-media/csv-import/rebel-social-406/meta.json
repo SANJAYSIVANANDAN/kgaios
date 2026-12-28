@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Spark Social",
+  "grade": "",
+  "type": "Organic social",
+  "client": "REBEL",
+  "title": "REBEL",
+  "url": "https://www.sparksocialagency.com/work/rebel",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-406",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

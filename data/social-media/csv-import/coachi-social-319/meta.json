@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Coachi",
+  "title": "Coachi",
+  "url": "https://thegoodmarketer.co.uk/case-study/coachi/",
+  "published_at": "2025-04-30",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-319",
+  "results_found": [
+    "Site or social clicks 200,000+",
+    "Click-through rate 6%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

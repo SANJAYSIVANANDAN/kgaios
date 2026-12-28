@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Mitsubishi",
+  "title": "2022 Outlander launch",
+  "url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi",
+  "published_at": "2021-11-11",
+  "published_from": "imported record",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-003",
+  "results_found": [
+    "new_visitor_share_of_reddit_traffic: 99 percent",
+    "unduplicated_audience: 20-50 percent",
+    "reach_per_dollar: 62 percent higher"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

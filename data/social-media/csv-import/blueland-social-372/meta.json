@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Born Social",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Blueland",
+  "title": "Blueland",
+  "url": "https://www.bornsocial.co/portfolio/blueland",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-10-22",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-372",
+  "results_found": [
+    "Return on ad spend -3+ decrease stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

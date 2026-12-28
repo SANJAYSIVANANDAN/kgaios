@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "daydream",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Final Round AI",
+  "title": "How Final Round AI grew LLM traffic 10x with daydream",
+  "url": "https://www.withdaydream.com/case-studies/final-round",
+  "published_at": "2025-03-03",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-03-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-002",
+  "results_found": [
+    "Monthly LLM-referred sessions from about 100 to about 1,000",
+    "Monthly Google sessions from about 11,000 to about 107,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "ChatterBlast",
+  "grade": "",
+  "type": "Community and care",
+  "client": "Exelon Peco Pepco",
+  "title": "Exelon / PECO / Pepco Holdings Inc.",
+  "url": "https://chatterblast.com/case-study/exelon-peco-pepco-holdings-inc/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-08-20",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-313",
+  "results_found": [
+    "Site or social clicks 17M+",
+    "Impressions 1.6M+",
+    "Engagement volume 27K+",
+    "Impressions 1.7M+",
+    "Engagement volume 29k+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

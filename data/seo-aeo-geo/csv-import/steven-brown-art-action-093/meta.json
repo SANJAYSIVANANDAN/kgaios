@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Castle",
+  "grade": "",
+  "type": "SEO",
+  "client": "Steven Brown Art",
+  "title": "Steven Brown Art",
+  "url": "https://castle.co.uk/case-studies/steven-brown-art/",
+  "published_at": "2021-12-13",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2022-04-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-093",
+  "results_found": [
+    "Revenue or sales 43% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

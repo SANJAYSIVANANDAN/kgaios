@@ -1,0 +1,29 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Fantastic Media",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Adventoris",
+  "title": "Adventoris | Fantastic Media",
+  "url": "https://www.fantasticmedia.co.uk/our-work/adventoris-swiftcloud/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2026,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-007",
+  "results_found": [
+    "47 pieces",
+    "505k",
+    "82k",
+    "50%",
+    "45%",
+    "75%",
+    "604.9m",
+    "139.2k"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

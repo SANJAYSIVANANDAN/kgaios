@@ -1,0 +1,17 @@
+{
+  "case_id": "c062",
+  "agency": "JumpFly",
+  "client": "BatteryMart.com",
+  "industry": "E-commerce – vehicle, tool & specialty batteries",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "Microsoft Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/ppc-case-study-battery-mart/",
+  "objective_problem": "Growth limited by reliance on high-intent search; reach new audiences and drive incremental revenue.",
+  "strategy_execution": "SKU-level Shopping + Search for branded/non-branded queries; Performance Max on top categories; client-supplied video (unboxing, demos, brand stories); once search ROAS stable, Meta with lookalikes from pixel data and dynamic product ads; humorous/benefit-led creative; audience exclusions to avoid overlap with search.",
+  "tracking_attribution": "Meta pixel-built audiences; cross-channel ROAS.",
+  "results": "8.5× ROAS across channels; conversions +73.5%; boosted branded search traffic.",
+  "summary_and_lessons": "Adding Meta demand generation on top of strong search increased branded search and conversions while holding ROAS. Lesson: paid social can lift branded search — measure the halo."
+}

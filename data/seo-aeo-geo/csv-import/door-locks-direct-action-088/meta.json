@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Door Locks Direct",
+  "title": "Door Locks Direct",
+  "url": "https://coalitiontechnologies.com/portfolio/door-locks-direct",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-088",
+  "results_found": [
+    "Return on investment or ad spend 11.6",
+    "Revenue or sales 757% increase stated",
+    "Revenue or sales 11.6",
+    "Return on investment or ad spend 32x",
+    "Revenue or sales 56.7% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

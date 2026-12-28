@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Cleverly",
+  "grade": "",
+  "type": "directory card",
+  "client": "Growth Squad",
+  "title": "Growth Squad - 18 meetings booked in 2 months",
+  "url": "https://www.cleverly.co/case-studies#case=card_9d00494ac5a4e6ee",
+  "listed_source_url": "https://www.cleverly.co/case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:26.400670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_9d00494ac5a4e6ee",
+  "results_found": [
+    "18 meetings",
+    "41 Average Replies",
+    "41 monthly replies",
+    "18 qualified meetings"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

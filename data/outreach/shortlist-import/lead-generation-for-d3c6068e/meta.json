@@ -1,0 +1,23 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for IT consulting company",
+  "url": "https://belkins.io/case-studies/lead-generation-for-it-consulting-company",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:47:59.746177+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_d3c6068ec782ad30",
+  "results_found": [
+    "115 appointments",
+    "2 deals",
+    "20%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

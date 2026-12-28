@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Roar Organic",
+  "title": "ROAR organic: turning a flavor drop into a cultural flywheel",
+  "url": "https://www.theshelf.com/case-study/roar-organic/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-11-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-034",
+  "results_found": [
+    "Engagement rate 4%+",
+    "Engagement rate 61.6%",
+    "Impressions 5.7M+",
+    "Impressions 6.9M",
+    "Engagement rate 4%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

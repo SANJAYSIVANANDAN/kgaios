@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Chime Content Marketing",
+  "title": "Siege Media increased organic traffic for Chime’s blog by 82%",
+  "url": "https://www.siegemedia.com/work/chime-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-04-24",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-361",
+  "results_found": [
+    "Estimated traffic value $177K increase stated",
+    "Organic traffic 82% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,109 @@
+# Worth - Uproar by Moburst
+
+Uproar secures widespread visibility for Worth, establishing its leadership in the AI-driven finance sector.
+
+100+
+
+MEDIA PLACEMENTS
+
+20+
+
+FULL FEATURE STORIES
+
+$16M+
+
+PUBLICITY VALUE
+
+overview
+
+Worth AI is a fintech company revolutionizing business credit assessment by leveraging AI to consolidate over 1,100 data points into a unified credit score, the Worth Score™. This platform enables financial institutions to make faster, more accurate, and fair credit decisions by automating onboarding, underwriting, and predictive risk monitoring. Uproar by Moburst has been instrumental in amplifying Worth's visibility and thought leadership through strategic media placements, securing high-impact coverage that positions Worth as a leader in AI-driven financial solutions.
+
+Following their $30 million raise, Worth needed to establish dominance in the AI-driven finance sector quickly. Uproar implemented a targeted media relations and podcast booking strategy, emphasizing their mission to deliver 'simplicity for small businesses'. This dual approach secured widespread visibility and positioned their founders as trusted voices in FinTech.
+
+Services
+
+Media Relations
+
+Podcast Booking
+
+Coverage in:
+
+Funding & VC Momentum
+
+We led with a financing narrative and controlled the arc, securing an exclusive to break the TTV Capital round and driving follow-on investor and startup press. This work amplified Worth’s growth story and founder credibility with capital markets. In a massive win, the Uproar team secured a full feature in TechCrunch. Additional coverage includes WSJ Pro: Venture Capital Daily, Fortune Term Sheet, Axios Pro Rata, StrictlyVC, Investors Hangout, FoundersToday, Foundr, Proactive and Fintech Collective.
+
+They’ve Bought and Sold Multimillion-Dollar Brands. Here’s Their Advice for Getting Acquired Now
+
+They’ve Bought and Sold Multimillion-Dollar Brands. Here’s Their Advice for Getting Acquired Now
+
+The sibling founders of Stax Payments are back with a $20M seed raise for their new fintech, Worth
+
+The sibling founders of Stax Payments are back with a $20M seed raise for their new fintech, Worth
+
+Funding Announcement
+
+Funding Announcement
+
+Funding Announcement
+
+Funding Announcement
+
+Funding Announcement
+
+Funding Announcement
+
+Fintech & Banking Trades
+
+Uproar sustained consistent visibility with the core fintech/payments press and analyst community, leveraging partner news (REPAY), board/executive updates, and event touchpoints (Money20/20) to keep Worth in front of practitioners and decision-makers. Coverage includes American Banker, Tearsheet, PYMNTS, Payments Dive, FinTech Futures, Fintech Finance News, Financial IT, Digital Transactions, The Green Sheet, Finovate, The Paypers, PaySpace Magazine, Fintech Israel, IDC, IBS Intelligence, Omdia, Bankrate and GoBankingRates.
+
+AI is transforming how we bank: What this means for your money
+
+AI is transforming how we bank: What this means for your money
+
+First Busey’s new acquisition, Stax founders launch credit-scoring tool
+
+First Busey’s new acquisition, Stax founders launch credit-scoring tool
+
+Worth Raises $25M to Bolster Financial Automation Solution
+
+Worth Raises $25M to Bolster Financial Automation Solution
+
+Executive Thought Leadership & Founder Storytelling
+
+We elevated Sal and Suneera’s POV through bylines, executive Q&As, and targeted podcasts, humanizing the brand and reinforcing expertise across risk, onboarding and SMB finance. Through this strategy, Uproar secured coverage in outlets such as Forbes (Forbes Councils), Authority Magazine, Leaders in Payments Podcast, Florida Tech & Growth Podcast, GrownLearn podcast, Risk Management Show, Starter Story and Marie Claire.
+
+Sal Rehmetullah, Co-Founder of Worth | Episode 355
+
+Sal Rehmetullah, Co-Founder of Worth | Episode 355
+
+How To Create Raving Fans, Not just Customers: 5 Strategies Enterprises Must Embrace To Win Customer Loyalty
+
+How To Create Raving Fans, Not just Customers: 5 Strategies Enterprises Must Embrace To Win Customer Loyalty
+
+50 Powerful Women Share Their Power Picks
+
+50 Powerful Women Share Their Power Picks
+
+Regional Presence (Orlando + Southeast)
+
+Uproar anchored Worth in its home market and the Southeast tech scene, supporting hiring, partnerships and local brand equity with steady business press and ecosystem newsletters. Our steady regional coverage includes Orlando Business Journal, Florida Trend, Orlando Tech News and Hypepotamus.
+
+Orlando-based fintech firm Worth lands $25 million investment
+
+Orlando-based fintech firm Worth lands $25 million investment
+
+She’s Got ‘It’
+
+She’s Got ‘It’
+
+Tech Roundup: Wprth Score is next up for successful fintech firm
+
+Tech Roundup: Wprth Score is next up for successful fintech firm
+
+Recent Client Coverage
+
+We specialize in securing high-impact media coverage that drives significant results for your brand. By implementing strategic media relations and thought leadership campaigns, we not only enhance brand visibility, but also generate leads, attract more social media followers, and increase web traffic.
+
+eSight develops wearable devices that help the legally blind see and live independently. In December 2016, they partnered with Uproar by Moburst to boost brand awareness ahead of the eSight 3 launch. Since then, Uproar has secured top media coverage, supported major trade shows, and launched the eSight 4 and upcoming eSight Go, solidifying eSight’s reputation in tech and accessibility.
+
+Uproar elevates Oclean’s U.S. market presence by spotlighting its innovative oral care tech through targeted journalist outreach and high-impact CES coverage.

@@ -1,0 +1,31 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead Generation for a Talent Intelligence AI Platform",
+  "url": "https://belkins.io/case-studies/lead-generation-for-an-ai-deep-tech-talent-intelligence-platform",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:35:38.169797+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_b13cee2ea486a5a5",
+  "results_found": [
+    "2%",
+    "10x",
+    "0.09%",
+    "0.87%",
+    "2.94%",
+    "7.25%",
+    "1.67%",
+    "3.03%",
+    "1%",
+    "10 signups",
+    "20%"
+  ],
+  "note": "imported full page text; unreviewed; no result number"
+}

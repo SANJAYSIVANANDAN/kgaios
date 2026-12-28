@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Creators Drive 47K",
+  "title": "Creators drive 47K clicks for Men’s Wearhouse",
+  "url": "https://www.pepperagency.com/case-studies/creators-drive-47k-clicks-for-mens-wearhouse",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-09-30",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-408",
+  "results_found": [
+    "Site or social clicks 47K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

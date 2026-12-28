@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "ALLINDEX",
+  "title": "ALLINDEX",
+  "url": "https://levelupleads.io/blog/case-studies/allindex/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:48.632275+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_3af107deb2245862",
+  "results_found": [
+    "44 interested leads",
+    "137%",
+    "2.26%",
+    "4 meetings",
+    "$10M+",
+    "$30M",
+    "150%",
+    "100%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

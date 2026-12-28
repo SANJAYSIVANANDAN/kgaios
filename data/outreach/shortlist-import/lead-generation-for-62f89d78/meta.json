@@ -1,0 +1,28 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for contractor management & prequalification software",
+  "url": "https://belkins.io/case-studies/lead-generation-for-contractor-management-prequalification-software",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:12:23.517121+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_62f89d78ae25757f",
+  "results_found": [
+    "155 appointments",
+    "25%",
+    "125%",
+    "20,481 leads",
+    "10%",
+    "12%",
+    "63%",
+    "20 calls"
+  ],
+  "note": "imported full page text; unreviewed"
+}

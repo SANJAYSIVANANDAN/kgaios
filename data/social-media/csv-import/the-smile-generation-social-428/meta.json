@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "The smile generation",
+  "title": "The smile generation",
+  "url": "https://www.theshelf.com/case-study/smile-gen/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-428",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

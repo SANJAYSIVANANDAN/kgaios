@@ -1,0 +1,21 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Single Grain",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Bittrex",
+  "title": "Bittrex (Google Ads, Meta Ads)",
+  "url": "https://www.singlegrain.com/case-studies/bittrex-paid-search/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c234",
+  "results_found": [
+    "+193%",
+    "−31%"
+  ],
+  "note": "imported summary, not the full page"
+}

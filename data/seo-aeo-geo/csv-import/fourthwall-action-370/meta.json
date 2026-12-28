@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Graphite",
+  "grade": "",
+  "type": "SEO",
+  "client": "Fourthwall",
+  "title": "Fourthwall Increased Search Revenue by 936% in 9 Months",
+  "url": "https://graphite.io/case-studies/fourthwall-seo",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-10-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-370",
+  "results_found": [
+    "Revenue or sales 936%",
+    "Organic traffic from 74K to 3.8M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

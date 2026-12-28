@@ -1,0 +1,25 @@
+{
+  "id": "card_5b9ec24c3eaf578c",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Veritas Ads",
+    "industry_as_published": "Marketing & Advertising",
+    "headline_and_context_as_published": [
+      "19 meetings booked in 2 months",
+      "42% Reply Rate",
+      "Alex Borkin",
+      "Co-Founder",
+      "Alex Borkin",
+      "Co-Founder",
+      "Cold Email"
+    ],
+    "strategy_as_published": "Implemented enterprise-grade email infrastructure with dedicated IPs and full authentication suite, maintaining 92% inbox placement. Targeting focused on local businesses showing growth signals, using boolean filters to identify companies with specific advertising needs. Messaging strategy led with industry-specific ROI metrics and performance guarantees, achieving 47% open rates. A/B testing showed that local success stories outperformed general advertising benefits by 51%, while custom send times based on business hours increased engagement by 44%.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

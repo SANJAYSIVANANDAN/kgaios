@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "daydream",
+  "grade": "",
+  "type": "SEO",
+  "client": "Piktochart",
+  "title": "How Piktochart reached 176k monthly visitors with daydream",
+  "url": "https://www.withdaydream.com/case-studies/piktochart",
+  "published_at": "2025-03-01",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-03-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-067",
+  "results_found": [
+    "Traffic 176k",
+    "Traffic 176,000 increase stated",
+    "Traffic 176,000+",
+    "Search rankings or keywords 29,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

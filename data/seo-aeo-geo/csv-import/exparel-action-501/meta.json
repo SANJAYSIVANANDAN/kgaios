@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "SEO",
+  "client": "Exparel",
+  "title": "Helping EXPAREL Achieve 307% Increase in HCP Sign-Ups for 3 Years Running",
+  "url": "https://nogood.io/case-study/exparel/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-501",
+  "results_found": [
+    "Traffic 120% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

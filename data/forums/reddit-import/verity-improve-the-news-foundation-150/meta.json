@@ -1,0 +1,25 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Verity (Improve the News Foundation)",
+  "title": "2024 Reddit presence",
+  "url": "https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1",
+  "listed_source_url": "https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-150",
+  "results_found": [
+    "Reddit views: 11.7 million",
+    "upvotes: 46.9K",
+    "comments: 20.6K",
+    "shares: 5.5K",
+    "website views from Reddit: 33.7K"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

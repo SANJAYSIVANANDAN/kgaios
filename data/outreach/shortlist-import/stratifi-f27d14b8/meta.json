@@ -1,0 +1,28 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Stratifi",
+  "title": "Stratifi",
+  "url": "https://levelupleads.io/blog/case-studies/stratifi/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:58.368476+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_f27d14b8e29af5e4",
+  "results_found": [
+    "45.33%",
+    "3.80%",
+    "11 meetings",
+    "$10M+",
+    "$30M",
+    "150%",
+    "100%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

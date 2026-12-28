@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "New Balance",
+  "title": "New Balance Fresh Foam UK launch",
+  "url": "https://influencermarketinghub.com/reddit-campaigns/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-029",
+  "results_found": [
+    "ad_awareness_lift: 52 percent",
+    "ad_awareness_lift_takeover: 91 percent",
+    "action_intent_lift_conversation: 22 percent"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "JumpFly",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Stove Parts 4 Less",
+  "title": "Stove Parts 4 Less (Google Ads)",
+  "url": "https://www.jumpfly.com/case-studies/stove-parts-4-less/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c056",
+  "results_found": [
+    "+74%",
+    "−24%"
+  ],
+  "note": "imported summary, not the full page"
+}

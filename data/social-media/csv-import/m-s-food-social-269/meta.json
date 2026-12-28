@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Nonsensical",
+  "grade": "",
+  "type": "Paid social",
+  "client": "M&S Food",
+  "title": "M&S Food: Using influencer reach and engagement to drive awareness across ‘Summer of Football’",
+  "url": "https://nonsensical.agency/our_work/ms-food-using-influencer-reach-and-engagement-to-drive-awareness-across-summer-of-football/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-10-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-269",
+  "results_found": [
+    "Engagement rate 8%",
+    "View count 60m",
+    "Engagement volume 100k",
+    "View count 15,000",
+    "Engagement rate 8.62%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

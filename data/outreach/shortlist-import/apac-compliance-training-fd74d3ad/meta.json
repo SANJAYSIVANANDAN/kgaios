@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "ConnectLead",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Apac Compliance Training",
+  "title": "5 director-level meetings.",
+  "url": "https://www.connectleadagency.com/case-studies/apac-compliance-training-market-entry-enterprise-pipeline/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:29.054802+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_fd74d3ad87793fb7",
+  "results_found": [
+    "5 Meetings",
+    "100%",
+    "10%",
+    "$1.4M"
+  ],
+  "note": "imported full page text; unreviewed"
+}

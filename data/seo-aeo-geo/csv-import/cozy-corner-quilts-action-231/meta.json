@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "First Page",
+  "grade": "",
+  "type": "SEO",
+  "client": "Cozy Corner Quilts",
+  "title": "Weaving digital strategy into sales success",
+  "url": "https://firstpage.com.au/case-studies/cozy-corner-quilts/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-11",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-231",
+  "results_found": [
+    "Revenue or sales 21% increase stated",
+    "Organic traffic 18% increase stated",
+    "Organic revenue 19% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

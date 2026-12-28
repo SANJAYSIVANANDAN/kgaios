@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Power Digital",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Leading Fitness Academy",
+  "title": "$1.8M More Revenue, $1M Less Spend: Leading Fitness Academy Unlocks Efficiency",
+  "url": "https://powerdigitalmarketing.com/case-studies/leading-fitness-academy/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-06-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-492",
+  "results_found": [
+    "Sales or attributable revenue $1.8M increase stated",
+    "Paid media cost $1M",
+    "Sales or attributable revenue $1.8 million increase stated",
+    "Paid media cost $1 million decrease stated",
+    "Return on ad spend +63% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "inBeat",
+  "grade": "",
+  "type": "Paid social",
+  "client": "NYC Votes",
+  "title": "NYC Votes",
+  "url": "https://inbeat.agency/case-studies/nyc-votes",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-10-06",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-043",
+  "results_found": [
+    "Video views 2.5M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

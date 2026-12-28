@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "Furniture E Commerce",
+  "title": "Ecommerce SEO Case Study: +369% Organic Revenue",
+  "url": "https://www.searchlogistics.com/case-studies/furniture-e-commerce/",
+  "published_at": "2018-06-20",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-149",
+  "results_found": [
+    "Organic revenue +369% increase stated",
+    "Organic traffic 122.27%",
+    "Traffic 42,635",
+    "Traffic 22,545",
+    "Leads or conversions 480"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

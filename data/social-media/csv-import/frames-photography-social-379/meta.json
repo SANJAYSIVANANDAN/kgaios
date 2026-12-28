@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Voy Media",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Frames – Photography",
+  "title": "Frames – Photography",
+  "url": "https://voymedia.com/case-studies/frames-photography/",
+  "published_at": "2021-05-12",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2021-05-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-379",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

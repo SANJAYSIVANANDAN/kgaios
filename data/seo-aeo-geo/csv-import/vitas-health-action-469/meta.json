@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Seer Interactive",
+  "grade": "",
+  "type": "SEO",
+  "client": "VITAS Health",
+  "title": "SEO + PPC Data + Test & Learn = +52% Organic CTR",
+  "url": "https://www.seerinteractive.com/work/case-studies/seo-ppc-data-test-learn-52-organic-ctr-vitas-healthcare",
+  "published_at": "2017-07-25",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-469",
+  "results_found": [
+    "Search impressions or clicks 26% decrease stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

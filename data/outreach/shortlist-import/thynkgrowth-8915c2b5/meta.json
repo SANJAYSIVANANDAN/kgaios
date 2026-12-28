@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Thynkgrowth",
+  "title": "How ThynkGrowth Books 30 Meetings a Quarter with a Smartlead-powered Outbound Engine",
+  "url": "https://www.smartlead.ai/case-study/thynkgrowth",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T11:01:09.221856+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_8915c2b576334b43",
+  "results_found": [
+    "50%",
+    "30 Meetings",
+    "90%",
+    "70%",
+    "45 to 50 positive replies",
+    "25 to 30 discovery calls",
+    "30 converted into discovery calls",
+    "30 meetings",
+    "30 booked meetings"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency"
+}

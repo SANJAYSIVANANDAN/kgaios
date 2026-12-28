@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "JoyJolt",
+  "title": "JoyJolt : $1M TikTok Shop GMV in 90 Days with 53x Paid Media ROI",
+  "url": "https://www.adquadrant.com/case-studies/joyjolt",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-176",
+  "results_found": [
+    "Sales or attributable revenue 97%",
+    "Sales or attributable revenue $110,000",
+    "Sales or attributable revenue $385,000",
+    "Paid media cost $7,200",
+    "Gross merchandise value $1 million"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

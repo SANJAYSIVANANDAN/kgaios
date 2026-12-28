@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Social Soup",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Raww Review Campaign",
+  "title": "Raww Review Campaign",
+  "url": "https://socialsoup.com/case-study/raww/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-09-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-227",
+  "results_found": [
+    "Engagement rate 3,235",
+    "Engagement rate 4,485",
+    "Engagement rate 12,669",
+    "Engagement rate 23,064",
+    "Reach 460%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

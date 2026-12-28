@@ -1,0 +1,15 @@
+{
+  "case_id": "c133",
+  "agency": "Thrive Agency",
+  "client": "Undisclosed portable restroom rental company",
+  "industry": "B2B/local services – equipment rental",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://thriveagency.com/case-study/portable-restroom-rentals/",
+  "objective_problem": "No Google Ads data or GA tracking; low-quality repeat calls; expand to new locations.",
+  "strategy_execution": "Account audit and tracking setup; call-only ads; call quality logged in a spreadsheet then CallRail call tracking; imported sales values for value-based bidding; researched and tested new locations.",
+  "tracking_attribution": "CallRail call tracking with sales values imported into Google Ads.",
+  "results": "Phone calls +203%; conversion rate +89%; CPA −71%; CTR +8%.",
+  "summary_and_lessons": "Call tracking with sales values let a call-driven lead-gen account use ROAS bidding. Lesson: for phone businesses, import call value, not just call counts."
+}

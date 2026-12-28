@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Social Soup",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Huggies Newborn Zinc Nappies",
+  "title": "Huggies Newborn Zinc Nappies",
+  "url": "https://socialsoup.com/case-study/huggies-zinc-nappies/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-09-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-065",
+  "results_found": [
+    "Video views 137,673",
+    "Engagement volume 268",
+    "Engagement volume 206",
+    "Engagement rate 1.48%",
+    "Engagement volume 141,173"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

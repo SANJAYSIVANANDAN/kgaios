@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "Content Traffic Growth",
+  "title": "SEO Content Case Study: How We More Than Doubled Traffic",
+  "url": "https://www.searchlogistics.com/case-studies/content-traffic-growth-case-study/",
+  "published_at": "2025-07-14",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-04",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-116",
+  "results_found": [
+    "Organic traffic 118.9% increase stated",
+    "Traffic 8,305"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

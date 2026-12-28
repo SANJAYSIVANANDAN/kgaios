@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed US expat tax firm",
+  "title": "Client testimonial posts",
+  "url": "https://tanweerali.substack.com/p/reddit-marketing-case-study-from",
+  "listed_source_url": "https://tanweerali.substack.com/p/reddit-marketing-case-study-from",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-102",
+  "results_found": [
+    "views on one post: 72k"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

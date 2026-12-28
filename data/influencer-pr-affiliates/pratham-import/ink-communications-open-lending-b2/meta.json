@@ -1,0 +1,22 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "INK Communications",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Open Lending",
+  "title": "Open Lending: Interactive Content Builds Credibility | INK Case Study",
+  "url": "https://ink-co.com/case-study/building-credibility-interactive-b2b-content",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-050",
+  "results_found": [
+    "27 conversions"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

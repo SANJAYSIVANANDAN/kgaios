@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Onymos",
+  "title": "SEO, AI search and Reddit programme",
+  "url": "https://www.scalerrs.co/case-studies/onymos",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/onymos",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-049",
+  "results_found": [
+    "organic clicks increase: 54%",
+    "organic impressions increase: 327%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

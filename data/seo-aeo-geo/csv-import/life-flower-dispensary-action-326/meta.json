@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Intero Digital",
+  "grade": "",
+  "type": "SEO",
+  "client": "Life Flower Dispensary",
+  "title": "How Intero Digital Helped Life Flower Dispensary Achieve a 1,200% Increase in Keyword Rankings",
+  "url": "https://www.interodigital.com/case-studies/life-flower-dispensary/",
+  "published_at": "2025-01-07",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-09-30",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-326",
+  "results_found": [
+    "Search rankings or keywords 1,200% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

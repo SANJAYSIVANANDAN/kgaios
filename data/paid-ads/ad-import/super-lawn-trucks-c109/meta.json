@@ -1,0 +1,22 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "LYFE Marketing",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Super Lawn Trucks",
+  "title": "Super Lawn Trucks (Google Ads)",
+  "url": "https://www.lyfemarketing.com/portfolio-posts/super-lawn-trucks-ppc-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c109",
+  "results_found": [
+    "74 conversions",
+    "7,942 clicks",
+    "$178.83"
+  ],
+  "note": "imported summary, not the full page"
+}

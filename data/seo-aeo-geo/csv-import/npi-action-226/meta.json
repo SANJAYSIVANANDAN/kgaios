@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "ClickSlice",
+  "grade": "",
+  "type": "SEO",
+  "client": "Npi",
+  "title": "SEO Strategy Driving #1 Rankings Across the UK",
+  "url": "https://www.clickslice.co.uk/case-studies/npi/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-12-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-226",
+  "results_found": [
+    "Organic traffic 60% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

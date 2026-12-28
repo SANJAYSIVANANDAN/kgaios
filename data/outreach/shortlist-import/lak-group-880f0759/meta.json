@@ -1,0 +1,25 @@
+{
+  "pipeline": "outreach",
+  "agency": "Cleverly",
+  "grade": "",
+  "type": "directory card",
+  "client": "LAK Group",
+  "title": "LAK Group - 14 deals closed in 6 months",
+  "url": "https://www.cleverly.co/case-studies#case=card_880f0759b08e7b44",
+  "listed_source_url": "https://www.cleverly.co/case-studies",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:26.400670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_880f0759b08e7b44",
+  "results_found": [
+    "14 deals",
+    "47 Average Replies",
+    "52%",
+    "48%",
+    "47%"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

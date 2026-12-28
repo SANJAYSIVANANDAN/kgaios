@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "6 Technical Fixes",
+  "title": "SEO Case Study: +73% Search Traffic With These 6 Fixes",
+  "url": "https://www.searchlogistics.com/case-studies/6-technical-seo-fixes/",
+  "published_at": "2021-06-10",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-112",
+  "results_found": [
+    "Traffic +73% increase stated",
+    "Organic traffic 73%",
+    "Traffic from 26,668 to 46,136",
+    "Traffic 14x",
+    "Search rankings or keywords 656"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

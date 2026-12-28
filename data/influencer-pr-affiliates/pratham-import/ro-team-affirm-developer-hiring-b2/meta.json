@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "RO Team",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Affirm (developer hiring)",
+  "title": "Employer branding: How did we help hire over 100 software developers?",
+  "url": "https://ro.team/en/case-study/employer-branding-hire-100-software-developers/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2021,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-052",
+  "results_found": [
+    "17 million",
+    "$1.6 billion"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

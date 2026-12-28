@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "M1 Finance",
+  "title": "To the Moon community takeover",
+  "url": "https://shortyawards.com/13th/tinuiti-and-m1-finance",
+  "listed_source_url": "https://shortyawards.com/13th/tinuiti-and-m1-finance",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-041",
+  "results_found": [
+    "impressions: 3.1M in five days",
+    "click-through rate: 0.32%",
+    "account creation volume: 97% stronger than in-feed"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium; figures conflict"
+}

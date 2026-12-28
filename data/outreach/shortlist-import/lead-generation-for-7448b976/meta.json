@@ -1,0 +1,33 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for digital marketing agency",
+  "url": "https://belkins.io/case-studies/lead-generation-for-digital-marketing-agency",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:12:12.797670+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_7448b9766dfa1066",
+  "results_found": [
+    "20 closed deals",
+    "100 appointments",
+    "20 turned into closed deals",
+    "115 appointments",
+    "20 deals",
+    "100%",
+    "17,000+ leads",
+    "7%",
+    "54%",
+    "200%",
+    "35%",
+    "10X",
+    "20X"
+  ],
+  "note": "imported full page text; unreviewed"
+}

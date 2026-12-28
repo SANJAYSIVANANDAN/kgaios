@@ -1,0 +1,19 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Alicat Scientific",
+  "title": "Alicat Scientific Case Study",
+  "url": "https://www.cience.com/case-studies/alicat-scientific/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:32:18.754728+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_2e5c3f7f25de80aa",
+  "results_found": [],
+  "note": "imported full page text; unreviewed; no result number"
+}

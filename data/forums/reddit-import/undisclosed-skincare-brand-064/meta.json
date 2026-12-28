@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed skincare brand",
+  "title": "Q4 organic comments plus paid on Reddit",
+  "url": "https://skipthenoisemedia.com/work/skincare-reddit-q4",
+  "listed_source_url": "https://skipthenoisemedia.com/work/skincare-reddit-q4",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-064",
+  "results_found": [
+    "return on ad spend: 2.1x",
+    "monthly spend: $5K to $20"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

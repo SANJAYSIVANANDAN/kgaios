@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed training-sector brand",
+  "title": "Early organic campaign (RECHO)",
+  "url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+  "listed_source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-099",
+  "results_found": [
+    "organic views in first 10 days: 2,068,504"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "NOVOS",
+  "grade": "",
+  "type": "SEO",
+  "client": "Yumove",
+  "title": "Driving 300%+ organic visibility growth for the UK's leading joint-care brand",
+  "url": "https://thisisnovos.com/case-study/yumove-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-218",
+  "results_found": [
+    "Organic revenue +31% increase stated",
+    "Organic traffic +32% increase stated",
+    "Search rankings or keywords +53% increase stated",
+    "Search rankings or keywords +157% increase stated",
+    "Search rankings or keywords +75% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for training & learning management system",
+  "url": "https://belkins.io/case-studies/lead-generation-for-training-learning-management-system",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:48:52.371752+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_2f4dc0295d8c2895",
+  "results_found": [
+    "70%",
+    "30%",
+    "400 qualified appointments"
+  ],
+  "note": "imported full page text; unreviewed; no result number"
+}

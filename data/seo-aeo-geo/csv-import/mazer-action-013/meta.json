@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Delante",
+  "grade": "",
+  "type": "SEO",
+  "client": "Mazer",
+  "title": "964% growth of traffic from organic search in a year",
+  "url": "https://delante.co/clients/mazer/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-10-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-013",
+  "results_found": [
+    "Traffic 1000",
+    "Traffic 10k"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

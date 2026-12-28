@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "first_person_or_marketing_blog",
+  "client": "Automagical Nudge",
+  "title": "$1,075 Reddit Ads test (negative result)",
+  "url": "https://blog.automagicalapps.com/reddit-ads-for-saas-1000-spent-zero-growth-heres-why/",
+  "listed_source_url": "https://blog.automagicalapps.com/reddit-ads-for-saas-1000-spent-zero-growth-heres-why/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-117",
+  "results_found": [
+    "spend: $1,075",
+    "clicks: 1,230"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

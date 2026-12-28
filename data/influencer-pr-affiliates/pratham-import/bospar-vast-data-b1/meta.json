@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Bospar",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Vast Data",
+  "title": "Data Infrastructure Company Uses Strategic B2B Tech PR to Reposition from Storage Company to AI Infrastructure Leader",
+  "url": "https://www.bospar.com/case-study/data-infrastructure-company-uses-strategic-b2b-tech-pr-to-reposition-from-storage-company-to-ai-infrastructure-leader/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2022,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-011",
+  "results_found": [
+    "142 pieces",
+    "500 million",
+    "78 articles"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

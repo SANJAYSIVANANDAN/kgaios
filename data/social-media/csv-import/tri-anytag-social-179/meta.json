@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "AnyMind Group",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Tri Anytag",
+  "title": "Tri taps on AnyTag to run Generasi Happy campaign in Indonesia",
+  "url": "https://anymindgroup.com/case-study/tri-anytag-case-study/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2023-07-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-179",
+  "results_found": [
+    "Reach 163,144",
+    "Reach 174,130",
+    "Reach 173,495"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

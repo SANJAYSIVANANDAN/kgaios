@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Novo Nordisk",
+  "title": "It's Bigger Than Me obesity AMA",
+  "url": "https://shortyawards.com/15th/its-bigger-than-me-a-reddit-ask-me-anything-campaign",
+  "listed_source_url": "https://shortyawards.com/15th/its-bigger-than-me-a-reddit-ask-me-anything-campaign",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-148",
+  "results_found": [
+    "AMA upvotes: 5K",
+    "CTR above pharma benchmark: 363%",
+    "engagements: 500K",
+    "engagement rate: 3%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

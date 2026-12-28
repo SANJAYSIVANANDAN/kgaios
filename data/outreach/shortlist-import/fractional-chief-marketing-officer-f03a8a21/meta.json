@@ -1,0 +1,30 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Fractional Chief Marketing Officer",
+  "title": "Fractional Chief Marketing Officer",
+  "url": "https://levelupleads.io/blog/case-studies/marketing-self-employed-contractor/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:26.520721+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_f03a8a213f225348",
+  "results_found": [
+    "35 leads",
+    "$0",
+    "$1M",
+    "600%",
+    "100%",
+    "5.8 additional meetings",
+    "$10M+",
+    "$30M",
+    "150%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

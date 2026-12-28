@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Rankings.io",
+  "grade": "",
+  "type": "SEO",
+  "client": "San Diego Trial",
+  "title": "San Diego Trial Firm Increased Organic Traffic by 289% Year-Over-Year",
+  "url": "https://rankings.io/results/case-studies/san-diego-trial-attorney-seo-results/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-03-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-064",
+  "results_found": [
+    "Estimated traffic value $112K",
+    "Organic traffic 289%",
+    "Search rankings or keywords 175",
+    "Estimated traffic value from $29,292 to $112,000+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

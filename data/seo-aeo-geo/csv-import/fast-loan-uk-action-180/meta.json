@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Fast Loan Uk",
+  "title": "Organic Traffic Up 408% in Three Months After an E-E-A-T Rebuild",
+  "url": "https://absolute.digital/case-studies/fast-loan-uk-seo/",
+  "published_at": "2026-10-28",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-180",
+  "results_found": [
+    "Organic traffic 408% increase stated",
+    "Traffic 81,654",
+    "Traffic 171"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

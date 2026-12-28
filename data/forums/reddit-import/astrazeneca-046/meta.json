@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "AstraZeneca",
+  "title": "LYNPARZA healthcare provider Reddit takeovers",
+  "url": "https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation",
+  "listed_source_url": "https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-046",
+  "results_found": [
+    "ovarian takeover impressions: 1.58M",
+    "ovarian CTR: 0.25%",
+    "breast takeover impressions: 1.77M",
+    "breast CTR: 0.24%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

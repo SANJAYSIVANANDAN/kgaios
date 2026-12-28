@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "10Fold",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Solutionary",
+  "title": "Solutionary - 10Fold",
+  "url": "https://10fold.com/case-studies/solutionary/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-045",
+  "results_found": [
+    "500 articles",
+    "1,000 sales",
+    "200 more articles"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

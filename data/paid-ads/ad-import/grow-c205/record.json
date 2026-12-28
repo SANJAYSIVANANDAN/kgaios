@@ -1,0 +1,15 @@
+{
+  "case_id": "c205",
+  "agency": "HawkSEM",
+  "client": "Grow",
+  "industry": "B2B SaaS – business intelligence",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://hawksem.com/case-studies/grow/",
+  "objective_problem": "Lead volume vs quality trade-off: cheap leads were poor, good leads were expensive.",
+  "strategy_execution": "Removed short low-intent keywords; regrouped campaigns/ad groups for relevance; built problem-specific landing pages using top keywords and Google landing page best practices to lift Quality Score.",
+  "tracking_attribution": "Qualified conversions tracked separately.",
+  "results": "Global conversions +75%; cost per qualified conversion −33%; qualified conversion rate +108%.",
+  "summary_and_lessons": "Cutting short-tail terms and matching landing pages to keywords broke the quality/volume trade-off. Lesson: short generic keywords often drive volume but poor B2B quality."
+}

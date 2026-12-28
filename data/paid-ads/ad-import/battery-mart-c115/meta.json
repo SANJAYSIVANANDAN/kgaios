@@ -1,0 +1,21 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "JumpFly",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Battery Mart",
+  "title": "Battery Mart (Google Ads, Microsoft Ads)",
+  "url": "https://www.jumpfly.com/case-studies/battery-mart/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c115",
+  "results_found": [
+    "+255%",
+    "+191%"
+  ],
+  "note": "imported summary, not the full page"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "H&R Block",
+  "title": "H&R Block: 36 Finance Creators Explained Tax-Filing Support",
+  "url": "https://neoreach.com/case-studies/hr-block/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-245",
+  "results_found": [
+    "Engagement rate 17.5%",
+    "Return on ad spend 1",
+    "View count 1.5M",
+    "Leads or sign-ups 14K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

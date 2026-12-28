@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Viral Nation",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Resmed",
+  "title": "An intelligence study that set the production mandate .",
+  "url": "https://www.viralnation.com/case-study/resmed",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-23",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-216",
+  "results_found": [
+    "Engagement rate 2.76%",
+    "Engagement rate 2.47%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

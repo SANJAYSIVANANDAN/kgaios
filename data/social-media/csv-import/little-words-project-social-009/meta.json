@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "MuteSix",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Little Words Project",
+  "title": "Little Words Project - Mutesix",
+  "url": "https://mutesix.com/blog/case-study/littlewordsproject/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2022-08-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-009",
+  "results_found": [
+    "Sales or attributable revenue 202%",
+    "CPA or CPC 60%",
+    "Orders or conversions 30"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

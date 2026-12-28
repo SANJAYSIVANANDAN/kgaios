@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "first_person_or_marketing_blog",
+  "client": "Laysara: Summit Kingdom",
+  "title": "Single r/gaming trailer post",
+  "url": "https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/",
+  "listed_source_url": "https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-116",
+  "results_found": [
+    "views: 3.2 Million",
+    "upvotes: 73,000",
+    "wishlists: over 11,000 in less than 24 hours"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

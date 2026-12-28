@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Undisclosed advertiser (buzzabout r/SideProject Aug 12 2025)",
+  "title": "Video ads for app installs (negative result)",
+  "url": "https://buzzabout.ai/blog/reddit-marketing",
+  "listed_source_url": "https://buzzabout.ai/blog/reddit-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-143",
+  "results_found": [
+    "spend: $422",
+    "impressions: 663,411",
+    "clicks: 5,799",
+    "installs: 28"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

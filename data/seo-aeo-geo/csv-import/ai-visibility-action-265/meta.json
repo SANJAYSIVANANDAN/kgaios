@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Whippet Digital",
+  "grade": "",
+  "type": "AEO/GEO",
+  "client": "Ai Visibility",
+  "title": "Evidence-Led Content for AI Visibility",
+  "url": "https://whippetdigital.com/case-study/ai-visibility-case-study",
+  "published_at": "2026-03-25",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-265",
+  "results_found": [
+    "Revenue or sales 3",
+    "Traffic 117% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "card_b52439640a499c2c",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Alo Media Group",
+    "industry_as_published": "Financial Services",
+    "headline_and_context_as_published": [
+      "33 meetings booked in 6 months",
+      "31% Reply Rate",
+      "Alex T.",
+      "CEO",
+      "Alex T.",
+      "CEO",
+      "Cold Email"
+    ],
+    "strategy_as_published": "To showcase Alo Media Group's expertise in SaaS customer acquisition, we focused on companies at a critical moment: right after securing funding. Our enterprise Azure setup, with dual authenticated domains and 100 Outlook accounts, ensured reliable delivery to B2B inboxes. Six-source verification helped us reach key decision-makers, while our messaging highlighted proven CAC reduction metrics from similar SaaS clients. This perfectly-timed approach hit the mark, generating 35+ qualified leads in 90 days and converting into 33 meetings over six months, all while maintaining a 31% reply rate.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

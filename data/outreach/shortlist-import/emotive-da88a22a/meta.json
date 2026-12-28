@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Emotive",
+  "title": "How CIENCE Helped Emotive Aggressively Scale Outbound",
+  "url": "https://www.cience.com/case-studies/emotive/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:33:50.580721+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_da88a22a268cf13f",
+  "results_found": [
+    "5X",
+    "$50 million",
+    "2,300 qualified appointments",
+    "$50M"
+  ],
+  "note": "imported full page text; unreviewed"
+}

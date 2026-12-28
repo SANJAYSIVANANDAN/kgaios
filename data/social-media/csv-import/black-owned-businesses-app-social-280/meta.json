@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Black-owned businesses app",
+  "title": "Black-owned businesses app",
+  "url": "https://www.theshelf.com/case-study/yelp-black-owned-businesses/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-05-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-280",
+  "results_found": [
+    "Site or social clicks 402"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

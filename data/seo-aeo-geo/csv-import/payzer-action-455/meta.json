@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "SEO",
+  "client": "Payzer",
+  "title": "Achieving a 21% Increase in SQLs & a 46% Increase in CVR for Payzer",
+  "url": "https://nogood.io/case-study/payzer/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-455",
+  "results_found": [
+    "Leads or conversions 46% increase stated",
+    "Revenue or sales 21% increase stated",
+    "Organic traffic 4% increase stated",
+    "Revenue or sales 69% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

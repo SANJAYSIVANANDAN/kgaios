@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "Campfire",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Munchkin",
+  "title": "Munchkin: Growing D2C sales without spending a penny more.",
+  "url": "https://www.campfire.co.uk/case-studies/munchkin-d2c-performance-strategy",
+  "published_at": "2026-10-19",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-420",
+  "results_found": [
+    "Sales or attributable revenue 185% increase stated",
+    "Return on ad spend 153% increase stated",
+    "Return on ad spend 52% increase stated",
+    "View count 7.5M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

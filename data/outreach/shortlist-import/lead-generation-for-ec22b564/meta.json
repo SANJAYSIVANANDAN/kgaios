@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for laboratory software developer",
+  "url": "https://belkins.io/case-studies/lead-generation-for-laboratory-software-developer",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:49:02.483199+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_ec22b5647f5a8028",
+  "results_found": [
+    "100%",
+    "$150,000",
+    "35 meetings",
+    "30 booked appointments"
+  ],
+  "note": "imported full page text; unreviewed"
+}

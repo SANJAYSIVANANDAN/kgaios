@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "GrowthX",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Exec",
+  "title": "How Exec increased LLM referrals 46x by moving early on GEO.",
+  "url": "https://growthx.ai/customers/exec",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-001",
+  "results_found": [
+    "LLM referral sessions from 16 to 741",
+    "LLM referral growth 4,531% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

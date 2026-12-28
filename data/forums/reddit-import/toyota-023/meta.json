@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Toyota",
+  "title": "Toyota Sienna x Reddit (2021 model)",
+  "url": "https://www.thekonvoy.com/reddit-x-toyota/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/toyota",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-023",
+  "results_found": [
+    "click_rate: 7 percent higher"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

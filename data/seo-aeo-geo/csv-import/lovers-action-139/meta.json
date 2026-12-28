@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Lovers",
+  "title": "Organic Traffic Up 469% in Eight Months",
+  "url": "https://absolute.digital/case-studies/lovers-seo/",
+  "published_at": "2026-09-17",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-139",
+  "results_found": [
+    "Organic traffic 469% increase stated",
+    "Search rankings or keywords from 3,100 to 11,600,",
+    "Backlinks or placements 3,700",
+    "Traffic 199,000",
+    "Traffic 35,006"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

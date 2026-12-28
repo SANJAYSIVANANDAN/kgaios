@@ -1,0 +1,30 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for mobile network optimization solutions",
+  "url": "https://belkins.io/case-studies/lead-generation-for-mobile-network-optimization-solutions",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:12:15.481368+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_12bce4a87c6e7ffb",
+  "results_found": [
+    "97 appointments",
+    "56 appointments",
+    "137%",
+    "144%",
+    "10 appointments",
+    "200 leads",
+    "5%",
+    "60%",
+    "65%",
+    "14%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

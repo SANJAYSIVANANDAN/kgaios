@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Zoomadog",
+  "title": "Zoomadog",
+  "url": "https://thegoodmarketer.co.uk/case-study/zoomadog/",
+  "published_at": "2025-07-28",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-08-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-395",
+  "results_found": [
+    "Sales or attributable revenue 33% increase stated",
+    "Click-through rate 35%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

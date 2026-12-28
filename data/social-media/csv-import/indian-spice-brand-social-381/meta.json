@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Indian Spice Brand",
+  "title": "Indian Spice Brand",
+  "url": "https://thegoodmarketer.co.uk/case-study/spice-case/",
+  "published_at": "2021-06-05",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-01-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-381",
+  "results_found": [
+    "Return on ad spend from 2.58 to 3.96",
+    "Sales or attributable revenue 470% increase stated",
+    "Orders or conversions 326%",
+    "Conversion rate 5.24%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

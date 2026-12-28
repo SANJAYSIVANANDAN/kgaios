@@ -1,0 +1,21 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "WebFX",
+  "grade": "",
+  "type": "imported summary",
+  "client": "York Saw and Knife",
+  "title": "York Saw and Knife (Google Ads, Amazon Ads)",
+  "url": "https://www.webfx.com/portfolio/case-studies/york-saw-knife/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c151",
+  "results_found": [
+    "+100%",
+    "−20%"
+  ],
+  "note": "imported summary, not the full page"
+}

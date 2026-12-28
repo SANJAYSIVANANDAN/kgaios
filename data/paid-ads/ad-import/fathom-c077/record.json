@@ -1,0 +1,15 @@
+{
+  "case_id": "c077",
+  "agency": "Hey Digital",
+  "client": "Fathom",
+  "industry": "B2B SaaS – financial reporting & forecasting",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/fathom",
+  "objective_problem": "Reduce CPA and increase qualified trial signups from core regions.",
+  "strategy_execution": "Campaign consolidation (merged ad groups), more relevant ad copy, bidding strategy experiments, efficient resource allocation, landing page optimisation.",
+  "tracking_attribution": "Trial signups and CPA tracked.",
+  "results": "Trial signups +39.1%; CPA −9.7%; higher CTR.",
+  "summary_and_lessons": "Consolidating fragmented ad groups gave bidding more data and improved efficiency. Lesson: over-segmentation starves smart bidding."
+}

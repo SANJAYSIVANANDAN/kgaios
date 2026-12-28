@@ -1,0 +1,16 @@
+{
+  "case_id": "c100",
+  "agency": "Thrive Agency",
+  "client": "Undisclosed data automation & integration company",
+  "industry": "B2B SaaS – data integration",
+  "channels": [
+    "Google Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://thriveagency.com/case-study/data-automation-and-integration-company/",
+  "objective_problem": "Double monthly leads with no defined market segment.",
+  "strategy_execution": "Audience research and benchmarking; reorganised campaigns and broke out audience segments for testing; tested LinkedIn on-platform Lead Gen Forms vs website forms; identified funnel drop-off points.",
+  "tracking_attribution": "Comparison of on-platform vs website lead conversion paths.",
+  "results": "Google Ads clicks +161%; website conversions +54%; engagements +100%; new on-platform leads.",
+  "summary_and_lessons": "Testing LinkedIn Lead Gen Forms vs site forms revealed a shorter path to conversion. Lesson: on-platform lead forms can beat landing pages for cold B2B audiences."
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Thrive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Personal Injury And",
+  "title": "Personal Injury and Insurance Claim Law Firm | SEO and AI SEO Case Study",
+  "url": "https://thriveagency.com/case-study/personal-injury-and-insurance-claim-law-firm/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-196",
+  "results_found": [
+    "Traffic 509",
+    "Organic traffic 390",
+    "Organic leads or conversions 80",
+    "Leads or conversions 80",
+    "Search rankings or keywords 6"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

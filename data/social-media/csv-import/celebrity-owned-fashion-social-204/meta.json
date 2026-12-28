@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "Power Digital",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Celebrity Owned Fashion",
+  "title": "Feminine Fashion Brand Deploys Data-Driven Approach to Multi-Channel Growth",
+  "url": "https://powerdigitalmarketing.com/case-studies/celebrity-owned-fashion-brand/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-02-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-204",
+  "results_found": [
+    "Sales or attributable revenue 21%",
+    "Paid media cost 35%",
+    "Sales or attributable revenue $1.8M increase stated",
+    "Paid media cost $1M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

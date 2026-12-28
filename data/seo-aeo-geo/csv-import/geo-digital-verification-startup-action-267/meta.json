@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "First Page Sage",
+  "grade": "",
+  "type": "SEO",
+  "client": "GEO Digital Verification Startup",
+  "title": "GEO Case Study: Digital Verification Startup",
+  "url": "https://firstpagesage.com/fps-geo-case-study-digital-verification-2/",
+  "published_at": "2026-09-14",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-09-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-267",
+  "results_found": [
+    "Return on investment or ad spend 5.3x",
+    "Revenue or sales $2.4M",
+    "Revenue or sales $4.7M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

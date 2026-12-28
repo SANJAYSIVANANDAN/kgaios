@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "14X Search Traffic",
+  "title": "SEO Case Study: How To 14x Search Traffic In 8x months",
+  "url": "https://www.searchlogistics.com/case-studies/14x-search-traffic/",
+  "published_at": "2019-01-22",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-058",
+  "results_found": [
+    "Traffic 14x",
+    "Traffic 2,732"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

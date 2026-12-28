@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "GA Agency",
+  "grade": "",
+  "type": "SEO",
+  "client": "Casavo",
+  "title": "830% Increase in Organic Sessions",
+  "url": "https://ga.agency/en/case-studies/casavo/",
+  "published_at": "2026-05-18",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-057",
+  "results_found": [
+    "Organic traffic 830% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,26 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Powerleads",
+  "title": "Power Leads' Lead Generation Triumph: Smartlead Case Study",
+  "url": "https://www.smartlead.ai/case-study/case-study-powerleads",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:59:02.594340+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_98fec7bf77e89c5f",
+  "results_found": [
+    "50%",
+    "70%",
+    "11%",
+    "33%",
+    "10%",
+    "$20,000"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency"
+}

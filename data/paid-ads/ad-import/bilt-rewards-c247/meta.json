@@ -1,0 +1,24 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Hawke Media",
+  "grade": "",
+  "type": "imported summary",
+  "client": "BILT Rewards",
+  "title": "BILT Rewards (Meta Ads, TikTok Ads)",
+  "url": "https://hawkemedia.com/case-studies/bilt-strategy-paid-social/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c247",
+  "results_found": [
+    "−47%",
+    "−58%",
+    "+164%",
+    "−98%",
+    "+158%"
+  ],
+  "note": "imported summary, not the full page"
+}

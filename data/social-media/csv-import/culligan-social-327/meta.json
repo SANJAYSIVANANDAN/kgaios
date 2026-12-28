@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Culligan",
+  "title": "Building Culligan’s Social Media Presence Across TikTok & YouTube",
+  "url": "https://nogood.io/case-study/culligan/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-03-24",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-327",
+  "results_found": [
+    "View count 24K",
+    "View count 178K",
+    "View count 96K",
+    "View count 44M",
+    "Followers or subscribers 54,200"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

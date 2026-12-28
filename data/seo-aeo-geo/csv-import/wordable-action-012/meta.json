@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Omniscient Digital",
+  "grade": "",
+  "type": "SEO",
+  "client": "Wordable",
+  "title": "How Wordable Grew Organic Traffic 500% in 1 Year",
+  "url": "https://beomniscient.com/case-studies/wordable/",
+  "published_at": "2020-08-19",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2024-07-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-012",
+  "results_found": [
+    "Organic traffic 500%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

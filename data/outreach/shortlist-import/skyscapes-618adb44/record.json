@@ -1,0 +1,25 @@
+{
+  "id": "card_618adb44a1626c3e",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Skyscapes",
+    "industry_as_published": "Commercial Flooring",
+    "headline_and_context_as_published": [
+      "$1.2M Project in 1 Month",
+      "10 Meetings Per Month",
+      "David Rae",
+      "CEO",
+      "David Rae",
+      "CEO",
+      "Cold Email"
+    ],
+    "strategy_as_published": "For Skyscapes, we built a highly targeted cold email campaign aimed at commercial property owners, contractors, and facilities managers actively investing in outdoor flooring upgrades. By pairing clean, verified data with concise messaging that highlighted durability, aesthetics, and fast installation timelines, the campaign generated 10 booked meetings with qualified buyers in a short outbound cycle.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

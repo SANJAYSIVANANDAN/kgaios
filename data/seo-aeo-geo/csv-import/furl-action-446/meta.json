@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "ClickSlice",
+  "grade": "",
+  "type": "SEO",
+  "client": "Furl",
+  "title": "Premium SEO Strategy Driving #1 Rankings",
+  "url": "https://www.clickslice.co.uk/case-studies/furl/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-09-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-446",
+  "results_found": [
+    "Organic traffic 44% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

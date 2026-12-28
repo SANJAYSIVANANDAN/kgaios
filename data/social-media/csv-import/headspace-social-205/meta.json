@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "MuteSix",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Headspace",
+  "title": "Headspace",
+  "url": "https://mutesix.com/blog/case-study/headspace/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2022-08-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-205",
+  "results_found": [
+    "Return on ad spend 15x"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

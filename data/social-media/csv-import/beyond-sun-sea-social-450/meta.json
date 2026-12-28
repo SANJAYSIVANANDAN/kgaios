@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Beyond Sun Sea",
+  "title": "Beyond ‘Sun & Sea’: Reframing Türkiye",
+  "url": "https://www.pepperagency.com/case-studies/beyond-sun-sea-reframing-turkiye",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-450",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Seer Interactive",
+  "grade": "",
+  "type": "SEO",
+  "client": "International Brand",
+  "title": "Ecommerce SEO Strategy Yields 64% Increase in Organic Revenue",
+  "url": "https://www.seerinteractive.com/work/case-studies/ecommerce-seo-redesign",
+  "published_at": "2017-03-16",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-052",
+  "results_found": [
+    "Organic revenue 64% increase stated",
+    "Revenue or sales 64%",
+    "Organic traffic 75% decrease stated",
+    "Organic traffic 432% increase stated",
+    "Leads or conversions 150% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

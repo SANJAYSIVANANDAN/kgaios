@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "En Serio",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Coingarden",
+  "title": "Smart PR launch brings blockchain startup Coingarden new customers",
+  "url": "https://enserio.nl/en/cases/blockchain-pr-case-launch-coingarden/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "no",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-008",
+  "results_found": [
+    "50 new customers",
+    "2500 new unique visitors",
+    "0 to 2500 unique visitors"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Creators Drove 2",
+  "title": "Creators Drove 2.4M Views for Princess Cruises",
+  "url": "https://www.pepperagency.com/case-studies/creators-drove-2-4m-views-for-princess-cruises",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-08-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-329",
+  "results_found": [
+    "View count 2.4M",
+    "Engagement volume 5K+",
+    "Engagement volume 9.8K+",
+    "Engagement rate 14",
+    "Engagement volume 170"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "Clean Beauty Brand",
+  "title": "A clean beauty brand: +136% TikTok Shop GMV in one week, plus Gold Star Seller status",
+  "url": "https://www.adquadrant.com/case-studies/clean-beauty-brand-gold-star-seller",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-066",
+  "results_found": [
+    "Gross merchandise value 136% increase stated",
+    "Engagement volume 62% increase stated",
+    "Followers or subscribers 185% increase stated",
+    "Orders or conversions 100% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

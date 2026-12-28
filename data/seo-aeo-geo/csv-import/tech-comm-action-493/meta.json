@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Sure Oak",
+  "grade": "",
+  "type": "SEO",
+  "client": "Tech Comm",
+  "title": "1,000,000+ Increase in Impressions",
+  "url": "https://sureoak.com/case-studies/tech-comm-seo-case-study",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-493",
+  "results_found": [
+    "Traffic 1,000,000+ increase stated",
+    "Search rankings or keywords from 29 to 58",
+    "Search rankings or keywords from 84 to 144",
+    "Search rankings or keywords from 136 to 233",
+    "Search rankings or keywords from 299 to 513"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

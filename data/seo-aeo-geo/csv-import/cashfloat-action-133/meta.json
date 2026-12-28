@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Cashfloat",
+  "title": "Organic Traffic Up 277% in Six Months on Flat Authority",
+  "url": "https://absolute.digital/case-studies/cashfloat-seo/",
+  "published_at": "2026-07-28",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-08-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-133",
+  "results_found": [
+    "Organic traffic 277% increase stated",
+    "Traffic 145,678",
+    "Traffic 101,867"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

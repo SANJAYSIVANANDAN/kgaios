@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Reporting Ninja",
+  "title": "Reddit threads for reporting-tool buyers",
+  "url": "https://www.scalerrs.co/case-studies/reporting-ninja",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/reporting-ninja",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-057",
+  "results_found": [
+    "monthly organic traffic: 4.2K to 12K"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

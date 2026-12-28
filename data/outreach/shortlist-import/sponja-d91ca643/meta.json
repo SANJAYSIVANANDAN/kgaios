@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Sponja",
+  "title": "How Sponja Hit 10x the Average Cold Email Reply Rate with Smartlead",
+  "url": "https://www.smartlead.ai/case-study/sponja",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T11:01:04.745518+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_d91ca643b44bd11b",
+  "results_found": [
+    "50%",
+    "10x",
+    "10%",
+    "5%"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency; no result number"
+}

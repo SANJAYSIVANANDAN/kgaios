@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "Azuna",
+  "title": "Azuna: $73K in TikTok Shop GMV in November, a record month",
+  "url": "https://www.adquadrant.com/case-studies/azuna-tiktok-shop-november",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-358",
+  "results_found": [
+    "Return on ad spend 1.85",
+    "Paid media cost $6,635",
+    "Orders or conversions from 687 to 1,644",
+    "Return on ad spend 1.81"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

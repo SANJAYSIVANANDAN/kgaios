@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Smith Ai Content",
+  "title": "Siege Media drives $300K+ monthly traffic value increase for AI receptionist service",
+  "url": "https://www.siegemedia.com/work/smith-ai-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-04-24",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-467",
+  "results_found": [
+    "Estimated traffic value $300K+",
+    "Estimated traffic value $64.8K",
+    "Traffic 182",
+    "Leads or conversions 5"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

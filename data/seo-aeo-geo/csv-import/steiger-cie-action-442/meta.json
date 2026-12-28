@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Aira",
+  "grade": "",
+  "type": "SEO",
+  "client": "Steiger Cie",
+  "title": "How Aira helped an Alpine real estate agency drive sustained growth in enquiries and reduce CPA by 86%",
+  "url": "https://aira.net/case-studies/steiger-cie/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-03-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-442",
+  "results_found": [
+    "Leads or conversions 15% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (robots.txt returned HTTP 403)"
+}

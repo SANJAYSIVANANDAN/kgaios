@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Papa Murphys",
+  "title": "How Papa Murphy’s generated six-figure sales with influencer content that converts",
+  "url": "https://www.theshelf.com/case-study/papa-murphys/",
+  "published_at": "2024-05-14",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2024-05-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-099",
+  "results_found": [
+    "Sales or attributable revenue 4",
+    "Impressions 3.8M",
+    "Site or social clicks 71.9K",
+    "Orders or conversions 11.6K",
+    "Return on ad spend $29.71"
+  ],
+  "note": "imported; publisher-reported, not verified; same link also saved in influencer-pr-affiliates"
+}

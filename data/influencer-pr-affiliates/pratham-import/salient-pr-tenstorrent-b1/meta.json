@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Salient PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Tenstorrent",
+  "title": "Tenstorrent Case Study | Taking On NVIDIA | Salient PR",
+  "url": "https://www.salientpr.com/cases/tenstorrent",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2026,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-032",
+  "results_found": [
+    "69 pieces",
+    "$1.5 billion",
+    "29 pieces",
+    "$6.2 billion"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

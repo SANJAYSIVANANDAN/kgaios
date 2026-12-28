@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "ClickSlice",
+  "grade": "",
+  "type": "SEO",
+  "client": "Luxeire",
+  "title": "A Luxury Fashion Brand’s SEO Transformation",
+  "url": "https://www.clickslice.co.uk/case-studies/luxeire/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-12-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-277",
+  "results_found": [
+    "Organic traffic 427",
+    "Organic traffic 11,000",
+    "Traffic 11,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

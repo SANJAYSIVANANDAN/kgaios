@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Undisclosed indie developer (buzzabout r/gamedev Sep 24 2025)",
+  "title": "Wishlist campaign, €3,594",
+  "url": "https://buzzabout.ai/blog/reddit-marketing",
+  "listed_source_url": "https://buzzabout.ai/blog/reddit-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-139",
+  "results_found": [
+    "spend: €3,594",
+    "tracked wishlists: 7,140"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

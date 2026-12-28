@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Savers Value Village",
+  "title": "Savers value village: turning thrift into performance",
+  "url": "https://www.theshelf.com/case-study/savers-value-village/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-11-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-088",
+  "results_found": [
+    "Impressions 93 million",
+    "Video views 10 million+",
+    "Impressions 93M+",
+    "Engagement volume 7.8M+",
+    "Engagement rate 16.9%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

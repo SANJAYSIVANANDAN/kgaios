@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "HALO Hydration",
+  "title": "HALO Hydration",
+  "url": "https://thegoodmarketer.co.uk/case-study/halo-hydration/",
+  "published_at": "2024-09-05",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-004",
+  "results_found": [
+    "Engagement volume 420.25% increase stated",
+    "Followers or subscribers 27.50% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

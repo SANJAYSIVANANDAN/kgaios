@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Goat Agency",
+  "grade": "",
+  "type": "Organic social",
+  "client": "The Chief Tractor Officer",
+  "title": "The Chief Tractor Officer",
+  "url": "https://goatagency.com/work/john-deere-influencer-campaign/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-09-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-325",
+  "results_found": [
+    "Video views 1.6 million",
+    "Followers or subscribers 500,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

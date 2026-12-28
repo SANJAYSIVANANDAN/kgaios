@@ -1,0 +1,25 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for digital product development company",
+  "url": "https://belkins.io/case-studies/lead-generation-for-product-development-company",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:50:00.166739+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_fc862b13b0165ca8",
+  "results_found": [
+    "2 to 3 appointments",
+    "$25,000",
+    "200%",
+    "3 or 4 leads",
+    "2,000 of irrelevant leads"
+  ],
+  "note": "imported full page text; unreviewed"
+}

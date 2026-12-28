@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Scalerrs",
+  "title": "Own multi-platform visibility programme",
+  "url": "https://www.scalerrs.co/case-studies/scalerrs",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/scalerrs",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-052",
+  "results_found": [
+    "monthly organic clicks: 604 to 2,754"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

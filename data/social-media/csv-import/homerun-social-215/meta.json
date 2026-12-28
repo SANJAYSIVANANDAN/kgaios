@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "Creatify Media",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Homerun",
+  "title": "Creatify Media × Home Run",
+  "url": "https://creatifymedia.in/case-study/homerun/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-18",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-215",
+  "results_found": [
+    "View count 30.36M",
+    "Video views 30.36M+",
+    "Engagement volume 815.61K+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

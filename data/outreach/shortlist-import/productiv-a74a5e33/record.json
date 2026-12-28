@@ -1,0 +1,25 @@
+{
+  "id": "card_a74a5e33fb6831ae",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Productiv",
+    "industry_as_published": "Saas",
+    "headline_and_context_as_published": [
+      "37 deals closed in 12 months",
+      "49% Reply Rate",
+      "Ali Rafie",
+      "Sales Director",
+      "Ali Rafie",
+      "Sales Director",
+      "LinkedIn Lead Generation"
+    ],
+    "strategy_as_published": "Targeted mid-market and enterprise executives in Procurement using advanced boolean combinations and company size filters. Messaging simplified complex product into one-line value proposition, backed by enterprise logos. Initial connection highlighted specific procurement challenges, followed by ROI metrics. Third touch featured enterprise case studies. Procurement-specific messaging achieved 58% higher acceptance rates, while ROI-focused content increased engagement by 53%, closing 37 deals with 49% reply rate.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

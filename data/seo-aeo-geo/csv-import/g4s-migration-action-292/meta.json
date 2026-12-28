@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Builtvisible",
+  "grade": "",
+  "type": "SEO",
+  "client": "G4S Migration",
+  "title": "Complex migration seamlessly combines 102 country sites for security powerhouse",
+  "url": "https://builtvisible.com/case-studies/g4s-migration/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-292",
+  "results_found": [
+    "Organic traffic 105% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

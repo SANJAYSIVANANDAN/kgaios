@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Fitness First",
+  "title": "Automated campaigns and peak-season takeover",
+  "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "listed_source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-088",
+  "results_found": [
+    "return on ad spend: up to 10x",
+    "cost per acquisition: 55% more efficient"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

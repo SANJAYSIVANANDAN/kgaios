@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "NOVOS",
+  "grade": "",
+  "type": "SEO",
+  "client": "Mori",
+  "title": "How We Increased MORI’s December Revenue by 73% YoY",
+  "url": "https://thisisnovos.com/case-study/mori-seo/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-492",
+  "results_found": [
+    "Revenue or sales 73%",
+    "Traffic 215% increase stated",
+    "Traffic 28% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

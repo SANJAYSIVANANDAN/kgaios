@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Goat Agency",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Holiday Style",
+  "title": "Holiday Style",
+  "url": "https://goatagency.com/work/calvin-klein-influencer-campaign/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-02-06",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-020",
+  "results_found": [
+    "Return on ad spend 7.02",
+    "Engagement rate 4.71%",
+    "Impressions 4.3 million",
+    "Engagement volume 850,000",
+    "Site or social clicks 35,000"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,27 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Ryan Redmond",
+  "title": "Cold Outreach Systems Scaled Appointment Setting to 20-30 Leads/Week with Smartlead",
+  "url": "https://www.smartlead.ai/case-study/case-study-ryan-redmond",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:59:26.592209+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_6e4d4f529ade5f3b",
+  "results_found": [
+    "50%",
+    "30 Leads",
+    "15 meetings",
+    "3 leads",
+    "30 leads",
+    "30 meetings",
+    "15 years of sales"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency"
+}

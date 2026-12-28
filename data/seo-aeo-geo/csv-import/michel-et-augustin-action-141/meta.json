@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Michel Et Augustin",
+  "title": "Michel et Augustin",
+  "url": "https://coalitiontechnologies.com/portfolio/michel-et-augustin",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-06-30",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-141",
+  "results_found": [
+    "Leads or conversions 120%",
+    "Search rankings or keywords from 199 to 988",
+    "Organic revenue 68.6% increase stated",
+    "Organic traffic 33.9% increase stated",
+    "Traffic 19.6% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

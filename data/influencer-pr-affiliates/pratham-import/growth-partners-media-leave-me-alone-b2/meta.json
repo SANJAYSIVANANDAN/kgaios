@@ -1,0 +1,31 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Growth Partners Media",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Leave Me Alone",
+  "title": "How Leave Me Alone Went from a Side Project to $10K MRR",
+  "url": "https://growthpartners.online/stories/how-leave-me-alone-went-from-a-side-project-to-10k-mrr",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2025,
+  "b2b": "no",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-012",
+  "results_found": [
+    "$10K",
+    "10,000+ users",
+    "34%",
+    "100%",
+    "$13K",
+    "$33",
+    "$30K",
+    "$0",
+    "$360K",
+    "$2K"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

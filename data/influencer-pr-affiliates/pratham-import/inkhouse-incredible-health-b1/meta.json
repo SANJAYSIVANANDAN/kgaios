@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Inkhouse",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Incredible Health",
+  "title": "Incredible Health Case Study | Inkhouse",
+  "url": "https://inkhouse.com/case-study/incredible-health/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2023,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-028",
+  "results_found": [
+    "$1.65B",
+    "75%",
+    "36 pieces",
+    "235M",
+    "24%"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified; short text"
+}

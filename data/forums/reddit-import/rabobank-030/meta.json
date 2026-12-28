@@ -1,0 +1,24 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Rabobank",
+  "title": "Rabobank: 'Onze Bank'",
+  "url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-030",
+  "results_found": [
+    "ad awareness: 4 x",
+    "message association increase ('Onze Bank'): 4.7 percent (as written)",
+    "ad awareness increase from Takeover: 11 percent (as written)",
+    "unique redditors reached in the Netherlands: 1200000 users"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

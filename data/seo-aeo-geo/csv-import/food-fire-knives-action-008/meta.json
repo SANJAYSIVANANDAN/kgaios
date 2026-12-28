@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Food Fire Knives",
+  "title": "Food Fire Knives",
+  "url": "https://coalitiontechnologies.com/portfolio/food-fire-knives",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-04-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-008",
+  "results_found": [
+    "Organic revenue 105.5%",
+    "Traffic 266.7%",
+    "Traffic 444%",
+    "Organic traffic 15.2% increase stated",
+    "Organic leads or conversions 47.5% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "c080",
+  "agency": "Hawke Media",
+  "client": "Waxxpot",
+  "industry": "Beauty services – waxing salon franchise",
+  "channels": [
+    "Google Ads",
+    "Meta Ads"
+  ],
+  "url": "https://hawkemedia.com/case-studies/waxxpot/",
+  "objective_problem": "Incomplete tracking, underperforming lead campaigns and high CAC.",
+  "strategy_execution": "Installed Meta pixel and shifted from lead campaigns to appointment-focused ads optimised for on-site bookings; overhauled search structure with demographic testing by city; rebuilt email/SMS lifecycle.",
+  "tracking_attribution": "Meta pixel tracking real revenue from bookings.",
+  "results": "Paid social CPA −14.8%; +86 appointments via paid social; 320 appointments via paid search; email revenue +74.7%.",
+  "summary_and_lessons": "Moving from lead forms to booking-optimised campaigns with proper pixel tracking improved acquisition. Lesson: optimise to the actual booking, not a lead form."
+}

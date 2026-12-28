@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Qualified Creators Drove",
+  "title": "Qualified Creators Drove Award-Winning FT CPA",
+  "url": "https://www.pepperagency.com/case-studies/qualified-creators-drove-award-winning-ft-cpa",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-09-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-190",
+  "results_found": [
+    "Orders or conversions 64",
+    "Conversion rate 6.8x",
+    "Conversion rate 15"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

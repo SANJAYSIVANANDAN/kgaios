@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Marq",
+  "title": "Reddit and AI search visibility programme",
+  "url": "https://www.scalerrs.co/case-studies/marq",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/marq",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-048",
+  "results_found": [
+    "year-over-year inbound pipeline growth: 20%",
+    "share of pipeline from inbound SEO and AI search: 50%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "c137",
+  "agency": "Hawke Media",
+  "client": "Überlube",
+  "industry": "Consumer health – personal care",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://hawkemedia.com/case-studies/uberlube/",
+  "objective_problem": "No structured performance marketing; campaigns mixed new and existing customers, hiding true acquisition.",
+  "strategy_execution": "Restructured search to new-customer acquisition only; bidding for new customers; uploaded first-party customer data as exclusion audiences; US-only controlled test; GA-informed audience interests; Google AI solutions.",
+  "tracking_attribution": "First-party customer list exclusions; GA audience insights.",
+  "results": "New customer purchases +45%; exceeded ROAS target by 400%.",
+  "summary_and_lessons": "Excluding existing customers via first-party lists made acquisition measurable. Lesson: separate new vs returning customer economics in paid search."
+}

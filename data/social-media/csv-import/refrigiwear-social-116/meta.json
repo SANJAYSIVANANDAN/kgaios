@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "RefrigiWear",
+  "title": "RefrigiWear: cold weather, hot clicks",
+  "url": "https://www.theshelf.com/case-study/refrigiwear/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-116",
+  "results_found": [
+    "Video views 370K",
+    "Site or social clicks 500+",
+    "Reach 164%",
+    "View count 9.76%",
+    "Site or social clicks 500"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

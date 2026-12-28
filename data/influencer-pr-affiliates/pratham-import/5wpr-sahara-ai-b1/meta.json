@@ -1,0 +1,28 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "5WPR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Sahara AI",
+  "title": "Sahara AI Blockchain PR Case Study: 69 Placements | 5WPR",
+  "url": "https://www.5wpr.com/practice/sahara-labs.cfm",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2024,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-018",
+  "results_found": [
+    "69 Placements",
+    "$43M",
+    "69 placements",
+    "$43 million",
+    "$6 million",
+    "$37 million",
+    "2.85 million"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

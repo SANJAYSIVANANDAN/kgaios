@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Walmart",
+  "title": "Walmart: Star Wars Fans Brought #ShowUsYourForce to Life",
+  "url": "https://neoreach.com/case-studies/walmart/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-394",
+  "results_found": [
+    "Impressions 27M",
+    "Engagement volume 343K+",
+    "Engagement volume 343K",
+    "Engagement rate 6%",
+    "Orders or conversions 2x increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

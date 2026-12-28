@@ -1,0 +1,26 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for enterprise connectivity & ICT solutions",
+  "url": "https://belkins.io/case-studies/lead-generation-for-enterprise-connectivity-solutions",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:48:14.534242+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_9db3d75b28347e06",
+  "results_found": [
+    "24 enterprise appointments",
+    "24 appointments",
+    "100%",
+    "3,928 leads",
+    "31.71%",
+    "4.27%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

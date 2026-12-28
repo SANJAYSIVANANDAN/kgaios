@@ -1,0 +1,31 @@
+{
+  "pipeline": "outreach",
+  "agency": "ConnectLead",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Fintech 1 4M",
+  "title": "in qualified B2B pipeline.",
+  "url": "https://www.connectleadagency.com/case-studies/fintech-1-4m-pipeline-90-days/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:53:33.418277+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_00d8da81b748c1d8",
+  "results_found": [
+    "$1.4M",
+    "68%",
+    "$20M",
+    "$50M",
+    "$500M",
+    "$150M",
+    "22 Qualified Meetings",
+    "22 confirmed qualified meetings",
+    "3.2x",
+    "4.1x",
+    "10%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

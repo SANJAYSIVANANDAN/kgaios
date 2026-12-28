@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Rankings.io",
+  "grade": "",
+  "type": "SEO",
+  "client": "Virginia Personal Injury",
+  "title": "From Low-Quality Leads to Ideal Cases: SEO for a Virginia PI Firm",
+  "url": "https://rankings.io/results/case-studies/virginia-personal-injury-seo-results/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-03-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-250",
+  "results_found": [
+    "Organic traffic 2x"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

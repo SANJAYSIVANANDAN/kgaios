@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "First Page",
+  "grade": "",
+  "type": "SEO",
+  "client": "Iicase",
+  "title": "Transforming iiCase from algorithm penalties to market leader in Apple accessories.",
+  "url": "https://firstpage.com.au/case-studies/iicase/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-03-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-068",
+  "results_found": [
+    "Traffic 200",
+    "Return on investment or ad spend 3x",
+    "Organic traffic 355% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

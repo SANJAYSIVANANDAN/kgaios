@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Seer Interactive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Enterprise B2B",
+  "title": "Landing Page Refresh Boosts Annual Visits by 300,000",
+  "url": "https://www.seerinteractive.com/work/case-studies/saas-seo-content",
+  "published_at": "2017-01-10",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-04-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-053",
+  "results_found": [
+    "Traffic 300,000",
+    "Organic traffic 46% increase stated",
+    "Organic traffic 413 increase stated",
+    "Traffic 979K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

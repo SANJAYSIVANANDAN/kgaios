@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "Coolr",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "Samsung Europe",
+  "title": "Samsung: Unlock It Live",
+  "url": "https://wearecoolr.com/works/samsung-unlock-it-live/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-09-10",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-217",
+  "results_found": [
+    "Conversion rate 0.9%",
+    "Impressions 66M",
+    "Reach 42M",
+    "Sales or attributable revenue 21"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

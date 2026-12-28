@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Design Platform Content",
+  "title": "Siege Media helped increase organic traffic value for a design platform’s resource library by 2,065%",
+  "url": "https://www.siegemedia.com/work/design-platform-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-04-20",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-463",
+  "results_found": [
+    "Estimated traffic value $86K",
+    "Estimated traffic value $3K increase stated",
+    "Estimated traffic value $51.3K",
+    "Traffic 573K",
+    "Organic traffic 4,125% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

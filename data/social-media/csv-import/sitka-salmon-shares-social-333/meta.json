@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "MuteSix",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Sitka Salmon Shares",
+  "title": "Sitka Salmon Shares - Mutesix",
+  "url": "https://mutesix.com/blog/case-study/sitka-salmon-shares-2/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2023-03-22",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-333",
+  "results_found": [
+    "CPA or CPC $100"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

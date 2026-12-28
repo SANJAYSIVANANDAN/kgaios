@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for digital sales room",
+  "url": "https://belkins.io/case-studies/lead-generation-for-digital-sales-room",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:12:25.957050+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_4988d0144894a744",
+  "results_found": [
+    "126 appointments",
+    "100%",
+    "19,390 leads",
+    "4%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

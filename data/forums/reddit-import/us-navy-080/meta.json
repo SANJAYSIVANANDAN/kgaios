@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "trade_press_or_official_release",
+  "client": "US Navy",
+  "title": "Sub(Reddit) Hunter",
+  "url": "https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign",
+  "listed_source_url": "https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-080",
+  "results_found": [
+    "Cannes Lions: 1 Gold and 1 Silver"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

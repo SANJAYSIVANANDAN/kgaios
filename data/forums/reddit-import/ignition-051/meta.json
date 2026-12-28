@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Ignition",
+  "title": "Reddit within an SEO/AEO programme",
+  "url": "https://www.scalerrs.co/case-studies/ignition",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/ignition",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-051",
+  "results_found": [
+    "monthly non-brand clicks: 0 to about 1,500",
+    "share of leads from inbound: 33%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

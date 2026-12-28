@@ -1,0 +1,79 @@
+# Sahara AI Blockchain PR Case Study: 69 Placements | 5WPR
+
+Case study · Client work
+
+Sahara AI Blockchain PR Case Study: 69 Placements
+
+5W launched Sahara AI's $43M funding round with an embargoed media campaign and a 90-day sustained program, earning 69 placements.
+
+About Sahara AI
+
+The brief from Sahara AI Blockchain PR Case Study: 69 Placements
+
+Sahara AI is a decentralized blockchain platform for artificial intelligence, headquartered in Los Angeles and founded in April 2023 by Sean Ren and Tyler Zhou. Sean Ren is the CEO and an Associate Professor of Computer Science at the University of Southern California. Tyler Zhou, the COO, was previously an investment director at Binance Labs. Sahara AI is built by Sahara Labs, the parent company.
+
+Sahara AI is designed to solve the copyright, privacy, and compensation problems of centralized AI development. Contributors (data providers, model trainers, developers) receive attribution and compensation when their work is used in AI systems. The platform is trusted by 35+ enterprise clients and research institutions, including Microsoft, Amazon, MIT, Snap, and Motherson Group.
+
+Strategy
+
+How 5W ran the program
+
+Phase 1: Embargoed launch. 5W ran a tightly controlled embargo with priority business, technology, and crypto outlets. Briefings with reporters happened before the news broke so coverage was prepared, accurate, and substantive, not rushed. The angle: not “AI startup raises money,” but “Sahara AI is building the infrastructure for ethical, decentralized AI ownership.”
+
+Phase 2: Founder positioning. Sean Ren, a USC associate professor, holder of the Andrew and Erna Viterbi Early Career Chair, Forbes Asia 30 Under 30 honoree and MIT TR Innovator Under 35, was deployed as the technical voice on copyright in AI, privacy, and decentralized AI infrastructure. Academic credibility plus founder credibility. Not a typical crypto-AI founder profile.
+
+Phase 3: 90-day sustained program. Coverage didn’t stop with the funding announcement. 5W extended the campaign across 90 days with thought leadership, podcast bookings, and reactive commentary on the policy and ethics conversations Sahara was uniquely positioned to lead, including the Getty v. Stability AI and NYT v. OpenAI copyright cases shaping the AI training data debate.
+
+The Challenge: Launching a Decentralized AI Platform Into a Saturated News Cycle
+
+By August 2024, AI funding announcements had become daily noise. Most rounds got 24 hours of trade coverage and disappeared. Sahara Labs needed its $43 million total funding announcement, co-led by Pantera Capital, Binance Labs, and Polychain Capital, to do something different: establish Sahara AI as a category-defining platform for decentralized AI, not a one-news-cycle fundraise story.
+
+The brand was new. The category, decentralized AI, was technical and unfamiliar to mainstream business reporters. The competing storylines that week included generative AI launches from incumbents with billion-dollar marketing budgets.
+
+Sahara Labs engaged 5W’s AI practice to maximize the funding announcement and build a sustained thought leadership platform.
+
+Why Choose a Communications Firm Built for the AI Era, Not a Generalist Agency
+
+Why is decentralized AI hard to communicate? Decentralized AI sits at the intersection of two technical categories, blockchain and artificial intelligence, that most reporters cover separately. Generalist PR firms either oversimplify the technology or lose the business reporter entirely. A specialized AI communications firm understands the differences between AI infrastructure, AI applications, and AI governance, and matches each story to the right reporter and the right outlet.
+
+What did 5W do that a generalist agency wouldn’t? Three things. First, 5W ran an embargoed launch with proper prep time so reporters had real briefings, not press release rewrites. Second, 5W positioned Sean Ren as an academic-and-founder voice rather than a crypto-AI founder, which opened mainstream business outlets that normally screen out blockchain stories. Third, 5W extended the program 90 days past the funding announcement, capturing the policy and copyright conversations that Sahara is structurally suited to win.
+
+How does 5W’s AI practice approach early-stage AI companies? Funding announcements get one shot. 5W builds programs around the assumption that the announcement is the opening of the story, not the climax. An embargoed launch sets the foundation, founder positioning compounds credibility, and a 90-day extension converts a news event into a market position. The same model is used for Moloco, Sahara AI, and other 5W AI practice clients.
+
+Frequently Asked Questions
+
+Who is Sahara AI’s PR agency?
+
+5W is Sahara AI’s communications partner. The work is led out of 5W’s AI practice, which specializes in AI, machine learning, and decentralized AI company positioning.
+
+How much has Sahara AI raised?
+
+Sahara AI has raised $43 million in total funding. This includes a $6 million seed round in March 2024 led by Polychain Capital, and a $37 million strategic round in August 2024 co-led by Pantera Capital, Binance Labs, and Polychain Capital. Additional investors include Samsung NEXT, Sequoia Capital, Matrix Partners, dao5, and others.
+
+Who founded Sahara AI?
+
+Sahara AI was co-founded in April 2023 by Sean Ren (CEO) and Tyler Zhou (COO). Sean Ren is an Associate Professor of Computer Science at the University of Southern California and holds the Andrew and Erna Viterbi Early Career Chair. Tyler Zhou was previously an investment director at Binance Labs.
+
+What is Sahara AI’s enterprise traction?
+
+Sahara AI is trusted by 35+ enterprise clients and research institutions, including Microsoft, Amazon, MIT, Snap, and Motherson Group.
+
+What does 5W’s AI practice do?
+
+5W’s AI practice provides public relations, awards strategy, executive positioning, generative engine optimization (GEO), and digital marketing for AI and machine learning companies.
+
+Work with 5W’s AI Practice
+
+Results
+
+What the program delivered for Sahara AI Blockchain PR Case Study: 69 Placements
+
+69 placements. 2.85 million unique impressions. Coverage spanned business, technology, and crypto-native media. The funding announcement landed simultaneously across major outlets including Bloomberg, The Block, SiliconANGLE, CoinDesk, the Los Angeles Business Journal, and other tier-one publications.
+
+The 90-day extension converted a single news event into a sustained presence. Sahara AI moved from unknown launch to recognized voice in the decentralized AI conversation.
+
+For other AI and technology programs, see the Fetcherr and Moloco case studies.
+
+Coverage included
+
+More client work

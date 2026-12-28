@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Marriott",
+  "title": "Marriott",
+  "url": "https://neoreach.com/case-studies/fohr-marriott/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-244",
+  "results_found": [
+    "View count 8M",
+    "Engagement volume 14.8K",
+    "Reach 192.5K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

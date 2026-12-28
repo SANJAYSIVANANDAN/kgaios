@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Capacity",
+  "title": "How CIENCE Generates Leads and Researches For Capacity",
+  "url": "https://www.cience.com/case-studies/capacity/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:32:55.400365+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_637228ae918fc310",
+  "results_found": [
+    "30 qualified meetings",
+    "30 meetings"
+  ],
+  "note": "imported full page text; unreviewed"
+}

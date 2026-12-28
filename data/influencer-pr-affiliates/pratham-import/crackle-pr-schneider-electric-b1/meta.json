@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Crackle PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Schneider Electric",
+  "title": "Schneider Electric PR Case Study | 783% More Coverage — Crackle PR",
+  "url": "https://www.cracklepr.com/case-studies/schneider-electric",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-001",
+  "results_found": [
+    "783%",
+    "450%",
+    "200%",
+    "157%"
+  ],
+  "note": "imported; pr; no numbers; agency-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Postmymeds",
+  "title": "From 7 Top-Three Rankings to 2,031 for PostMyMeds",
+  "url": "https://absolute.digital/case-studies/postmymeds-seo/",
+  "published_at": "2026-10-28",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-28",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-307",
+  "results_found": [
+    "Traffic 62,704",
+    "Organic traffic from 1,425 to 62,704",
+    "Organic traffic 681% increase stated",
+    "Search rankings or keywords 17",
+    "Traffic 15"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (HTTP 403)"
+}

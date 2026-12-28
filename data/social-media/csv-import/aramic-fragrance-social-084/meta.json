@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Paid social",
+  "client": "ARAMIC Fragrance",
+  "title": "ARAMIC Fragrance",
+  "url": "https://thegoodmarketer.co.uk/case-study/aramic-fragrance/",
+  "published_at": "2025-04-17",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-11-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-084",
+  "results_found": [
+    "Return on ad spend 4.0+",
+    "Sales or attributable revenue £300K",
+    "Site or social clicks 36%",
+    "Orders or conversions 57% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

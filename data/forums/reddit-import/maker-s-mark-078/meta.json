@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Maker's Mark",
+  "title": "Kentucky Derby Takeover",
+  "url": "https://shortyawards.com/7th/talk-derby-to-me",
+  "listed_source_url": "https://shortyawards.com/7th/talk-derby-to-me",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-078",
+  "results_found": [
+    "Reddit total clicks: 84,000",
+    "sponsored headline CTR: 0.14%",
+    "thread comments: 1,000+"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

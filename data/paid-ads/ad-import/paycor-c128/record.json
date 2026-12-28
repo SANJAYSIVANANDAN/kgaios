@@ -1,0 +1,15 @@
+{
+  "case_id": "c128",
+  "agency": "Metric Theory (Media.Monks)",
+  "client": "Paycor",
+  "industry": "B2B SaaS – HR & payroll",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://metrictheory.com/clients/case-studies/paycor/",
+  "objective_problem": "Segment search for SMB vs enterprise when search lacks firmographic targeting; grow SMB leads around new pricing offer.",
+  "strategy_execution": "Customer Match audiences from CRM for known searchers with personalised messaging; semantic analysis of keyword groups using CRM history (company size and funnel stage) to predict behaviour of unknown searchers; keyword groups categorised by likely company size and funnel stage with tailored offers.",
+  "tracking_attribution": "CRM data integrated with reporting engine to analyse keyword groups by downstream outcomes.",
+  "results": "SMB search CTR +67%; leads +240%.",
+  "summary_and_lessons": "Using CRM history to infer company size from keywords made search segmentable like LinkedIn. Lesson: keyword-level CRM analysis can substitute for firmographic targeting on search."
+}

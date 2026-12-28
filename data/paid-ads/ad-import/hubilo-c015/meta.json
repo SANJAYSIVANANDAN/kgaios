@@ -1,0 +1,24 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "GrowthSpree",
+  "grade": "",
+  "type": "imported summary",
+  "client": "Hubilo",
+  "title": "Hubilo (Google Ads, Meta Ads, LinkedIn Ads)",
+  "url": "https://www.growthspreeofficial.com/case-studies/hubilo-case-study-visual",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c015",
+  "results_found": [
+    "$294K",
+    "−86%",
+    "−88%",
+    "0.59%",
+    "5.62%"
+  ],
+  "note": "imported summary, not the full page"
+}

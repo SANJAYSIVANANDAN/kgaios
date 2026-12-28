@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "The Bowling Ball Factory",
+  "title": "The Bowling Ball Factory",
+  "url": "https://coalitiontechnologies.com/portfolio/the-bowling-ball-factory",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-09-11",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-161",
+  "results_found": [
+    "Return on investment or ad spend 7.5x",
+    "Return on investment or ad spend 8.4x",
+    "Search rankings or keywords 1"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

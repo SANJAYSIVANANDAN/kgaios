@@ -1,0 +1,35 @@
+{
+  "id": "page_f30c9558ab0e346d",
+  "record_type": "individual_page_candidate",
+  "record": {
+    "url": "https://belkins.io/case-studies/lead-generation-for-b2b-catering-company",
+    "source": "Belkins",
+    "title": "Lead generation for a B2B catering company",
+    "topics": "case_study|leads",
+    "sitemap": "https://belkins.io/sitemap.xml",
+    "lastmod": "",
+    "fetched_utc": "2026-12-16T07:48:02.178197+00:00",
+    "chars": 4554,
+    "sha256": "c892f93e620f4a2c0b5267fd869609459029b4ab2e610238b86503a873317652",
+    "text_file": "texts\\f30c9558ab0e346d93591fea.txt",
+    "reuse_status": "not_reviewed",
+    "review_status": "human_review_required",
+    "text": "Results we achieved for Café Zupas\nIn 3 months, the campaign brought more than 60 catering orders through Café Zupas' website and 11 appointments with local businesses. The 60+ orders count only those the team could track; some prospects ordered without using the campaign link or code, so the real number is likely higher.\n60+ catering orders\nplaced through the client's website\n11 appointments\nin 3 months\n2,581 leads\nresearched\n6,907 emails delivered\n, with\n3,667 opened\n, a 53% open rate\nOpen rates by version:\n54% for emails without a promo code, 52% with one\nCatering is a fast decision for a business: a team lunch can be ordered the same week. That's why the campaign measured success in orders as well as appointments, and why the promo offer could turn a cold email into a purchase without a sales call.\nWhy Café Zupas looked for a new sales channel\nCafé Zupas wanted more catering orders and needed to stand out in a competitive local market. Two gaps stood in the way:\nNo experience with cold email.\nCafé Zupas had never considered cold email a way to sell B2B catering. Its sales team was trained to close deals, not to prospect for new clients.\nA target audience that needed sharpening.\nThe company had started defining its audience but needed to narrow it further, so campaigns could speak to each type of business more precisely.\nCafé Zupas' goals for the campaign\nCafé Zupas wanted to increase catering orders from businesses in Utah, focusing on areas with the most small and medium-sized businesses, and to raise awareness of its catering service in the local business community.\nHow we built catering outreach\nThe campaign ran on cold email for 3 months. Here is what our playbook looked like:\nThe ideal customer profile and buyer personas\nThe team started by analyzing Café Zupas' own customer database and looking for patterns: what its best customers had in common, how often they hosted events, what kinds of events, and whether they had specific dietary needs. From those patterns, it built buyer personas and wrote templates for each.\nWhy it matters:\nTo attract customers, a company has to know who they are and what they want. Trying to serve too many segments at once makes it hard to deliver the right message to any of them. For Café Zupas, focusing on small and medium-sized Utah businesses with regular catering needs gave every email a clear audience.\nA promotional offer in the outreach\nThe team combined proven cold email practices with a promotional offer: emails included a coupon and invited prospects to use it on a catering order from Café Zupas. To test the offer, some emails went out with a promo code and some without.\nWhy it matters:\nEmail works both for reaching new prospects and for staying in touch with existing customers. A discount or deal gives a new prospect a reason to try the service and can bring back a past customer. For Café Zupas, the coupon turned outreach into a direct path to a first order.\nDifficulties during the campaign\nOrders placed outside the campaign link\nMany prospects went straight to the Café Zupas website and ordered without using the promo link. That drove orders up, but made them hard to attribute. To find out who had ordered, the team ran an additional re-engagement campaign.\nTracking without a tracking tool\nWhen prospects didn't use the promo code, there was no way to track their orders. The team also couldn't simply ask whether they'd ordered, because outreach came from a Café Zupas employee's account and the question would have looked strange to prospects. A dedicated tracking tool would have solved this.\nDeliverability with links in every email\nPromotional emails with links are more likely to trigger spam filters and harm a domain's reputation. Belkins' deliverability team supported the SDRs throughout the campaign to keep emails landing in prospects' inboxes.\nImportant lessons for B2B outreach with a direct offer\nBuild personas from the client's own customers.\nPatterns in Café Zupas' database showed which businesses to target and what to say.\nSet up tracking before the first email.\nWithout a link or code on every order, a share of the campaign's real results went uncounted.\nProtect deliverability when emails carry links and offers.\nPromotional outreach needs extra care to stay out of spam.\nThis approach fits companies with a low-cost, fast-decision B2B offer, such as catering, where a discount can turn a cold email straight into a purchase. A company with a long sales cycle would need appointments and nurturing rather than a direct offer.",
+    "document_type": "individual_case_candidate",
+    "publisher_type": "outbound_agency",
+    "publisher_claims_independently_verified": false,
+    "reuse_rights": "not_reviewed",
+    "cleaning_notes": [],
+    "automated_evidence_excerpts": {
+      "email": "d the same week. That's why the campaign measured success in orders as well as appointments, and why the promo offer could turn a cold email into a purchase without a sales call. Why Café Zupas looked for a new sales channel Café Zupas wanted more catering orders and needed to stand out in a competitive local market. T",
+      "approach": "Results we achieved for Café Zupas In 3 months, the campaign brought more than 60 catering orders through Café Zupas' website and 11 appointments with local businesses. The 60+ orders count only those the team could track; some prospects or",
+      "outcome": "Results we achieved for Café Zupas In 3 months, the campaign brought more than 60 catering orders through Café Zupas' website and 11 appointments with local businesses. The 60+ orders cou",
+      "metric": "Results we achieved for Café Zupas In 3 months, the campaign brought more than 60 catering orders through Café Zupas' website and 11 appointments with local businesses. The 60+ orders count only those the team could track; some prospects ordered without using the campaign link or code, so the real number is likely higher. 6"
+    },
+    "candidate_channels": [
+      "email"
+    ],
+    "quality_flags": [],
+    "evidence_notice": "Automated excerpts are context only; verify that they describe this case and that metrics are outcomes. Publisher claims are not independently verified."
+  }
+}

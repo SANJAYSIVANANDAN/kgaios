@@ -1,0 +1,15 @@
+{
+  "case_id": "c030",
+  "agency": "JumpFly",
+  "client": "Window Design Group",
+  "industry": "Home improvement – windows & doors (local services)",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/window-design-group-2/",
+  "objective_problem": "Expand coverage area, lower CPL without losing lead volume, and fill schedules for three new sales reps after cycling through several PPC agencies.",
+  "strategy_execution": "Restructured Google Ads search campaigns with geo-targeting to the service area, mobile bid modifiers, day-of-week and hour-of-day bid adjustments; remarketing lists for visitors to key pages who didn't submit a form; continuous A/B testing of ads.",
+  "tracking_attribution": "Imported third-party call tracking data into Google Ads (previously never imported) so calls counted as conversions.",
+  "results": "Conversions +215%; conversion rate +56%; CPC −15% ($6.73 → $5.72).",
+  "summary_and_lessons": "For a phone-driven local business, importing call conversions and using mobile/dayparting bid adjustments plus remarketing cut CPL. Lesson: if leads come by phone, call tracking must feed the ad platform."
+}

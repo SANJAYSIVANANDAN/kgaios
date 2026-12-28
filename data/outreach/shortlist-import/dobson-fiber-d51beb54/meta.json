@@ -1,0 +1,22 @@
+{
+  "pipeline": "outreach",
+  "agency": "CIENCE",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Dobson Fiber",
+  "title": "How CIENCE Generated B2B Sales Leads for Dobson Fiber",
+  "url": "https://www.cience.com/case-studies/dobson-fiber/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:33:29.031590+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_d51beb549a8d4899",
+  "results_found": [
+    "38%",
+    "8%"
+  ],
+  "note": "imported full page text; unreviewed; no result number"
+}

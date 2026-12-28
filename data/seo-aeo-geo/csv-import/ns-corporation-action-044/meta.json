@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Ns Corporation",
+  "title": "Local SEO, PPC, Web Design & Development",
+  "url": "https://coalitiontechnologies.com/portfolio/ns-corporation",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-07-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-044",
+  "results_found": [
+    "Organic traffic 31% increase stated",
+    "Traffic 34.6%",
+    "Traffic 35.7%",
+    "Traffic 43.9%",
+    "Leads or conversions 43.1%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

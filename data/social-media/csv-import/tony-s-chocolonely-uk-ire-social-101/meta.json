@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "Nonsensical",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Tony’s Chocolonely UK&IRE",
+  "title": "Tony’s Chocolonely UK&IRE: Using search data to tap into brand lore across socials",
+  "url": "https://nonsensical.agency/our_work/tonys-chocolonely-ukire-using-search-data-to-tap-into-brand-lore-across-socials/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-09-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-101",
+  "results_found": [
+    "View count 15 million",
+    "Engagement volume 2 million",
+    "Followers or subscribers 210k",
+    "View count 6 million",
+    "Followers or subscribers 210K+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

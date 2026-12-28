@@ -1,0 +1,24 @@
+{
+  "pipeline": "social-media",
+  "agency": "On The Podium",
+  "grade": "",
+  "type": "Paid social",
+  "client": "How We Generated",
+  "title": "How We Generated £10,000 in Revenue from £199 of Ad Spend",
+  "url": "https://onthepodium.co.uk/blogs/our-work/how-we-generated-10-000-in-revenue-from-199-of-ad-spend",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-06-11",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-440",
+  "results_found": [
+    "Sales or attributable revenue £10,000",
+    "Paid media cost £199",
+    "Sales or attributable revenue £10,381.92",
+    "Return on ad spend 9",
+    "Engagement volume 0"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

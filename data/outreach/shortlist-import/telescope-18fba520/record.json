@@ -1,0 +1,25 @@
+{
+  "id": "card_18fba520dfe8a67c",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "TELESCOPE",
+    "industry_as_published": "Saas",
+    "headline_and_context_as_published": [
+      "10 meetings booked in 4 months",
+      "21% Reply Rate",
+      "Brian Katz",
+      "Marketing Executive",
+      "Brian Katz",
+      "Marketing Executive",
+      "Cold Email"
+    ],
+    "strategy_as_published": "For TELESCOPE's sweepstakes platform, we targeted enterprise CPG brands seeking audience engagement. Our enterprise Azure setup with 2 USA IPs and 100 Outlook accounts reached marketing leaders through six-source verification. Messaging highlighted interactive participation success stories. This approach maintained a 21% reply rate and booked 10 meetings in 4 months with major brands.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

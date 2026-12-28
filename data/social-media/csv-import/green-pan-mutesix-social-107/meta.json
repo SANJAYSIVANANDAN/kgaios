@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "MuteSix",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Green Pan - Mutesix",
+  "title": "Green Pan - Mutesix",
+  "url": "https://mutesix.com/blog/case-study/green-pan/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2023-03-24",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-107",
+  "results_found": [
+    "Sales or attributable revenue 81%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

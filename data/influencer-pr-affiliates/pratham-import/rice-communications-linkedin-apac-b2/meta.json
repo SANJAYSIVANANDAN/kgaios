@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Rice Communications",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "LinkedIn (APAC)",
+  "title": "Driving economic opportunities in APAC | RICE",
+  "url": "https://ricecomms.com/driving-opportunities-in-apac",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2018,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-023",
+  "results_found": [
+    "165 million",
+    "93M+",
+    "12M+",
+    "300+ whitepaper downloads",
+    "84 MQLs"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

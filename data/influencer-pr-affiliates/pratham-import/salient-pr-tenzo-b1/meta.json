@@ -1,0 +1,32 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Salient PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Tenzo",
+  "title": "Tenzo Case Study | A Seed Round Made TechCrunch | Salient PR",
+  "url": "https://www.salientpr.com/cases/tenzo",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2018,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-039",
+  "results_found": [
+    "£600K",
+    "£1.4M",
+    "1M+",
+    "1.4 billion",
+    "£600,000",
+    "£1.4 million",
+    "$20M",
+    "28%",
+    "10%",
+    "$1.8 million",
+    "£4M"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

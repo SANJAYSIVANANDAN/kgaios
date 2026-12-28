@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "The honest company",
+  "title": "The honest company",
+  "url": "https://www.theshelf.com/case-study/honest-kids/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-040",
+  "results_found": [
+    "Site or social clicks 578"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

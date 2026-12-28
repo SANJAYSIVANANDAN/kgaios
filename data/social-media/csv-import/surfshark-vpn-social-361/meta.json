@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "HypeFactory",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Surfshark VPN",
+  "title": "Surfshark VPN",
+  "url": "https://hypefactory.com/cases/surfshark-vpn",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-11-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-361",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Volume Public Relations",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "PlayerLync",
+  "title": "Technology Startup Launch Earns Volume Public Relations Platinum & Gold Awards",
+  "url": "https://volumepr.com/technology-startup-launch-earns-volume-public-relations-platinum-gold-awards/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2015,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-026",
+  "results_found": [
+    "330%",
+    "500 companies into the sales"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

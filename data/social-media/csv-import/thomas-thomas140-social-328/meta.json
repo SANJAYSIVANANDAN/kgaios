@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "1000heads",
+  "grade": "",
+  "type": "Community and care",
+  "client": "Thomas' #Thomas140",
+  "title": "Thomas' #Thomas140",
+  "url": "https://1000heads.com/work/thomas140/",
+  "published_at": "2020-12-16",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-01-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-328",
+  "results_found": [
+    "Impressions 500M",
+    "Impressions 49M",
+    "Engagement volume 180K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

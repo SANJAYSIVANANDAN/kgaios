@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "Auto Wrecker Junkyard",
+  "title": "Auto Wrecker Junkyard Salvage Yard",
+  "url": "https://www.searchbloom.com/case-studies/local-seo/auto-wrecker-junkyard-salvage-yard/",
+  "published_at": "2020-03-15",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-071",
+  "results_found": [
+    "Organic traffic 256% increase stated",
+    "Traffic 196"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

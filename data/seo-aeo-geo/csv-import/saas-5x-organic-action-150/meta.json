@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "Saas 5X Organic",
+  "title": "SAAS Case Study: 5x Organic Traffic Growth",
+  "url": "https://www.searchlogistics.com/case-studies/saas-5x-organic-traffic-growth/",
+  "published_at": "2024-11-04",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-150",
+  "results_found": [
+    "Organic traffic 5x",
+    "Traffic 391%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

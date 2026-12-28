@@ -1,0 +1,27 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Icedq",
+  "title": "iceDQ",
+  "url": "https://levelupleads.io/blog/case-studies/icedq/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:16.292652+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_00c8bd8d267f504f",
+  "results_found": [
+    "100%",
+    "10 meetings",
+    "11.1%",
+    "$10M+",
+    "$30M",
+    "150%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Paid social",
+  "client": "The Chocolate Gift Company",
+  "title": "The Chocolate Gift Company",
+  "url": "https://thegoodmarketer.co.uk/case-study/the-chocolate-gift-company/",
+  "published_at": "2025-04-02",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-07-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-214",
+  "results_found": [
+    "Reach 41.6%",
+    "Sales or attributable revenue 48% increase stated",
+    "Site or social clicks 19%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

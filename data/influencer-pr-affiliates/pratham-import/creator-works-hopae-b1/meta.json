@@ -1,0 +1,29 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Creator Works",
+  "grade": "",
+  "type": "influencer (agency)",
+  "client": "Hopae",
+  "title": "Hopae Case Study: Enterprise Reach at $46 CPM | CreatorWorks",
+  "url": "https://www.creator-works.com/our-work/hopae",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "influencer-006",
+  "results_found": [
+    "$46",
+    "875K+",
+    "105%",
+    "10 creators",
+    "350K+",
+    "525K+",
+    "25%",
+    "2 a week Inbound leads"
+  ],
+  "note": "imported; influencer; reach only; agency-reported, not verified"
+}

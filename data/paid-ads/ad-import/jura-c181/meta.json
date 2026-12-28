@@ -1,0 +1,24 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "JumpFly",
+  "grade": "",
+  "type": "imported summary",
+  "client": "JURA",
+  "title": "JURA (Google Ads)",
+  "url": "https://www.jumpfly.com/case-studies/jura-01/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c181",
+  "results_found": [
+    "$163",
+    "$41",
+    "−75%",
+    "0.15%",
+    "1.38%"
+  ],
+  "note": "imported summary, not the full page"
+}

@@ -1,0 +1,25 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed consumer automotive company (Karmic)",
+  "title": "Brand-owned subreddit build",
+  "url": "https://www.withkarmic.com/reddit-seo-ai-visibility",
+  "listed_source_url": "https://www.withkarmic.com/reddit-seo-ai-visibility",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-127",
+  "results_found": [
+    "organic views from three early threads: 242,000",
+    "content views: 2.3M",
+    "organic brand mention rate: over 2x",
+    "improvement in weekly AI search referrals: 167%",
+    "comments on a single thread: 284"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

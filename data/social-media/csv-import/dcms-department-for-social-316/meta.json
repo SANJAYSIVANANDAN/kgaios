@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "Pepper Agency",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Dcms Department For",
+  "title": "DCMS (Department for Digital, Culture, Media & Sport)",
+  "url": "https://www.pepperagency.com/case-studies/dcms-department-for-digital-culture-media-sport",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-08-21",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-316",
+  "results_found": [
+    "Engagement rate 8.62%",
+    "Impressions 901K+",
+    "Engagement volume 77.7K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

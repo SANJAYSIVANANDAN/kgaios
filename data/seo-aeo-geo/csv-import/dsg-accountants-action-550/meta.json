@@ -1,0 +1,22 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Castle",
+  "grade": "",
+  "type": "SEO",
+  "client": "DSG Accountants",
+  "title": "DSG Accountants: Accountancy Marketing and 200+ AI Citations",
+  "url": "https://castle.co.uk/case-studies/dsg/",
+  "published_at": "2021-06-05",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-550",
+  "results_found": [
+    "AI citations 200+",
+    "Traffic 1,500",
+    "AI citations 200"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

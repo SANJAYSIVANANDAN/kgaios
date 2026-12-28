@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Delante",
+  "grade": "",
+  "type": "SEO",
+  "client": "Insgraf",
+  "title": "961% increase in quarterly income year over year",
+  "url": "https://delante.co/clients/insgraf/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-09-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-184",
+  "results_found": [
+    "Leads or conversions 48% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

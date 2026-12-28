@@ -1,0 +1,31 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Alex Bell",
+  "title": "1000+ Meetings Booked and 1M+ in Sales Pipeline by Avorius Partner Using Smartlead",
+  "url": "https://www.smartlead.ai/case-study/case-study-alex-bell",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:55:50.487103+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_fece8ac349af741b",
+  "results_found": [
+    "50%",
+    "1000+ Meetings",
+    "1M+",
+    "1,000+ booked meetings",
+    "$1M+",
+    "$100,000+",
+    "$20,000",
+    "30 meetings",
+    "$100K",
+    "$1 Million",
+    "$100,000"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency"
+}

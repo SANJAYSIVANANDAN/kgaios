@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "AnyMind Group",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "The Purest Co",
+  "title": "The Purest Co Increases Livestream GMV by 222% with AnyLive’s Hybrid Human-AI Approach",
+  "url": "https://anymindgroup.com/case-study/thepurestco-anylive26/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-11-23",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-154",
+  "results_found": [
+    "Gross merchandise value 222%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

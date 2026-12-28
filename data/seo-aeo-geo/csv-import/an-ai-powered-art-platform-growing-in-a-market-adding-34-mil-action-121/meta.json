@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "daydream",
+  "grade": "",
+  "type": "SEO",
+  "client": "An AI-powered art platform, growing in a market adding 34 million generated images a day.",
+  "title": "How OpenArt reached 1M monthly visits with daydream",
+  "url": "https://www.withdaydream.com/case-studies/openart",
+  "published_at": "2025-03-01",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-03-13",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-121",
+  "results_found": [
+    "Traffic 1M",
+    "Traffic 1M+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "paid-ads",
+  "agency": "Hey Digital",
+  "grade": "",
+  "type": "imported summary",
+  "client": "cord",
+  "title": "cord (Google Ads, Meta Ads)",
+  "url": "https://www.heydigital.co/case-studies/cord",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:42:33+00:00",
+  "imported_from": "ad_case_studies.json",
+  "source_id": "c020",
+  "results_found": [
+    "−28%",
+    "−8%",
+    "+43%",
+    "+69%"
+  ],
+  "note": "imported summary, not the full page"
+}

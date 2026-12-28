@@ -1,0 +1,23 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "Elevating Pitchlane's Response Rate",
+  "title": "Elevating Pitchlane's Response Rate: A Smartlead Case Study",
+  "url": "https://www.smartlead.ai/case-study/case-study-pitchlane",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:59:00.156372+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_24d04f510010ea85",
+  "results_found": [
+    "50%",
+    "9%",
+    "16%"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency; no result number"
+}

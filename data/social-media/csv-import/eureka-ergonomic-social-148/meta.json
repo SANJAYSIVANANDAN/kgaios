@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Eureka Ergonomic",
+  "title": "Eureka Ergonomic: YouTube Creators and Paid Social",
+  "url": "https://neoreach.com/case-studies/eureka-ergonomic/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-148",
+  "results_found": [
+    "Impressions 450,759",
+    "Engagement volume 4,563",
+    "View count 20M",
+    "Impressions 7.7M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

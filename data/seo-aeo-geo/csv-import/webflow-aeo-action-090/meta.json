@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Graphite",
+  "grade": "",
+  "type": "SEO + AEO/GEO",
+  "client": "Webflow Aeo",
+  "title": "Webflow 2x'd Sign‑Ups from LLMs",
+  "url": "https://graphite.io/case-studies/webflow-aeo",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-01-01",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-090",
+  "results_found": [
+    "Return on investment or ad spend 2.5x",
+    "Traffic 23% increase stated",
+    "Revenue or sales 936%",
+    "Organic traffic from 74K to 3.8M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

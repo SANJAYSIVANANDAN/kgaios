@@ -1,0 +1,26 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Salient PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Files.com",
+  "title": "Files.com Case Study | File Transfer Made News | Salient PR",
+  "url": "https://www.salientpr.com/cases/files-com",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2021,
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-036",
+  "results_found": [
+    "13 pieces",
+    "5.7M",
+    "$46.5M",
+    "6,500+ customers",
+    "2 million"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Fifth",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Local Travel",
+  "title": "Celebrating Cities Through the Eyes of a Local: Authentic Travel Experiences",
+  "url": "https://thefifthagency.com/case-study/local-travel/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-01-17",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-233",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

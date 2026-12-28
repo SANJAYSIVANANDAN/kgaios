@@ -1,0 +1,17 @@
+{
+  "case_id": "c110",
+  "agency": "Metric Theory (Media.Monks)",
+  "client": "Workday Adaptive Planning",
+  "industry": "B2B SaaS – financial planning",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://metrictheory.com/clients/case-studies/workday/",
+  "objective_problem": "Increase down-funnel, more qualified leads under higher quality standards.",
+  "strategy_execution": "Integrated Salesforce CRM data with Google Ads and reporting engine to tie lead quality to networks, campaigns and ads; AI-based bidding; lead-stage remarketing; HubSpot lists synced to LinkedIn for SQL lookalikes; lead-stage creative/offer testing on LinkedIn and Facebook with audiences split by funnel stage.",
+  "tracking_attribution": "Salesforce lead-stage data fed into Google Ads; HubSpot–LinkedIn audience integration.",
+  "results": "MQLs +107%; cost per MQL −49%; SQLs +92%.",
+  "summary_and_lessons": "Piping CRM lead stages into ad platforms enabled quality-based bidding and stage-specific remarketing. Lesson: CRM-to-ad-platform integration is the backbone of B2B paid quality."
+}

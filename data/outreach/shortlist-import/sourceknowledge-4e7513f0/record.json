@@ -1,0 +1,25 @@
+{
+  "id": "card_4e7513f060a710a3",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "SourceKnowledge",
+    "industry_as_published": "Marketing & Advertising",
+    "headline_and_context_as_published": [
+      "70 meetings booked in 8 months",
+      "31 Average Replies Per Month",
+      "Naema Boisson",
+      "Manager, Strategic Partnerships",
+      "Naema Boisson",
+      "Manager, Strategic Partnerships",
+      "Cold Email"
+    ],
+    "strategy_as_published": "For SourceKnowledge's ad network, we targeted retail companies ready to scale their advertising. Our enterprise Azure setup with 2 USA IPs and 100 Outlook accounts reached marketing leaders through six-source verification. Messaging focused on proven performance metrics and ROI. The campaign generated 31 monthly replies and booked 70 meetings in 8 months, filling their pipeline with qualified leads.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

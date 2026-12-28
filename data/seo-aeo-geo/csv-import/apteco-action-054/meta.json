@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Aira",
+  "grade": "",
+  "type": "SEO",
+  "client": "Apteco",
+  "title": "How Aira Helped Apteco Improve Search Visibility and Increase MQLs by 72% After a Website Migration",
+  "url": "https://aira.net/case-studies/apteco/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-03-14",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-054",
+  "results_found": [
+    "Leads or conversions 46% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (robots.txt returned HTTP 403)"
+}

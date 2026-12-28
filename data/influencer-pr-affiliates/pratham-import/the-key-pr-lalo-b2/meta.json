@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "The Key PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Lalo",
+  "title": "The Key PR Case Studies — Lalo",
+  "url": "https://www.thekeypr.com/case-studies/lalo",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "no",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-030",
+  "results_found": [
+    "400 percent increase in users",
+    "3x"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Korona POS",
+  "title": "Reddit threads within organic recovery",
+  "url": "https://www.scalerrs.co/case-studies/korona-pos",
+  "listed_source_url": "https://www.scalerrs.co/case-studies/korona-pos",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-054",
+  "results_found": [
+    "monthly organic traffic: under 35,000 to about 50K"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

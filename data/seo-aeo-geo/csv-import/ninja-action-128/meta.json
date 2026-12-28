@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Rise at Seven",
+  "grade": "",
+  "type": "SEO",
+  "client": "Ninja",
+  "title": "From pos 15 to 1 on Google for the first time in history in UK/DE markets",
+  "url": "https://riseatseven.com/work/ninja/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-07-30",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-128",
+  "results_found": [
+    "Revenue or sales £41K",
+    "Backlinks or placements 20"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

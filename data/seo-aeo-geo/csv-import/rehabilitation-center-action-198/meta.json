@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Thrive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Rehabilitation Center",
+  "title": "Rehabilitation Center Case Study: SEO & PPC Results",
+  "url": "https://thriveagency.com/case-study/rehabilitation-center/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-09-04",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-198",
+  "results_found": [
+    "Leads or conversions +504% increase stated",
+    "Organic traffic +10% increase stated",
+    "Organic leads or conversions +580% increase stated",
+    "Traffic 33,882",
+    "Traffic 4,309"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

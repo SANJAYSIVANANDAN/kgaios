@@ -1,0 +1,21 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_mention",
+  "client": "Audi",
+  "title": "e-tron celebrity video AMAs",
+  "url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+  "listed_source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-145",
+  "results_found": [
+    "comments on one session: 8,700"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

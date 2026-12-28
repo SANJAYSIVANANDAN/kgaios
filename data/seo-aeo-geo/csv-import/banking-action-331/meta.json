@@ -1,0 +1,20 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Seer Interactive",
+  "grade": "",
+  "type": "SEO",
+  "client": "Banking",
+  "title": "Our Agency understands banks, their customers – even their compliance teams",
+  "url": "https://www.seerinteractive.com/work/banking",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-03-04",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-331",
+  "results_found": [
+    "Organic leads or conversions 36% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,29 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Vodafone",
+  "title": "Vodafone",
+  "url": "https://levelupleads.io/blog/case-studies/vodafone/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:55:14.807850+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_4605cfd75d78eb69",
+  "results_found": [
+    "110%",
+    "200 million",
+    "30 meetings",
+    "30 Meetings",
+    "3.4%",
+    "$10M+",
+    "$30M",
+    "150%",
+    "100%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

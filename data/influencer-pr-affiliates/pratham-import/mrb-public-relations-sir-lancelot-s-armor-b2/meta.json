@@ -1,0 +1,25 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "MRB Public Relations",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Sir Lancelot's Armor",
+  "title": "MRB Public Relations - Sir Lancelot's In PR Week",
+  "url": "https://mrbpr.com/results-blog/19-press/35-sir-lancelots-armor-pr-week",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "no",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-013",
+  "results_found": [
+    "$20,000",
+    "105%",
+    "74%",
+    "12,457 visits"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

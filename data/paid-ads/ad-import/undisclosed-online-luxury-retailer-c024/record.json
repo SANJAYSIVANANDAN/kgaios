@@ -1,0 +1,15 @@
+{
+  "case_id": "c024",
+  "agency": "ROI Revolution",
+  "client": "Undisclosed online luxury retailer",
+  "industry": "E-commerce – luxury fashion",
+  "channels": [
+    "Meta Ads"
+  ],
+  "url": "https://roirevolution.com/learn/case-studies/online-luxury-retailer-meta-ads-case-study/",
+  "objective_problem": "Scale Meta profitably in Q4 to support 20–30% YoY revenue growth.",
+  "strategy_execution": "Q4 budget plan shifting more spend to Meta; refreshed first-party audiences; more UGC and influencer creative.",
+  "tracking_attribution": "Meta judged on GA4 revenue attribution (more conservative than Meta reporting).",
+  "results": "GA4 Meta revenue +44% MoM while scaling spend; ~7:1 revenue per ad dollar.",
+  "summary_and_lessons": "Using conservative GA4 attribution to justify scaling Meta, with fresh first-party audiences and UGC creative. Lesson: if a channel performs under strict attribution, it can be scaled with confidence."
+}

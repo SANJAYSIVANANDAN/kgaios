@@ -1,0 +1,32 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "influencer (agency)",
+  "client": "Papa Murphy's",
+  "title": "How Papa Murphy’s Generated $334K in Sales with Influencer Content | The Shelf",
+  "url": "https://www.theshelf.com/case-study/papa-murphys/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "no",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "influencer-039",
+  "results_found": [
+    "93M+",
+    "7.8M+",
+    "11.6K",
+    "879%",
+    "$0.96",
+    "$192K",
+    "$1.24",
+    "13.4%",
+    "23.84%",
+    "$300,000",
+    "$334K"
+  ],
+  "note": "imported; influencer; business result; agency-reported, not verified"
+}

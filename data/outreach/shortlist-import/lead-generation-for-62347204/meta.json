@@ -1,0 +1,26 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for digital transformation services",
+  "url": "https://belkins.io/case-studies/lead-generation-for-digital-transformation-services",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T07:49:07.494862+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_62347204604ed0fa",
+  "results_found": [
+    "$50,000",
+    "25 appointments",
+    "25 meetings",
+    "1 billion",
+    "50%",
+    "56%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

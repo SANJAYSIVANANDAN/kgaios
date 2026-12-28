@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Smartlead",
+  "grade": "",
+  "type": "vendor or other",
+  "client": "SmartLead's Impact",
+  "title": "SmartLead's Impact: Anevo Marketing's 30+ Meetings in 3 Weeks",
+  "url": "https://www.smartlead.ai/case-study/case-study-anevomarketing",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:55:57.428328+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_16bb1513370f3b01",
+  "results_found": [
+    "50%",
+    "30+ Meetings",
+    "30 meetings",
+    "20 to 40 meetings"
+  ],
+  "note": "imported full page text; unreviewed; publisher is not an outreach agency"
+}

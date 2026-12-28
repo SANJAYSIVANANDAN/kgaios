@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "award_entry",
+  "client": "Nautica",
+  "title": "Holiday gift guide Megathread",
+  "url": "https://shortyawards.com/14th/tinuiti-x-nautica",
+  "listed_source_url": "https://shortyawards.com/14th/tinuiti-x-nautica",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-042",
+  "results_found": [
+    "engagement rate: 108% higher than traffic campaign",
+    "cost per click: 48% more efficient",
+    "purchases: 63% more"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

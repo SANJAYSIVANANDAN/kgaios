@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Coalition Technologies",
+  "grade": "",
+  "type": "SEO",
+  "client": "Alternate Finishing Inc.",
+  "title": "Alternate Finishing Inc.",
+  "url": "https://coalitiontechnologies.com/portfolio/alternate-finishing-inc",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-10-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-038",
+  "results_found": [
+    "Organic traffic 29.3% increase stated",
+    "Traffic 92.4% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

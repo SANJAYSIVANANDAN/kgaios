@@ -1,0 +1,22 @@
+{
+  "pipeline": "social-media",
+  "agency": "NeoReach",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Life360",
+  "title": "Life360",
+  "url": "https://neoreach.com/case-studies/life360/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-247",
+  "results_found": [
+    "View count 641K",
+    "Reach 1.5M",
+    "Engagement volume 46.4K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

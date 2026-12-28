@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Searchbloom",
+  "grade": "",
+  "type": "SEO",
+  "client": "Glass Smokeware Company",
+  "title": "Shopify E-Commerce SEO for a Glass Smokeware Retailer",
+  "url": "https://www.searchbloom.com/case-studies/ecommerce-seo/glass-smokeware-company/",
+  "published_at": "2023-11-29",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-08-27",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-213",
+  "results_found": [
+    "Traffic 67.0% increase stated",
+    "Traffic 84.6% increase stated",
+    "Traffic 250,000 increase stated",
+    "Traffic 28.5%",
+    "Revenue or sales 39.8%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

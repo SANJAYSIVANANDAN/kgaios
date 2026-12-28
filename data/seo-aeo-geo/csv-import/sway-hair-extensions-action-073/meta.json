@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Absolute Digital Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Sway Hair Extensions",
+  "title": "From 487 to 18,049 monthly organic sessions for SWAY Hair Extensions",
+  "url": "https://absolute.digital/case-studies/sway-hair-extensions-seo/",
+  "published_at": "2026-08-07",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-08-12",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-073",
+  "results_found": [
+    "Organic revenue +102% increase stated",
+    "Traffic 487",
+    "Organic traffic 146% increase stated",
+    "Traffic 19,253",
+    "Traffic 146% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

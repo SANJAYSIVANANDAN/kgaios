@@ -1,0 +1,17 @@
+{
+  "case_id": "c052",
+  "agency": "Thrive Agency",
+  "client": "ComplianceHR",
+  "industry": "B2B SaaS – HR/legal compliance",
+  "channels": [
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://thriveagency.com/case-study/compliancehr/",
+  "objective_problem": "Launch Google Ads and paid social properly from scratch and scale performance.",
+  "strategy_execution": "Removed spam/bot-driven lead sources and underperforming PMax; tightened search targeting; when LinkedIn costs rose, shifted social budget to Meta which outperformed within three months; SEO in parallel.",
+  "tracking_attribution": "Conversion cost tracked by channel.",
+  "results": "PPC conversions +28%; link clicks +81%; cost per link click −87%; conversion cost as low as $38.92.",
+  "summary_and_lessons": "Filtering junk traffic and moving budget from LinkedIn to Meta when LinkedIn got expensive improved B2B lead efficiency. Lesson: don't assume LinkedIn is always best for B2B — test Meta."
+}

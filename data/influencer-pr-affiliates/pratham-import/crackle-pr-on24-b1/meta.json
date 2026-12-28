@@ -1,0 +1,22 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Crackle PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "ON24",
+  "title": "ON24 PR Case Study | Best Trade-Media Quarter in Company History — Crackle PR",
+  "url": "https://www.cracklepr.com/case-studies/on24",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-16",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-004",
+  "results_found": [
+    "150+ pieces"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

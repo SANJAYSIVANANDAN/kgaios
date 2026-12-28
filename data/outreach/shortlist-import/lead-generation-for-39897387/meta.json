@@ -1,0 +1,26 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Lead Generation For",
+  "title": "Lead generation for a bulk bag manufacturer",
+  "url": "https://belkins.io/case-studies/lead-generation-for-bulk-bag-manufacturer",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:12:33.294453+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_3989738739963ea4",
+  "results_found": [
+    "91 appointments",
+    "22 of those appointments",
+    "24%",
+    "41%",
+    "7.3%",
+    "3 appointments"
+  ],
+  "note": "imported full page text; unreviewed"
+}

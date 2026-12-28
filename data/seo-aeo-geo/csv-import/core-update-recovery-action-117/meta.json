@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Search Logistics",
+  "grade": "",
+  "type": "SEO",
+  "client": "Core Update Recovery",
+  "title": "SEO Case Study – A Core Update Recovery",
+  "url": "https://www.searchlogistics.com/case-studies/core-update-recovery/",
+  "published_at": "2021-02-24",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-11-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-117",
+  "results_found": [
+    "Organic traffic from 631,778 to 1,204,197",
+    "Leads or conversions from 4,377 to 6,163",
+    "Traffic +73% increase stated",
+    "Traffic 13,503",
+    "Traffic 14x"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

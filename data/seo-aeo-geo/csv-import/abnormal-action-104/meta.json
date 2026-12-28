@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "GrowthX",
+  "grade": "",
+  "type": "SEO",
+  "client": "Abnormal",
+  "title": "How Abnormal AI tripled organic traffic and demo requests with GrowthX .",
+  "url": "https://growthx.ai/customers/abnormal",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-104",
+  "results_found": [
+    "Traffic 200x increase stated",
+    "Traffic 12M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Aira",
+  "grade": "",
+  "type": "SEO",
+  "client": "Uncle",
+  "title": "How Uncle achieved a 60% increase in organic traffic and exceeded stretch goals for unbranded search clicks and conversions",
+  "url": "https://aira.net/case-studies/uncle/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2025-05-08",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-344",
+  "results_found": [
+    "Organic traffic 60% increase stated",
+    "Traffic 51.7k"
+  ],
+  "note": "imported; publisher-reported, not verified; no page text (robots.txt returned HTTP 403)"
+}

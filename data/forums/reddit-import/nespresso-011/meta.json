@@ -1,0 +1,19 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Nespresso",
+  "title": "Ongoing Reddit presence (not clearly an ad campaign)",
+  "url": "https://www.adexchanger.com/marketers/how-nespresso-courts-coffee-connoisseurs-particularly-gen-z/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/nespresso",
+  "published_at": "2023-10-17",
+  "published_from": "imported record",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-011",
+  "results_found": [],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

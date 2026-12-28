@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Spark PR",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Merge",
+  "title": "Merge | Case Study | Sparkpr",
+  "url": "https://sparkpr.com/case-studies/merge",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": 2023,
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-041",
+  "results_found": [
+    "14.8M",
+    "100M",
+    "50 quality inbound leads"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

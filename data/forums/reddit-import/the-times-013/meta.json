@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "The Times",
+  "title": "The Times Max campaigns test (2026)",
+  "url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/the-times-2",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-013",
+  "results_found": [
+    "conversion_rate: 2 x",
+    "ctr: 26 percent higher"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence medium"
+}

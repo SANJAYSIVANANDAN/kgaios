@@ -1,0 +1,25 @@
+{
+  "id": "card_927c88f92b5e5728",
+  "record_type": "directory_card_candidate",
+  "record": {
+    "customer_name_as_published": "Sun Sherpa",
+    "industry_as_published": "Energy",
+    "headline_and_context_as_published": [
+      "25 meetings booked in 5 months",
+      "72  Average Replies Per Month",
+      "Hayden B.",
+      "Founder",
+      "Hayden B.",
+      "Founder",
+      "Cold Email"
+    ],
+    "strategy_as_published": "Deployed sophisticated email infrastructure with dedicated IPs and DMARC enforcement, maintaining 91% inbox placement. Targeting focused on solar installation companies using boolean filters to identify growing operations. Messaging strategy emphasized equipment quality and delivery speed, maintaining 46% open rates through industry-specific subject lines. Supply chain efficiency messages outperformed general product benefits by 52%, while specific ROI calculations increased engagement by 45%.",
+    "source_publisher": "Cleverly",
+    "source_url": "https://www.cleverly.co/case-studies",
+    "source_page_contains_multiple_cases": true,
+    "fetched_utc": "2026-12-16T10:53:26.400670+00:00",
+    "review_status": "automatically_extracted_unreviewed",
+    "claim_status": "publisher_claim_not_independently_verified",
+    "reuse_rights": "not_reviewed"
+  }
+}

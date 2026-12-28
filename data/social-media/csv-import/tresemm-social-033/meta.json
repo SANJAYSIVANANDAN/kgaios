@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Campfire",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "TRESemmé",
+  "title": "TRESemmé: The PR box creators couldn't wait to post.",
+  "url": "https://www.campfire.co.uk/case-studies/tresemme-lamellar-shine-creator-mailer",
+  "published_at": "2026-10-19",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-10-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-033",
+  "results_found": [
+    "Impressions 15.7M",
+    "Impressions 15.7M+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

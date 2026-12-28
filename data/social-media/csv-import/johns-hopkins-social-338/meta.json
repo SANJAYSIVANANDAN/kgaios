@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "Social Driver",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Johns Hopkins",
+  "title": "Unifying a fragmented digital presence",
+  "url": "https://www.socialdriver.com/work/johns-hopkins",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2024-06-26",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-338",
+  "results_found": [
+    "Engagement volume 56% increase stated",
+    "Engagement volume 54% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

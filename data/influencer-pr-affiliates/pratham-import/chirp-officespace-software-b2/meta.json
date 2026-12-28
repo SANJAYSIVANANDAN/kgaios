@@ -1,0 +1,33 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Chirp",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "OfficeSpace Software",
+  "title": "Delivering Results That Matter Case Study — Chirp",
+  "url": "https://www.chirppr.com/delivering-results-that-matter-case-study",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-009",
+  "results_found": [
+    "1,400+ media placements",
+    "18m",
+    "180+ new leads",
+    "1,400 media placements",
+    "185M",
+    "100%",
+    "90M",
+    "181 new leads",
+    "91%",
+    "34%",
+    "140k",
+    "12.5%"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

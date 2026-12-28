@@ -1,0 +1,21 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Shelf",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "KISS - The Shelf",
+  "title": "KISS - The Shelf",
+  "url": "https://www.theshelf.com/case-study/kiss/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-29",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-278",
+  "results_found": [
+    "Impressions 65 million",
+    "Impressions 148.8M"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

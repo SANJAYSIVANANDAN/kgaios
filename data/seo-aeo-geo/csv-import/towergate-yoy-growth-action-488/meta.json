@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Builtvisible",
+  "grade": "",
+  "type": "SEO",
+  "client": "Towergate Yoy Growth",
+  "title": "Record-breaking YOY organic growth for popular insurance provider",
+  "url": "https://builtvisible.com/case-studies/towergate-yoy-growth/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-03-19",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-488",
+  "results_found": [
+    "Leads or conversions 21%",
+    "Organic traffic 16k"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

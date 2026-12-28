@@ -1,0 +1,15 @@
+{
+  "case_id": "c056",
+  "agency": "JumpFly",
+  "client": "Stove Parts 4 Less",
+  "industry": "E-commerce – appliance parts",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.jumpfly.com/case-studies/stove-parts-4-less/",
+  "objective_problem": "Increase AdWords ROI by 60% while maintaining customer volume and revenue.",
+  "strategy_execution": "Target ROAS for Shopping; Dynamic Search Ads for long-tail; switched to multi-touch attribution and layered automated bidding and revised budgets on top.",
+  "tracking_attribution": "Multi-touch attribution model in AdWords revealed complex purchase paths.",
+  "results": "ROI +74%; CPA −24% one month after attribution change; highest ROI in over a decade.",
+  "summary_and_lessons": "Changing the attribution model gave bidding better data on assisting keywords. Lesson: last-click undervalues upper-funnel queries in long purchase paths."
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "seoplus+",
+  "grade": "",
+  "type": "SEO",
+  "client": "Iq Organic Traffic",
+  "title": "How Case IQ Secured 10 Publications and an 18.26% Organic Traffic Lift in One Quarter",
+  "url": "https://seoplus.com/case-studies/case-iq-organic-traffic-lift/",
+  "published_at": "2026-02-02",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2026-02-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-269",
+  "results_found": [
+    "Organic traffic 18.26%",
+    "Backlinks or placements 20"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

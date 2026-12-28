@@ -1,0 +1,23 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Builtvisible",
+  "grade": "",
+  "type": "SEO",
+  "client": "John Charcol",
+  "title": "98% YOY growth in organic traffic for independent mortgage broker",
+  "url": "https://builtvisible.com/case-studies/john-charcol/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2021-10-05",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-022",
+  "results_found": [
+    "Organic traffic 14,793%",
+    "Organic traffic 14,000",
+    "Traffic 1.4k",
+    "Leads or conversions 30% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

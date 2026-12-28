@@ -1,0 +1,15 @@
+{
+  "case_id": "c053",
+  "agency": "Hey Digital",
+  "client": "DripJobs",
+  "industry": "B2B SaaS – home-service contractor software",
+  "channels": [
+    "Meta Ads"
+  ],
+  "url": "https://www.heydigital.co/case-studies/dripjobs",
+  "objective_problem": "No proper conversion tracking; couldn't tell which ads drove trials.",
+  "strategy_execution": "Pixel and event tracking for trial signups; full Meta funnel: prospecting with job-title/employer/interest targeting for contractors, lookalikes of past trial users, retargeting for trial conversion; weekly creative rotation (testimonials, proof-led stories); custom landing pages.",
+  "tracking_attribution": "Pixel + event tracking for trial signups.",
+  "results": "Trials +483.6%; trial CPA −60.8%; demos +75.2% (May 2024–Apr 2025).",
+  "summary_and_lessons": "Tracking first, then a full Meta funnel with weekly creative refreshes and trial-user lookalikes. Lesson: lookalikes of actual trial users outperform interest guesses."
+}

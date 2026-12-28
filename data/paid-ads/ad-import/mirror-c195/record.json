@@ -1,0 +1,16 @@
+{
+  "case_id": "c195",
+  "agency": "NoGood",
+  "client": "Mirror",
+  "industry": "Consumer app – mental health journaling",
+  "channels": [
+    "Google Ads",
+    "Meta Ads"
+  ],
+  "url": "https://nogood.io/case-study/mirror/",
+  "objective_problem": "Build acquisition from zero in a crowded mental health app market; California-funded install goal.",
+  "strategy_execution": "Competitive analysis, persona mapping ('Curious Journalers'); California-weighted budget to meet state-funded goals (accepting ~40% higher auction costs); promoted new AI feature; pivoted to broad US and registrations once California goal met; continuous creative refresh within production limits.",
+  "tracking_attribution": "Cost per registration and installs by channel.",
+  "results": "148K paid installs on $608K in 13 months; 94K registrations at $6.1 blended CPR; Google ~60K at $4.7 CPR; Meta 23K at $7.1.",
+  "summary_and_lessons": "Google provided cheap high-intent installs while Meta added reach; goals shifted from installs to registrations as the programme matured. Lesson: move the optimisation event downstream as volume allows."
+}

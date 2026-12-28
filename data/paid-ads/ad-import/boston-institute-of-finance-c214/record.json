@@ -1,0 +1,15 @@
+{
+  "case_id": "c214",
+  "agency": "HawkSEM",
+  "client": "Boston Institute of Finance",
+  "industry": "Education – CFP certification",
+  "channels": [
+    "LinkedIn Ads"
+  ],
+  "url": "https://hawksem.com/results/bif/",
+  "objective_problem": "Low lead volume from LinkedIn single-image ads targeting financial advisors.",
+  "strategy_execution": "Shifted from Sponsored Content to Sponsored Message (Message Ads) delivered when users are online, because limited conversion history hampered LinkedIn's lead optimisation; mobile landing page CRO removing confusing plan options.",
+  "tracking_attribution": "Lead volume, CPL and ROAS.",
+  "results": "Lead volume +500%; CPL −86%; ROAS +476% in two months.",
+  "summary_and_lessons": "When conversion data is thin, LinkedIn Message Ads delivered more efficient clicks than feed ads. Lesson: match LinkedIn format to the data available for optimisation."
+}

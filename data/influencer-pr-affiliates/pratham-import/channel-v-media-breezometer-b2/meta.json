@@ -1,0 +1,24 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Channel V Media",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Breezometer",
+  "title": "BreezoMeter Case Study | Channel V Media",
+  "url": "https://channelvmedia.com/pr-case-studies/breezometer/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-039",
+  "results_found": [
+    "196%",
+    "500%",
+    "$30M"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "Digital Voices",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Panasonic",
+  "title": "Panasonic",
+  "url": "https://www.digitalvoices.com/work/panasonic",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-01-16",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-529",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

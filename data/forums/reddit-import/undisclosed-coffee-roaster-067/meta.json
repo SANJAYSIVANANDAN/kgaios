@@ -1,0 +1,22 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "agency_case_study",
+  "client": "Undisclosed coffee roaster",
+  "title": "Disclosed community participation",
+  "url": "https://skipthenoisemedia.com/work/coffee-reddit-organic",
+  "listed_source_url": "https://skipthenoisemedia.com/work/coffee-reddit-organic",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-067",
+  "results_found": [
+    "branded search lift: 25%",
+    "AI referral traffic lift: 20%"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

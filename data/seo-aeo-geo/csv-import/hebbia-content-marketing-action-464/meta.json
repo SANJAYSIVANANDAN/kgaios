@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Hebbia Content Marketing",
+  "title": "How Siege Media helped Hebbia grow LLM visibility 4x in the finance AI race",
+  "url": "https://www.siegemedia.com/work/hebbia-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-464",
+  "results_found": [
+    "AI visibility or share of voice 4x",
+    "Estimated traffic value $56,009 increase stated",
+    "Traffic 5,805",
+    "Backlinks or placements 190% increase stated",
+    "AI citations 325+"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "Harvard",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "NavVis",
+  "title": "NavVis - Harvard",
+  "url": "https://www.harvard.co.uk/work/b2b-brand-awareness-navvis/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-020",
+  "results_found": [
+    "581%",
+    "33 influence deals"
+  ],
+  "note": "imported; pr; reach only; agency-reported, not verified"
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "Siege Media",
+  "grade": "",
+  "type": "SEO",
+  "client": "Emergency Assistance Plus",
+  "title": "Siege Media boosted organic traffic by 363% in 1 year for a travel assistance company blog",
+  "url": "https://www.siegemedia.com/work/emergency-assistance-plus-content-marketing",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-03-04",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-411",
+  "results_found": [
+    "Organic traffic 363%",
+    "Estimated traffic value 182% increase stated",
+    "Organic traffic 141% increase stated",
+    "Estimated traffic value $2.4K",
+    "Search rankings or keywords 444"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

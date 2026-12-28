@@ -1,0 +1,28 @@
+{
+  "pipeline": "outreach",
+  "agency": "LevelUp Leads",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Deep Learning Ai",
+  "title": "Deep Learning AI company",
+  "url": "https://levelupleads.io/blog/case-studies/deep-learning-ai-company/",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T10:54:05.452960+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_a64260dcd2b24c8a",
+  "results_found": [
+    "165%",
+    "75%",
+    "8 meetings",
+    "$10M+",
+    "$30M",
+    "150%",
+    "100%",
+    "110%"
+  ],
+  "note": "imported full page text; unreviewed"
+}

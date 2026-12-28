@@ -1,0 +1,15 @@
+{
+  "case_id": "c004",
+  "agency": "GrowthSpree",
+  "client": "Goodera",
+  "industry": "B2B SaaS – corporate volunteering / CSR platform",
+  "channels": [
+    "Google Ads"
+  ],
+  "url": "https://www.growthspreeofficial.com/case-studies/goodera-google-ads-case-study",
+  "objective_problem": "Google Ads account rated 2/10: counting YouTube views and form fills as conversions, 40%+ spend on wrong traffic.",
+  "strategy_execution": "Rebuilt conversion tracking around HubSpot SQLs; added hundreds of negative keywords; moved budget to US regions where demand converted; launched localised France/Switzerland campaign.",
+  "tracking_attribution": "SQLs tracked end-to-end in HubSpot and imported as the primary Google Ads conversion.",
+  "results": "Cost per SQL −84%; qualified SQLs +460% on lower spend; CTR doubled to ~10%; SQL conversion rate nearly doubled; 4 enterprise SQLs within days in new EU market.",
+  "summary_and_lessons": "The fix started with measurement: once SQLs became the conversion, negatives and geo reallocation could be judged correctly. Lesson: fix the conversion definition before touching bids or budgets."
+}

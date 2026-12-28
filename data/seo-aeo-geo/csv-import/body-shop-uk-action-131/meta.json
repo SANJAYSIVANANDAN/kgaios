@@ -1,0 +1,24 @@
+{
+  "pipeline": "seo-aeo-geo",
+  "agency": "NOVOS",
+  "grade": "",
+  "type": "SEO",
+  "client": "Body Shop Uk",
+  "title": "How The Body Shop grew non-brand organic traffic by 33% while brand search fell",
+  "url": "https://thisisnovos.com/case-study/the-body-shop-uk/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: SEO GEO Actionable Case Studies - Full Text.csv",
+  "source_id": "ACTION-131",
+  "results_found": [
+    "Organic traffic 33%",
+    "Search rankings or keywords 27% increase stated",
+    "Traffic 90,000",
+    "Revenue or sales £33,000",
+    "Traffic 178%"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

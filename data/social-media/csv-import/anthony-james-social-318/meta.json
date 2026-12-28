@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "The Good Marketer",
+  "grade": "",
+  "type": "Creator and influencer",
+  "client": "Anthony James",
+  "title": "Anthony James",
+  "url": "https://thegoodmarketer.co.uk/case-study/anthony-james/",
+  "published_at": "2025-03-31",
+  "published_from": "Publisher article metadata",
+  "other_date_on_page": "2025-07-15",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-318",
+  "results_found": [
+    "Return on ad spend 46.99% increase stated",
+    "CPA or CPC 20.35% decrease stated",
+    "Sales or attributable revenue 55% increase stated",
+    "Conversion rate 67% increase stated"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

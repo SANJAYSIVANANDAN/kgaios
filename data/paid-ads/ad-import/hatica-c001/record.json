@@ -1,0 +1,16 @@
+{
+  "case_id": "c001",
+  "agency": "GrowthSpree",
+  "client": "Hatica",
+  "industry": "B2B SaaS – engineering analytics",
+  "channels": [
+    "Google Ads",
+    "LinkedIn Ads"
+  ],
+  "url": "https://www.growthspreeofficial.com/case-studies/case-study-presentation-scaling-haticas-paid-acquisition-with-growthspree",
+  "objective_problem": "LinkedIn CPL above $280, fragmented targeting, stale creative, slow mobile landing pages and no click-to-SQL measurement.",
+  "strategy_execution": "Four-pillar engine (audience calibration, creative experimentation, full-funnel measurement, channel discipline) on a TOFU/MOFU/BOFU split; separate LinkedIn campaigns per persona (Eng Managers, Directors, CTOs, VPs); 2-week creative shelf life; country-level optimisation; Google Ads for intent capture.",
+  "tracking_attribution": "UTMs + GA4 instrumented across CTR → demo → SQL stages.",
+  "results": "~$15.7K spend over 10 months → 127 MQLs, 8.5× lead volume, −47% YoY CPL (avg ~$123), 60%+ leads from Director+ personas.",
+  "summary_and_lessons": "Persona-level LinkedIn campaign segmentation plus forced creative rotation and full-funnel UTM/GA4 tracking brought B2B CPL down sharply on a small budget. Lesson: one campaign per persona makes spend attributable and creative relevant."
+}

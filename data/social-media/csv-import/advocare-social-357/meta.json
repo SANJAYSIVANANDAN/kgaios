@@ -1,0 +1,20 @@
+{
+  "pipeline": "social-media",
+  "agency": "AdQuadrant",
+  "grade": "",
+  "type": "Social commerce",
+  "client": "AdvoCare",
+  "title": "AdvoCare: $207K in TikTok Shop GMV in November, 147% of goal",
+  "url": "https://www.adquadrant.com/case-studies/advocare-tiktok-shop-november",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-03",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-357",
+  "results_found": [
+    "Return on ad spend 1.95"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}

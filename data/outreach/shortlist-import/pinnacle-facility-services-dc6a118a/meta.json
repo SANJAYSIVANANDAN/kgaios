@@ -1,0 +1,24 @@
+{
+  "pipeline": "outreach",
+  "agency": "Prospectr Digital",
+  "grade": "",
+  "type": "directory card",
+  "client": "Pinnacle Facility Services",
+  "title": "Pinnacle Facility Services - 18+ months tracked",
+  "url": "https://prospectrdigital.com/case-studies/#case=card_dc6a118a894ab33a",
+  "listed_source_url": "https://prospectrdigital.com/case-studies/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T09:16:35.520841+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "card_dc6a118a894ab33a",
+  "results_found": [
+    "$500K+",
+    "$500,000+",
+    "$18,000",
+    "$10,000"
+  ],
+  "note": "imported short card from a listing page; unreviewed"
+}

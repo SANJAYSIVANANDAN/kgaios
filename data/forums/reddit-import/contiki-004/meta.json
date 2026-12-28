@@ -1,0 +1,23 @@
+{
+  "pipeline": "forums",
+  "agency": "Reddit import (sagm07)",
+  "grade": "",
+  "type": "third_party_summary",
+  "client": "Contiki",
+  "title": "Contiki 8-month Reddit campaign",
+  "url": "https://techtagone.com/case-study-contiki/",
+  "listed_source_url": "https://www.business.reddit.com/success-stories/advertisers/contiki",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": null,
+  "imported_at": "2026-12-21T08:41:46+00:00",
+  "imported_from": "https://github.com/sagm07/scrapedcasestudy",
+  "source_id": "reddit-v21-004",
+  "results_found": [
+    "roas: 305 percent",
+    "ctr: 11 percent higher",
+    "cpc_efficiency: 8 percent better"
+  ],
+  "note": "imported excerpt only, not the full page; review; source confidence low"
+}

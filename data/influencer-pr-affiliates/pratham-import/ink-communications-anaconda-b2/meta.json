@@ -1,0 +1,23 @@
+{
+  "pipeline": "influencer-pr-affiliates",
+  "agency": "INK Communications",
+  "grade": "",
+  "type": "pr (agency)",
+  "client": "Anaconda",
+  "title": "Anaconda: Research That Drives Revenue | INK Case Study",
+  "url": "https://ink-co.com/case-study/research-that-drives-revenue-and-authority/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "latest_year_seen": "",
+  "b2b": "yes",
+  "scraped_at": "2026-12-17",
+  "imported_at": "2026-12-21T08:53:46+00:00",
+  "imported_from": "https://github.com/Pratham31-coder/case-studies",
+  "source_id": "pr-002",
+  "results_found": [
+    "$123,000",
+    "800 sales"
+  ],
+  "note": "imported; pr; business result; agency-reported, not verified"
+}

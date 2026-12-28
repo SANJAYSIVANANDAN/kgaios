@@ -1,0 +1,32 @@
+{
+  "pipeline": "outreach",
+  "agency": "Belkins",
+  "grade": "",
+  "type": "outbound agency",
+  "client": "Less Is More",
+  "title": "Leads generation for a B2B SaaS SEO agency",
+  "url": "https://belkins.io/case-studies/less-is-more-how-laser-focused-outreach-yielded-major-deals-for-a-saas-seo-agency",
+  "listed_source_url": null,
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": null,
+  "scraped_at": "2026-12-16T08:12:28.405483+00:00",
+  "imported_at": "2026-12-21T08:43:39+00:00",
+  "imported_from": "outreach_case_studies_shortlist.json",
+  "source_id": "page_4f9bf327622a3b7d",
+  "results_found": [
+    "$10M",
+    "22 appointments",
+    "3 closed deals",
+    "3 of them as deals",
+    "14%",
+    "$8K",
+    "7,823 leads",
+    "33.57%",
+    "73%",
+    "0.55%",
+    "3%",
+    "$10M+"
+  ],
+  "note": "imported full page text; unreviewed"
+}

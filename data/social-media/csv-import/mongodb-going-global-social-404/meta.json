@@ -1,0 +1,18 @@
+{
+  "pipeline": "social-media",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "Organic social",
+  "client": "Mongodb Going Global",
+  "title": "MongoDB .local: Going Global by Getting .local",
+  "url": "https://nogood.io/case-study/mongodb-going-global-getting-local/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-12-09",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-404",
+  "results_found": [],
+  "note": "imported; publisher-reported, not verified"
+}

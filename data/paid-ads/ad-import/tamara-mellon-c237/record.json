@@ -1,0 +1,15 @@
+{
+  "case_id": "c237",
+  "agency": "Hawke Media",
+  "client": "Tamara Mellon",
+  "industry": "DTC fashion – luxury footwear",
+  "channels": [
+    "Meta Ads"
+  ],
+  "url": "https://hawkemedia.com/case-studies/tamara-mellon/",
+  "objective_problem": "Scale spend substantially (80% of business from Facebook) while keeping CPA consistent.",
+  "strategy_execution": "~100 top-funnel audiences each with conservative manual bids; mid-funnel retargeting split by time since last visit with three ad types (dynamic product ads, value props, third-party validation); cross-/up-sell to bottom funnel.",
+  "tracking_attribution": "CPA by funnel segment.",
+  "results": "Overall revenue +50%.",
+  "summary_and_lessons": "Recency-based retargeting with different messages per window plus many small manually-bid audiences scaled spend at stable CPA. Lesson: tailor retargeting messages by recency."
+}

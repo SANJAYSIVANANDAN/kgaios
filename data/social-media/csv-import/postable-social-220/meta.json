@@ -1,0 +1,23 @@
+{
+  "pipeline": "social-media",
+  "agency": "NoGood",
+  "grade": "",
+  "type": "Paid social",
+  "client": "Postable",
+  "title": "Helping Postable Achieve $10.2M Q4 Revenue With Bold Creative, SEM & Paid Social",
+  "url": "https://nogood.io/case-study/postable/",
+  "published_at": null,
+  "published_from": "not found",
+  "other_date_on_page": "2026-05-07",
+  "scraped_at": null,
+  "imported_at": "2026-12-21T09:10:35+00:00",
+  "imported_from": "lavanaytalwar/scraped-case-studies: Social Media Actionable Case Studies - Full Text.csv",
+  "source_id": "SOCIAL-220",
+  "results_found": [
+    "Sales or attributable revenue 4",
+    "Sales or attributable revenue 26%",
+    "Sales or attributable revenue $500K",
+    "Orders or conversions 1.2K"
+  ],
+  "note": "imported; publisher-reported, not verified"
+}
